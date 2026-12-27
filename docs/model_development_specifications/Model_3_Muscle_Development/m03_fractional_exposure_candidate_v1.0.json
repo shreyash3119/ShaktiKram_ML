@@ -1,0 +1,142 @@
+{
+  "schema_version": "skx_m03_fractional_exposure_candidate_v1.0",
+  "generated_at_utc": "2026-12-27T07:30:00+00:00",
+  "status": "CANDIDATE_NOT_ACTIVE_PENDING_OWNER_APPROVAL_AND_DF06_AUDIT",
+  "active_in_registry": false,
+  "recommendation_eligible": false,
+  "production_m03_state_preserved": "disabled_in_method_registry_v1.2_and_m3_types.dart",
+  "method_class": "deterministic_calc",
+  "scientific_eligibility": "descriptive_only",
+  "formula": "m03_fractional_exposure_sets = m01_direct_working_sets + 0.5 * m02_indirect_working_sets",
+  "strict_separation_rules": {
+    "never_overwrite_m01_or_m02": true,
+    "never_feed_m16_optimal_volume_bands": true,
+    "never_generate_hypertrophy_or_growth_claims": true,
+    "never_apply_to_isometric_holds_without_semantic_review": true,
+    "never_replace_legacy_display_only_groupsets_silently": true
+  },
+  "evidence_anchors": [
+    {
+      "source": "Pelland et al. (2025/2026), Sports Medicine, DOI 10.1007/s40279-025-02344-w",
+      "direct_support": "Fractional (0.5) indirect-set quantification outperformed direct-only (0.0) and total (1.0) in aggregate model comparison; AIC/BIC volume peak ~38-39% (flat plateau around 0.30-0.50 for hypertrophy and 0.30-1.00 for strength).",
+      "limitation": "Outcome-specific aggregate meta-regression with NO exercise-by-muscle assignment ledger and dynamic RT only (PICOS excludes static/isometric holds). Does NOT validate ShaktiKram exercise mappings or individualized optimal bands."
+    },
+    {
+      "source": "Schoenfeld et al. (2019), Sports 7(7):177, CC BY 4.0",
+      "direct_support": "Conceptual fractional-set convention: 1.0 prime mover (direct), 0.5 synergist (indirect).",
+      "limitation": "Qualitative convention, not a muscle- or exercise-specific physiological coefficient."
+    }
+  ],
+  "required_disclosure_text": "Descriptive fractional exposure index (direct sets + 0.5 \u00d7 indirect sets) based on published group-level average weighting (Pelland et al. 2025/2026; Schoenfeld et al. 2019). 0.5 is NOT a muscle-specific hypertrophy coefficient, does NOT validate individual exercise mappings, and is NOT a volume prescription or growth prediction. Direct and indirect counts remain displayed separately.",
+  "required_blocking_gates_before_activation": [
+    "OWNER_EXPLICIT_APPROVAL_M03_DESCRIPTIVE_ONLY",
+    "D-F06_AUDIT",
+    "OD-10_BACKUP_IF_POST_DF06_COUNTS_REQUIRED",
+    "METHOD_REGISTRY_V1_3_PROMOTION_WITH_SHA256"
+  ],
+  "parity_tolerance": {
+    "abs_tol": 0.0,
+    "note": "0.5 is exact in IEEE-754 binary64; integer inputs yield exact values."
+  },
+  "cases": [
+    {
+      "name": "zero_sets",
+      "input": {
+        "m01_direct_working_sets": 0,
+        "m02_indirect_working_sets": 0,
+        "indirect_weight": 0.5
+      },
+      "expect": {
+        "m03_fractional_exposure_sets": 0.0,
+        "exact_binary_float": true
+      }
+    },
+    {
+      "name": "direct_only",
+      "input": {
+        "m01_direct_working_sets": 6,
+        "m02_indirect_working_sets": 0,
+        "indirect_weight": 0.5
+      },
+      "expect": {
+        "m03_fractional_exposure_sets": 6.0,
+        "exact_binary_float": true
+      }
+    },
+    {
+      "name": "indirect_only_even",
+      "input": {
+        "m01_direct_working_sets": 0,
+        "m02_indirect_working_sets": 4,
+        "indirect_weight": 0.5
+      },
+      "expect": {
+        "m03_fractional_exposure_sets": 2.0,
+        "exact_binary_float": true
+      }
+    },
+    {
+      "name": "indirect_only_odd",
+      "input": {
+        "m01_direct_working_sets": 0,
+        "m02_indirect_working_sets": 3,
+        "indirect_weight": 0.5
+      },
+      "expect": {
+        "m03_fractional_exposure_sets": 1.5,
+        "exact_binary_float": true
+      }
+    },
+    {
+      "name": "mixed_direct_and_indirect",
+      "input": {
+        "m01_direct_working_sets": 5,
+        "m02_indirect_working_sets": 3,
+        "indirect_weight": 0.5
+      },
+      "expect": {
+        "m03_fractional_exposure_sets": 6.5,
+        "exact_binary_float": true
+      }
+    },
+    {
+      "name": "warmup_excluded_upstream_contract",
+      "note": "Warm-up sets are excluded before M01/M02 counting; M03 consumes working sets only.",
+      "input": {
+        "m01_direct_working_sets": 3,
+        "m02_indirect_working_sets": 2,
+        "indirect_weight": 0.5
+      },
+      "expect": {
+        "m03_fractional_exposure_sets": 4.0,
+        "exact_binary_float": true
+      }
+    },
+    {
+      "name": "multi_primary_deduped_upstream_contract",
+      "note": "Per-(exercise_id, region_id) dedupe with direct > indirect happens upstream; a single set counts at most once per region.",
+      "input": {
+        "m01_direct_working_sets": 1,
+        "m02_indirect_working_sets": 0,
+        "indirect_weight": 0.5
+      },
+      "expect": {
+        "m03_fractional_exposure_sets": 1.0,
+        "exact_binary_float": true
+      }
+    },
+    {
+      "name": "adductors_exposure_only_od06",
+      "note": "Included in exposure calculation even though no SVG body-map shape exists; display DIS_M3_ADDUCTORS_NO_SHAPE.",
+      "input": {
+        "m01_direct_working_sets": 2,
+        "m02_indirect_working_sets": 4,
+        "indirect_weight": 0.5
+      },
+      "expect": {
+        "m03_fractional_exposure_sets": 4.0,
+        "exact_binary_float": true
+      }
+    }
+  ]
+}

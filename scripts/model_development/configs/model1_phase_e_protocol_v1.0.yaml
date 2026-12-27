@@ -1,0 +1,124 @@
+# ShaktiKram ML — Model 1 (Progress Tracking) Phase E Protocol v1.0
+# Reconciled against published Phase D v1.0 releases (44/44 checks PASS).
+# Provisional engineering thresholds [ENG] await formal owner approval (DM1-14).
+
+protocol_id: model1_phase_e_protocol_v1.0
+protocol_version: "1.0.0"
+model_family: "Model_1_Progress_Tracking"
+status: "RECONCILED_FROM_PHASE_D_E1_PROVISIONAL_THRESHOLDS"
+created_date: "2026-12-22"
+
+authorities:
+  phase_e_plan: "docs/model_development_specifications/Model_1_Progress_Tracking/ShaktiKram_Model_1_Provisional_Phase_E_Scientific_Plan_v1.0.docx"
+  phase_d_handoff: "docs/feature_engineering_specifications/Model_1_Progress_Tracking/Model1_Phase_D_Handoff_v1.0.md"
+  issue_register: "docs/preprocessing_specifications/Model_1_Progress_Tracking/ShaktiKram_Model_1_Issue_Register_v1_2.csv"
+
+datasets:
+  OpenPowerlifting:
+    release_dir: "datasets/progress_tracking/features/OpenPowerlifting/v1.0"
+    run_id: "084bb049-73e3-49a2-9485-2d1ddfdf0e0b"
+    role: "population_competition_progression_research_ONLY_not_gym_forecast"
+    expected_anchors: 1124185
+    expected_feature_available: 1046984
+    expected_t2_pairs: {squat: 417786, bench: 415485, deadlift: 415671}
+    expected_eval_eligible: {squat: 151962, bench: 150957, deadlift: 150833}
+    target_column_template: "y_log_ratio_{lift}"
+    interval_window_days: [90, 548]
+    admissible_predictors_template:
+      - sex
+      - age_years
+      - age_present
+      - bodyweight_kg
+      - "current_best_{lift}_kg"
+      - "current_rel_{lift}"
+      - prior_meet_count
+      - days_since_prev_meet
+      - "prev_log_change_{lift}"
+      - prev_bw_change_kg
+      - weight_class_changed
+    forbidden_predictors:
+      - lifter_id
+      - anchor_meet_date
+      - anchor_source_record_id
+      - target_meet_date
+      - target_source_record_id
+      - "target_best3_{lift}_kg"
+      - horizon_days_observed
+      - "y_log_ratio_{lift}"
+      - age_pair_complete
+      - "target_eligible_{lift}"
+      - "evaluation_eligible_{lift}"
+      - lifter_split_group
+      - temporal_split
+  strength_3_7rm:
+    release_dir: "datasets/progress_tracking/features/3-7RM_Strength_Test/v1.0"
+    run_id: "5e16ae59-fe99-49b6-ad62-82f2ecd42aa4"
+    role: "descriptive_inter_formula_spread_no_measured_1rm"
+    expected_rows: 420
+    expected_participants: 28
+    expected_primary_eligible: 411
+    expected_flagged_reps_8: 9
+  Jukic_2023:
+    release_dir: "datasets/progress_tracking/features/Jukic_2023/v1.0"
+    run_id: "8d84bf06-0ac3-438a-9dd9-2d031840755a"
+    role: "exploratory_dimensionless_only_blocked_from_authoritative_O2_M1-014"
+    expected_sets: 276
+    expected_participants: 46
+    formula_eval_eligible: 0
+  Greig_2023:
+    role: "descriptive_reference_only_no_ipd_formula_validation"
+  app_analytics:
+    script: "scripts/feature_engineering/engineer_model1_app.py"
+    role: "deterministic_group_a_real_export_pending"
+    real_exports_available: false
+
+evaluation_regimes:
+  V1_unseen_lifter_disjoint_temporal:
+    description: "Uses published evaluation_eligible_{lift}==True; zero lifter overlap across train (1972-2021), val (2022-2023), temporal_test (2024-2026)."
+    allow_shared_lifters: false
+    inner_cv_folds: 5
+    seed: 20261222
+  V2_chronological_recurring_allowed:
+    description: "Uses target_eligible_{lift}==True; train target_meet_date <= 2021-12-31, purge 2022-2023, test anchor_meet_date >= 2024-01-01. Recurring lifters explicitly permitted."
+    allow_shared_lifters: true
+    train_target_max_date: "2021-12-31"
+    test_anchor_min_date: "2024-01-01"
+    seed: 20261222
+  V3_prospective_app:
+    status: "pending_real_application_exports"
+
+baselines:
+  B0: "no_change_persistence (y = 0.0)"
+  B1: "causal_personal_historical_median_log_ratio (strictly earlier completed pairs; undefined at cold start)"
+  B2: "training_population_median_log_ratio"
+  B3: "stratified_training_median (sex x bw_band x prior_meet_band; min_cell=30, hierarchical fallback to parent then B2)"
+
+candidates:
+  tier1: ["ridge", "elastic_net", "huber"]
+  tier2_conditional: ["hgbt"]
+  tier2_escalation_rule: "Run hgbt only if best Tier 1 beats B3 in inner val OR residual nonlinearity check justifies testing (mean abs residual skew/delta >= 0.005 or Tier 1 skill >= 0.0)."
+  excluded: ["deep_learning", "joint_three_lift_primary"]
+
+acceptance_criteria_M1_to_M7:
+  primary_metric: "lifter_macro_mae_log_scale"
+  M1_practical_margin_delta: 0.02
+  M1_sensitivity_margins: [0.0, 0.02, 0.05]
+  M1_tag: "engineering_threshold_provisional_owner_approval_DM1_14"
+  M2_bootstrap_ci_lower_gt: 0.0
+  M2_bootstrap_resamples: 10000
+  M2_bootstrap_seed: 20261222
+  M3_temporal_consistency: "positive skill point estimate in every calendar block (2024, 2025, 2026)"
+  M4_stratum_non_degradation: "no major stratum (sex F/M, prior_meet_band, bw_band) with skill CI upper bound < 0"
+  M5_calibration_nominal_coverage: 0.90
+  M5_stratum_coverage_tolerance_pp: 3.0
+  M5_interval_score_not_worse_than_comparator: true
+  M6_max_leakage_assertion_violations: 0
+  M7_per_lift_independent_decision: true
+
+restrictions:
+  e1rm_default_formula: "none_authoritative_explicit_user_selection_with_spread"
+  plateau_detection_F14: "disabled_by_default"
+  rir_adjusted_F01_and_hard_sets_F07: "deferred_group_d"
+  bodyweight_assisted_exercises: "bodyweight requires body_mass_kg; assisted abstains"
+  competition_to_gym_claim: "prohibited"
+  preserved_issues: ["M1-002", "M1-003", "M1-005", "M1-006", "M1-007", "M1-008", "M1-009", "M1-010", "M1-012", "M1-013", "M1-014", "M1-015", "M1-016", "M1-018", "M1-019", "M1-020", "M1-021"]

@@ -1,0 +1,483 @@
+{
+  "schema_version": "skx_m1_o3_hgbt_research_only_manifest_v1.0",
+  "generated_at_utc": "2026-12-27T06:50:00+00:00",
+  "model_family": "Model_1_Progress_Tracking",
+  "objective": "O3_OpenPowerlifting_T2_next_competition_log_ratio",
+  "deployment_status": {
+    "research_only": true,
+    "app_deployment_eligible": false,
+    "competition_to_gym_forecast_allowed": false,
+    "reason": "Trained on competitive Raw+SBD powerlifting meet pairs (90-548d apart) with name-hash pseudonymity (M1-019). Not validated for personal gym training sessions. Also requires scikit-learn/joblib runtime unsuitable for offline-first Flutter Dart."
+  },
+  "training_data_provenance": {
+    "dataset": "OpenPowerlifting",
+    "release": "openpowerlifting-2026-11-07",
+    "feature_release": "datasets/progress_tracking/features/OpenPowerlifting/v1.0",
+    "license": "Public Domain (CC0-style waiver; attribution optional)",
+    "license_file_sha256": "5446f59737d1d622fffcc576ebde342397cacb1848581648d94d06a29c6b7216",
+    "other_datasets_used_in_training": [],
+    "greig_cc_by_nc_sa_used": false,
+    "jukic_used": false,
+    "three_seven_rm_used": false
+  },
+  "governance_provenance": {
+    "protocol_sha256": "d7d21a0b339c1e9bd1283ae8ee81f812fce2530de9190868e593b999e83bba08",
+    "runner_sha256": "b6b35cfa51878f36c1550c82dcbc5e8f2f7a8935b354a5365db3aca34285324d",
+    "summary_sha256": "360dee631c13bdeeaa45077a7594af879f67d65314908ddd6a16fec5a5f3c968",
+    "runtime_environment": {
+      "sklearn_version": "1.4.1.post1",
+      "joblib_version": "1.4.2",
+      "numpy_version": "1.26.4"
+    },
+    "preprocessing_note": "Serialized objects are raw HistGradientBoostingRegressor estimators trained on fold-standardized 16-feature float64 arrays produced by _build_design_matrices() in run_model1_phase_e.py. Scaler medians/means/stds are NOT embedded inside the .joblib files; any future research re-scoring must reconstruct exact training-fold standardization from the pinned OpenPowerlifting v1.0 release.",
+    "excluded_leakage_columns": [
+      "lifter_id",
+      "anchor_meet_date",
+      "anchor_source_record_id",
+      "target_meet_date",
+      "target_source_record_id",
+      "target_best3_{lift}_kg",
+      "horizon_days_observed",
+      "y_log_ratio_{lift}",
+      "age_pair_complete",
+      "target_eligible_{lift}",
+      "evaluation_eligible_{lift}",
+      "lifter_split_group",
+      "temporal_split"
+    ]
+  },
+  "models": {
+    "squat": {
+      "artifact_file": "opl_squat_hgbt_V1.joblib",
+      "artifact_bytes": 277512,
+      "artifact_sha256": "278780e604a2dbf4a4e77823f26a8fd30b34afe863e6bc97aea2deba74c7df48",
+      "estimator_class": "HistGradientBoostingRegressor",
+      "n_features_in": 16,
+      "expected_feature_order": [
+        "age_years",
+        "bodyweight_kg",
+        "current_best_squat_kg",
+        "current_rel_squat",
+        "prior_meet_count",
+        "days_since_prev_meet",
+        "prev_log_change_squat",
+        "prev_bw_change_kg",
+        "sex_is_F",
+        "sex_is_M",
+        "age_present_flag",
+        "wc_changed_known",
+        "wc_changed_val",
+        "miss__days_since_prev_meet",
+        "miss__prev_log_change_squat",
+        "miss__prev_bw_change_kg"
+      ],
+      "params": {
+        "categorical_features": "warn",
+        "early_stopping": "auto",
+        "interaction_cst": null,
+        "l2_regularization": 1.0,
+        "learning_rate": 0.05,
+        "loss": "squared_error",
+        "max_bins": 255,
+        "max_depth": 4,
+        "max_features": 1.0,
+        "max_iter": 150,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 50,
+        "monotonic_cst": null,
+        "n_iter_no_change": 10,
+        "quantile": null,
+        "random_state": 20261222,
+        "scoring": "loss",
+        "tol": 1e-07,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "training_and_eval": {
+        "V1": {
+          "n_train": 124061,
+          "n_test": 18683,
+          "n_test_lifters": 10204,
+          "shared_lifters_train_test": 0,
+          "hgbt_macro_mae": 0.060989721198067094,
+          "b3_macro_mae": 0.06574933077564049,
+          "skill_vs_b3": {
+            "point": 0.07239023608947193,
+            "ci_lower": 0.06202541468838334,
+            "ci_upper": 0.08269654017760802,
+            "n_lifters": 10204,
+            "n_resamples": 10000,
+            "method": "lifter_cluster_percentile_bootstrap_10000",
+            "degenerate": 0
+          },
+          "coverage_90": 0.9014612214312476,
+          "conformal_q_hat": 0.1167596371531206,
+          "winkler_score": 0.4521783360166588,
+          "comparator_winkler_score": 0.5119527015896002,
+          "calendar_year_skills": {
+            "2024": 0.07859866334502419,
+            "2025": 0.06418910134450362,
+            "2026": 0.04317649171141613
+          },
+          "criteria": {
+            "M1": 1,
+            "M2": 1,
+            "M3": 1,
+            "M4": 1,
+            "M5": 1
+          },
+          "all_criteria_met": true,
+          "audits": {
+            "zero_lifter_overlap_assertion": "PASS",
+            "horizon_days_observed_excluded": 1,
+            "age_pair_complete_excluded": 1,
+            "target_shuffle_ridge_skill_vs_comp": -0.042393023763642734,
+            "target_shuffle_passed": 1,
+            "m1_019_implausible_jump_gt_0_35_pct": 1.4398115934271798
+          }
+        },
+        "V2": {
+          "n_train": 176973,
+          "n_test": 123692,
+          "n_test_lifters": 67278,
+          "shared_lifters_train_test": 7298,
+          "hgbt_macro_mae": 0.061411309573325905,
+          "b3_macro_mae": 0.06609202938075427,
+          "skill_vs_b3": {
+            "point": 0.07082124503187637,
+            "ci_lower": 0.06606082700785777,
+            "ci_upper": 0.07551694334027781,
+            "n_lifters": 67278,
+            "n_resamples": 10000,
+            "method": "lifter_cluster_percentile_bootstrap_10000",
+            "degenerate": 0
+          },
+          "coverage_90": 0.9131875949940174,
+          "conformal_q_hat": 0.12305822070630174,
+          "winkler_score": 0.4528791266023355,
+          "comparator_winkler_score": 0.5148393778289063,
+          "calendar_year_skills": {
+            "2024": 0.06718564463373566,
+            "2025": 0.07005706996693195,
+            "2026": 0.06409986894066866
+          },
+          "criteria": {
+            "M1": 1,
+            "M2": 1,
+            "M3": 1,
+            "M4": 1,
+            "M5": 1
+          },
+          "all_criteria_met": true,
+          "audits": {
+            "zero_lifter_overlap_assertion": "N/A_recurring_permitted_V2",
+            "horizon_days_observed_excluded": 1,
+            "age_pair_complete_excluded": 1,
+            "target_shuffle_ridge_skill_vs_comp": -0.04090297648998176,
+            "target_shuffle_passed": 1,
+            "m1_019_implausible_jump_gt_0_35_pct": 1.4794812922420206
+          }
+        }
+      },
+      "smoke_check": {
+        "status": "PASS",
+        "finite_outputs": true,
+        "reload_max_abs_diff": 0.0,
+        "sample_standardized_predictions": [
+          0.18696030929427243,
+          0.36697334652092284,
+          0.24676588036034303
+        ]
+      }
+    },
+    "bench": {
+      "artifact_file": "opl_bench_hgbt_V1.joblib",
+      "artifact_bytes": 446832,
+      "artifact_sha256": "ff0d7afe1d69e8722444fe72d835d3c0289f6ae61968f3d4f036a06e153f438f",
+      "estimator_class": "HistGradientBoostingRegressor",
+      "n_features_in": 16,
+      "expected_feature_order": [
+        "age_years",
+        "bodyweight_kg",
+        "current_best_bench_kg",
+        "current_rel_bench",
+        "prior_meet_count",
+        "days_since_prev_meet",
+        "prev_log_change_bench",
+        "prev_bw_change_kg",
+        "sex_is_F",
+        "sex_is_M",
+        "age_present_flag",
+        "wc_changed_known",
+        "wc_changed_val",
+        "miss__days_since_prev_meet",
+        "miss__prev_log_change_bench",
+        "miss__prev_bw_change_kg"
+      ],
+      "params": {
+        "categorical_features": "warn",
+        "early_stopping": "auto",
+        "interaction_cst": null,
+        "l2_regularization": 1.0,
+        "learning_rate": 0.05,
+        "loss": "squared_error",
+        "max_bins": 255,
+        "max_depth": 6,
+        "max_features": 1.0,
+        "max_iter": 150,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 50,
+        "monotonic_cst": null,
+        "n_iter_no_change": 10,
+        "quantile": null,
+        "random_state": 20261222,
+        "scoring": "loss",
+        "tol": 1e-07,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "training_and_eval": {
+        "V1": {
+          "n_train": 123154,
+          "n_test": 18623,
+          "n_test_lifters": 10167,
+          "shared_lifters_train_test": 0,
+          "hgbt_macro_mae": 0.05606406136364816,
+          "b3_macro_mae": 0.05961482004032999,
+          "skill_vs_b3": {
+            "point": 0.05956167735270701,
+            "ci_lower": 0.0485268902992926,
+            "ci_upper": 0.07042186897141797,
+            "n_lifters": 10167,
+            "n_resamples": 10000,
+            "method": "lifter_cluster_percentile_bootstrap_10000",
+            "degenerate": 0
+          },
+          "coverage_90": 0.902432475970574,
+          "conformal_q_hat": 0.10910452839840953,
+          "winkler_score": 0.39107065804314295,
+          "comparator_winkler_score": 0.43291358673333785,
+          "calendar_year_skills": {
+            "2024": 0.06840296927439904,
+            "2025": 0.05743303437984981,
+            "2026": 0.0350501802849128
+          },
+          "criteria": {
+            "M1": 1,
+            "M2": 1,
+            "M3": 1,
+            "M4": 1,
+            "M5": 1
+          },
+          "all_criteria_met": true,
+          "audits": {
+            "zero_lifter_overlap_assertion": "PASS",
+            "horizon_days_observed_excluded": 1,
+            "age_pair_complete_excluded": 1,
+            "target_shuffle_ridge_skill_vs_comp": -0.030326953824466596,
+            "target_shuffle_passed": 1,
+            "m1_019_implausible_jump_gt_0_35_pct": 1.0095043763088654
+          }
+        },
+        "V2": {
+          "n_train": 175712,
+          "n_test": 123223,
+          "n_test_lifters": 67007,
+          "shared_lifters_train_test": 7250,
+          "hgbt_macro_mae": 0.0558616145959918,
+          "b3_macro_mae": 0.059451503095121636,
+          "skill_vs_b3": {
+            "point": 0.06038347749401829,
+            "ci_lower": 0.05610667205048286,
+            "ci_upper": 0.06466783161191204,
+            "n_lifters": 67007,
+            "n_resamples": 10000,
+            "method": "lifter_cluster_percentile_bootstrap_10000",
+            "degenerate": 0
+          },
+          "coverage_90": 0.9182133205651543,
+          "conformal_q_hat": 0.11653515055814785,
+          "winkler_score": 0.38319678874123875,
+          "comparator_winkler_score": 0.4259124410772424,
+          "calendar_year_skills": {
+            "2024": 0.06729235133338762,
+            "2025": 0.05903730728838885,
+            "2026": 0.04969180869456047
+          },
+          "criteria": {
+            "M1": 1,
+            "M2": 1,
+            "M3": 1,
+            "M4": 1,
+            "M5": 1
+          },
+          "all_criteria_met": true,
+          "audits": {
+            "zero_lifter_overlap_assertion": "N/A_recurring_permitted_V2",
+            "horizon_days_observed_excluded": 1,
+            "age_pair_complete_excluded": 1,
+            "target_shuffle_ridge_skill_vs_comp": -0.028179415845565936,
+            "target_shuffle_passed": 1,
+            "m1_019_implausible_jump_gt_0_35_pct": 0.9990018097270802
+          }
+        }
+      },
+      "smoke_check": {
+        "status": "PASS",
+        "finite_outputs": true,
+        "reload_max_abs_diff": 0.0,
+        "sample_standardized_predictions": [
+          0.20928103564050485,
+          0.2825837970435818,
+          0.26576300395912644
+        ]
+      }
+    },
+    "deadlift": {
+      "artifact_file": "opl_deadlift_hgbt_V1.joblib",
+      "artifact_bytes": 285144,
+      "artifact_sha256": "3dd17efd97006d17f5ddb925d2267ed54e4ed5fa822ca82b6fc21ec721f82adf",
+      "estimator_class": "HistGradientBoostingRegressor",
+      "n_features_in": 16,
+      "expected_feature_order": [
+        "age_years",
+        "bodyweight_kg",
+        "current_best_deadlift_kg",
+        "current_rel_deadlift",
+        "prior_meet_count",
+        "days_since_prev_meet",
+        "prev_log_change_deadlift",
+        "prev_bw_change_kg",
+        "sex_is_F",
+        "sex_is_M",
+        "age_present_flag",
+        "wc_changed_known",
+        "wc_changed_val",
+        "miss__days_since_prev_meet",
+        "miss__prev_log_change_deadlift",
+        "miss__prev_bw_change_kg"
+      ],
+      "params": {
+        "categorical_features": "warn",
+        "early_stopping": "auto",
+        "interaction_cst": null,
+        "l2_regularization": 1.0,
+        "learning_rate": 0.05,
+        "loss": "squared_error",
+        "max_bins": 255,
+        "max_depth": 6,
+        "max_features": 1.0,
+        "max_iter": 150,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 50,
+        "monotonic_cst": null,
+        "n_iter_no_change": 10,
+        "quantile": null,
+        "random_state": 20261222,
+        "scoring": "loss",
+        "tol": 1e-07,
+        "validation_fraction": 0.1,
+        "verbose": 0,
+        "warm_start": false
+      },
+      "training_and_eval": {
+        "V1": {
+          "n_train": 122965,
+          "n_test": 18662,
+          "n_test_lifters": 10207,
+          "shared_lifters_train_test": 0,
+          "hgbt_macro_mae": 0.05444526654767575,
+          "b3_macro_mae": 0.05957027752290584,
+          "skill_vs_b3": {
+            "point": 0.08603302164001891,
+            "ci_lower": 0.07346852932157341,
+            "ci_upper": 0.09874290273984432,
+            "n_lifters": 10207,
+            "n_resamples": 10000,
+            "method": "lifter_cluster_percentile_bootstrap_10000",
+            "degenerate": 0
+          },
+          "coverage_90": 0.9044046725967206,
+          "conformal_q_hat": 0.10361605710170739,
+          "winkler_score": 0.4079002403260493,
+          "comparator_winkler_score": 0.47604701913384845,
+          "calendar_year_skills": {
+            "2024": 0.09257003513721684,
+            "2025": 0.08750028011489697,
+            "2026": 0.05599790843971253
+          },
+          "criteria": {
+            "M1": 1,
+            "M2": 1,
+            "M3": 1,
+            "M4": 1,
+            "M5": 1
+          },
+          "all_criteria_met": true,
+          "audits": {
+            "zero_lifter_overlap_assertion": "PASS",
+            "horizon_days_observed_excluded": 1,
+            "age_pair_complete_excluded": 1,
+            "target_shuffle_ridge_skill_vs_comp": -0.0342409036968816,
+            "target_shuffle_passed": 1,
+            "m1_019_implausible_jump_gt_0_35_pct": 1.1949415925409923
+          }
+        },
+        "V2": {
+          "n_train": 175474,
+          "n_test": 123499,
+          "n_test_lifters": 67210,
+          "shared_lifters_train_test": 7269,
+          "hgbt_macro_mae": 0.05531230332685056,
+          "b3_macro_mae": 0.06039490856521663,
+          "skill_vs_b3": {
+            "point": 0.08415618731962615,
+            "ci_lower": 0.0793005793685463,
+            "ci_upper": 0.089146716063503,
+            "n_lifters": 67210,
+            "n_resamples": 10000,
+            "method": "lifter_cluster_percentile_bootstrap_10000",
+            "degenerate": 0
+          },
+          "coverage_90": 0.917659252301638,
+          "conformal_q_hat": 0.11065939686428522,
+          "winkler_score": 0.4168901626483105,
+          "comparator_winkler_score": 0.4863130878444292,
+          "calendar_year_skills": {
+            "2024": 0.08321892985152712,
+            "2025": 0.08793042441720511,
+            "2026": 0.08389865756815906
+          },
+          "criteria": {
+            "M1": 1,
+            "M2": 1,
+            "M3": 1,
+            "M4": 1,
+            "M5": 1
+          },
+          "all_criteria_met": true,
+          "audits": {
+            "zero_lifter_overlap_assertion": "N/A_recurring_permitted_V2",
+            "horizon_days_observed_excluded": 1,
+            "age_pair_complete_excluded": 1,
+            "target_shuffle_ridge_skill_vs_comp": -0.02833638523271831,
+            "target_shuffle_passed": 1,
+            "m1_019_implausible_jump_gt_0_35_pct": 1.2963667722005845
+          }
+        }
+      },
+      "smoke_check": {
+        "status": "PASS",
+        "finite_outputs": true,
+        "reload_max_abs_diff": 0.0,
+        "sample_standardized_predictions": [
+          0.26738230317082085,
+          0.26554735957080616,
+          0.32327755397508495
+        ]
+      }
+    }
+  }
+}

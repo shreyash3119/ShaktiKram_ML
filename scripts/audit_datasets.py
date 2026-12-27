@@ -53,7 +53,7 @@ MODEL_FOLDERS = [
 # Expected dataset folders (edit if you rename/move datasets).
 EXPECTED = {
     "progress_tracking": ["OpenPowerlifting", "Greig_2023", "Jukic_2023", "3-7RM_Strength_Test"],
-    "recovery_performance": ["PMData", "REST", "SoccerMon"],
+    "recovery_performance": ["PMData", "REST", "SoccerMon", "WEEE"],
     "muscle_development": [
         "Northampton_12_Week", "Northampton_Detraining",
         "Mendeley_Resistance_Study", "Exercise_Muscle_Volume",
@@ -61,7 +61,7 @@ EXPECTED = {
     "body_composition": [
         "NHANES_2011_2012", "NHANES_2013_2014", "NHANES_2017_2018",
         "Colombian_Body_Composition", "Rancho_Bernardo",
-        "University_Club_Sports", "WEEE",
+        "University_Club_Sports",
     ],
 }
 

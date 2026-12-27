@@ -1,0 +1,92 @@
+# ShaktiKram ML — Model 4 (Body Composition) Phase E Protocol v1.0
+# Reconciled against NHANES/v1.0 (14/14 PASS) & Model4_Phase_D_Handoff_v1.0.md.
+# Provisional [ENG] thresholds await formal owner sign-off (DM4).
+
+protocol_id: model4_phase_e_protocol_v1.0
+protocol_version: "1.0.0"
+model_family: "Model_4_Body_Composition"
+status: "RECONCILED_FROM_PHASE_D_E1_PROVISIONAL_THRESHOLDS"
+created_date: "2026-12-22"
+
+authorities:
+  phase_e_plan: "docs/model_development_specifications/Model_4_Body_Composition/ShaktiKram_Model_4_Phase_E_Scientific_Plan_v1.0.docx"
+  phase_d_handoff: "docs/feature_engineering_specifications/Model_4_Body_Composition/Model4_Phase_D_Handoff_v1.0.md"
+  issue_register: "docs/preprocessing_specifications/Model_4_Body_Composition/Model4_Master_Open_Issues_Register_v1.2.csv"
+
+datasets:
+  NHANES_R4_A:
+    release_dir: "datasets/body_composition/features/NHANES/v1.0"
+    run_id: "c71bcdf3-dd03-487a-bf11-0ee90d1d1136"
+    cycles: ["2011-2012", "2013-2014", "2017-2018"]
+    age_range: [18, 59]
+    expected_primary_eligible: 8717
+    expected_ffm_available: 8707
+    dxa_bca_adjustment_already_applied: true
+    survey_metadata: ["wtmec2yr", "wtmec_combined_3cyc", "sdmvstra", "sdmvpsu", "ridreth3"]
+    role: "primary_external_dxa_referenced_us_adults_18_59"
+  Colombian_BIA_R4_B:
+    status: "conditional_release_blocked_G1_G5"
+    excluded_from_primary: true
+  UCS_R4_C:
+    status: "descriptive_context_only_no_waist_M4-019_025"
+    excluded_from_primary: true
+  Rancho_Bernardo_R4_D:
+    status: "excluded_age_60_97_no_waist_M4-034"
+    excluded_from_primary: true
+  app_analytics:
+    script: "scripts/feature_engineering/engineer_model4_app.py"
+    adapter_mappings: {sex_code_to_sex_binary: "M->0, F->1", height_effective_cm_to_height_cm: "rename"}
+    real_exports_available: false
+
+permitted_predictors:
+  F01: "sex_binary"
+  F02: "age_years"
+  F03: "weight_kg"
+  F04: "height_cm"
+  F05: "waist_cm"
+  F06: "bmi"
+  F07: "whtr"
+feature_configs:
+  C0: ["sex_binary", "age_years", "weight_kg", "height_cm", "waist_cm"]
+  C1: ["sex_binary", "age_years", "weight_kg", "height_cm", "waist_cm", "bmi"]
+  C2: ["sex_binary", "age_years", "weight_kg", "height_cm", "waist_cm", "whtr"]
+  C3: ["sex_binary", "age_years", "weight_kg", "height_cm", "waist_cm", "bmi", "whtr"]
+forbidden_predictors: ["seqn", "survey_cycle", "t1_dxa_bf_pct", "dxa_fm_kg", "dxa_lst_kg", "dxa_bmc_kg", "dxa_total_mass_kg", "dxa_ffm_kg", "scale_minus_dxa_total_kg", "ridreth3", "wtmec2yr", "wtmec_combined_3cyc", "sdmvstra", "sdmvpsu", "dxa_review_lab"]
+
+formula_baselines:
+  RFM: "64 - 20 * (height_cm / waist_cm) + 12 * sex_binary (sex: 0=M, 1=F) [Woolcott & Bergman 2018]"
+  CUN_BAE: "-44.988 + 0.503*age + 10.689*sex + 3.172*bmi - 0.026*bmi^2 + 0.181*bmi*sex - 0.02*bmi*age - 0.005*bmi^2*sex + 0.00021*bmi^2*age (sex: 0=M, 1=F) [Gomez-Ambrosi 2012]"
+  Deurenberg: "1.20*bmi + 0.23*age - 10.8*(1 - sex_binary) - 5.4 (sex: 1=M, 0=F) [1991, UNVERIFIED comparator only]"
+  variants: ["raw", "training_fold_linear_recalibrated"]
+
+candidates:
+  primary: ["linear_interact", "ridge", "elastic_net", "spline_ridge"]
+  secondary_conditional: ["hgbt", "random_forest"]
+  escalation_rule: "Run hgbt only if best primary beats best recalibrated formula in LOCO inner/val OR residual nonlinearity motivates check (MAE improvement >= 0.0 pp); run random_forest only if hgbt beats best primary."
+  excluded: ["deep_learning"]
+
+acceptance_criteria_A1_to_A9:
+  primary_metric: "bf_pct_mae_percentage_points"
+  A1_practical_margin_pp: 0.5
+  A1_sensitivity_margins_pp: [0.25, 0.5, 1.0]
+  A1_tag: "engineering_threshold_provisional_owner_approval"
+  A2_bootstrap_method: "psu_within_strata_cluster_bootstrap_95pct_ci_excludes_zero"
+  A2_bootstrap_resamples: 5000
+  A2_seed: 20261222
+  A3_temporal_consistency: "positive MAE reduction in every held-out cycle (2011-2012, 2013-2014, 2017-2018)"
+  A4_overall_abs_bias_max_pp: 0.5
+  A4_subgroup_abs_bias_max_pp: 1.5
+  A5_subgroup_non_degradation: "major subgroups (sex M/F, age_band, bmi_band) not worse than baseline beyond CI"
+  A6_nominal_coverage: 0.90
+  A6_overall_tolerance_pp: 3.0
+  A6_subgroup_tolerance_pp: 5.0
+  A6_interval_score_not_worse_than_comparator: true
+  A7_mass_consistency: "FM = weight * BF%/100, FFM = weight - FM, BF% in (0, 100)"
+  A8_simplicity_preference: "recalibrated_formula < linear_interact < ridge/elastic_net < spline_ridge < hgbt < random_forest"
+  A9_max_leakage_violations: 0
+
+restrictions:
+  no_south_asian_correction_factor: true
+  ffm_not_equal_skeletal_muscle: true
+  no_longitudinal_forecasting: true
+  provisional_app_defaults: {min_trend_observations: 4, min_trend_span_days: 21, height_staleness_days: 365.0}

@@ -1,0 +1,449 @@
+protocol_id: model2_phase_e_protocol_v1.0_frozen
+protocol_version: 1.0.0
+model_family: Model_2_Recovery_Performance
+status: FROZEN_FOR_E3_EXECUTION_AWAITING_EXPLICIT_AUTHORIZATION
+created_date: '2026-12-19'
+scientific_authority:
+  scientific_plan: docs/model_development_specifications/Model_2_Recovery_Performance/ShaktiKram_Model_2_Phase_E_Scientific_Plan_v1.0.docx
+  scientific_decisions: docs/model_development_specifications/Model_2_Recovery_Performance/ShaktiKram_Model_2_Phase_E_Scientific_Decisions_v1.0.docx
+  readiness_review: docs/model_development_specifications/Model_2_Recovery_Performance/Model2_Phase_E_Readiness_Review_v1.0.md
+  issue_register: docs/preprocessing_specifications/Model_2_Recovery_Performance/model2_open_issues_unified_v1.0.csv
+  precedence_rule: scientific_decisions_supersedes_scientific_plan_where_explicit
+governance:
+  authorized_subphase: PRE_E3_FROZEN_AWAITING_OWNER_GO
+  baseline_execution_authorized: false
+  ml_training_authorized: false
+  full_experiments_authorized: false
+  off_machine_backup_verified: false
+  backup_gate_rule: Do not execute full baseline or ML experiments until off-machine
+    backup is independently verified.
+  pmdata_licence_note: CC BY-NC 4.0; legal review required before commercial deployment
+    of any PMData-trained model (D-E14).
+  soccermon_licence_note: Reported CC BY 4.0; confirmation pending before redistribution/deployment
+    (D-E14).
+tracks:
+  SoccerMon:
+    track_id: SoccerMon
+    evidence_class: confirmatory
+    evidence_tag: scientific_decision
+    allow_pooling: false
+    release_version: v1.0
+    release_dir: datasets/recovery_performance/features/SoccerMon/v1.0
+    processed_dir: datasets/recovery_performance/processed/SoccerMon
+    expected_run_id: b639e958-9325-4bdc-9889-f2409755e868
+    expected_source_run_id: c652a23f-bc69-4bad-bc28-08742604e095
+    expected_cutoff_policy_id: soc_calendar_D_minus_1
+    feature_table: participant_day_features.csv
+    participant_id_col: player_id
+    anchor_date_col: anchor_date
+    history_end_col: history_end
+    expected_participants: 50
+    expected_teams:
+      TeamA: 27
+      TeamB: 23
+    expected_analytical_anchors: 36500
+    expected_feature_eligible_anchors: 21454
+    expected_eligible_labeled_anchors:
+      day_readiness: 16675
+      day_fatigue: 16670
+      observed7: 20236
+    predictor_allowlist:
+    - last_readiness
+    - age_readiness
+    - last_fatigue
+    - age_fatigue
+    - last_soreness
+    - age_soreness
+    - last_mood
+    - age_mood
+    - last_stress
+    - age_stress
+    - last_sleep_quality
+    - age_sleep_quality
+    - last_sleep_duration
+    - age_sleep_duration
+    - logged_days7
+    - recency28
+    scale_semantics:
+      day_readiness:
+        native_scale:
+        - 1.0
+        - 10.0
+        observed_semantic_range:
+        - 1.0
+        - 10.0
+        zero_policy: source_observations_retained_none_observed_in_v1
+        ordinal_bounds_status: observed_restricted_scale_semantics_unverified
+      day_fatigue:
+        native_scale:
+        - 1.0
+        - 5.0
+        observed_semantic_range:
+        - 1.0
+        - 5.0
+        zero_policy: source_observations_retained_none_observed_in_v1
+        ordinal_bounds_status: observed_restricted_scale_semantics_unverified
+    can_alone_set_app_default: true
+  PMData:
+    track_id: PMData
+    evidence_class: limited_evidence
+    evidence_tag: scientific_decision
+    allow_pooling: false
+    release_version: v1.0
+    release_dir: datasets/recovery_performance/features/PMData/v1.0
+    processed_dir: datasets/recovery_performance/processed/PMData
+    expected_run_id: 8bcc956f-b652-4ad9-b705-b64185e5a905
+    expected_source_run_id: f34a9a46-5074-42c9-ab6e-fc57e9436e76
+    expected_cutoff_policy_id: pmdata_utc_D_minus_1
+    feature_table: manual_features.csv
+    participant_id_col: participant_id
+    anchor_date_col: anchor_date_utc
+    history_end_col: history_end_utc
+    expected_participants: 16
+    expected_teams: {}
+    expected_analytical_anchors: 2195
+    expected_feature_eligible_anchors: 2168
+    expected_eligible_labeled_anchors:
+      day_readiness: 1623
+      day_fatigue: 1691
+      observed7: 2075
+    predictor_allowlist:
+    - last_readiness
+    - age_readiness
+    - last_fatigue
+    - age_fatigue
+    - last_soreness
+    - age_soreness
+    - last_mood
+    - age_mood
+    - last_stress
+    - age_stress
+    - last_sleep_quality
+    - age_sleep_quality
+    - last_sleep_duration_h
+    - age_sleep_duration_h
+    - logged_days7
+    - recency28
+    scale_semantics:
+      day_readiness:
+        native_scale:
+        - 0.0
+        - 10.0
+        observed_semantic_range:
+        - 1.0
+        - 10.0
+        zero_policy: withhold_ambiguous_zero_preserve_structural_and_flags
+        zero_semantics_established: false
+        ordinal_bounds_status: empirical_provisional_from_training_fold_only
+      day_fatigue:
+        native_scale:
+        - 0.0
+        - 5.0
+        observed_semantic_range:
+        - 1.0
+        - 5.0
+        zero_policy: withhold_ambiguous_zero_preserve_structural_and_flags
+        zero_semantics_established: false
+        ordinal_bounds_status: empirical_provisional_from_training_fold_only
+    can_alone_set_app_default: false
+    resolvability_rule: Report CI half-width of baseline-vs-baseline contrasts in
+      E2; if half-width >= delta, PMData candidate tests are exploratory and the baseline
+      is the predetermined product method.
+descriptive_context_only:
+  datasets:
+  - dataset: REST
+    release_dir: datasets/recovery_performance/features/REST/v1.0
+    allowed_use: descriptive_context_only
+    modeling_allowed: false
+    evaluation_allowed: false
+  - dataset: WEEE
+    release_dir: datasets/recovery_performance/features/WEEE/v1.0
+    allowed_use: descriptive_context_only
+    modeling_allowed: false
+    evaluation_allowed: false
+objectives:
+  separate_readiness_and_fatigue: true
+  allow_cross_dataset_pooling: false
+  allow_cross_dataset_scale_harmonisation: false
+  targets:
+    day_readiness:
+      code: O1
+      role: confirmatory
+      horizon_days: 1
+      target_file: target_day_readiness.csv
+      source_metric_pmdata: readiness
+      source_metric_soccermon: readiness
+      shippable_if_accepted: true
+    day_fatigue:
+      code: O2
+      role: secondary
+      horizon_days: 1
+      target_file: target_day_fatigue.csv
+      source_metric_pmdata: fatigue
+      source_metric_soccermon: fatigue
+      flagged_secondary: true
+      shippable_if_accepted: true
+    observed7:
+      code: O3
+      role: research_only
+      horizon_days: 7
+      target_file: target_observed7.csv
+      source_metric_pmdata: readiness
+      source_metric_soccermon: readiness
+      never_mix_with_o1: true
+      shippable_if_accepted: false
+acceptance_criteria:
+  primary_metric:
+    name: participant_level_macro_mae
+    formula: mean_over_participants(mean_abs_error_p)
+    companion_metric: record_level_micro_mae
+    tag: scientific_decision
+  practical_margin:
+    id: C1
+    delta: 0.05
+    metric_definition: relative_macro_mae_skill = 1 - MAE_model / MAE_comparator
+    sensitivity_margins:
+    - 0.0
+    - 0.05
+    - 0.1
+    tag: engineering_threshold
+    note: Not a clinical or minimal important difference (MID).
+  statistical_superiority:
+    id: C2
+    ci_method: participant_cluster_bca_bootstrap
+    ci_level: 0.95
+    bootstrap_resamples: 10000
+    bootstrap_min_resamples: 10000
+    bootstrap_seed: 20261219
+    ci_lower_bound_must_exceed: 0.0
+    permutation_method: one_sided_sign_flip
+    permutation_alpha: 0.025
+    permutation_seed: 20261220
+    require_bootstrap_and_permutation_agree: true
+    soccermon_team_consistency_required: true
+    tag: scientific_decision_with_engineering_threshold
+  participant_consistency:
+    id: C3
+    require_majority_improved: true
+    ties_count_as_not_improved: true
+    report_sign_test: true
+    role: consistency_check_only_not_standalone_evidence
+    tag: engineering_threshold
+  calibration:
+    id: C4
+    nominal_coverage: 0.9
+    min_macro_coverage: 0.85
+    min_micro_coverage: 0.85
+    coverage_denominator: issued_predictions_on_identical_support
+    report_availability_separately: true
+    exclude_uncertainty_dependent_abstention_from_primary: true
+    outward_rounding_for_integer_sets: true
+    tag: engineering_threshold
+  interval_quality:
+    id: C5
+    criterion: mean_interval_score_not_worse_than_comparator
+    alternative_at_equal_coverage: set_size_not_worse_than_comparator
+    tag: scientific_decision
+  leakage:
+    id: C6
+    max_assertion_violations: 0
+    required_audits:
+    - within_participant_target_shuffle
+    - one_day_feature_shift_probe
+    - top_feature_ablation
+    - participant_identity_probe
+    tag: scientific_decision
+  regimes:
+    id: C7
+    learned_model_requires_v1_and_v2: true
+    v3_role: personalization_eligibility_only
+    v3_cannot_rescue_failure: true
+    tag: scientific_decision
+  targets:
+    id: C8
+    confirmatory_target: day_readiness
+    secondary_target: day_fatigue
+    tag: scientific_decision
+  outcome_classes:
+    id: C9
+    accept: all_c1_to_c6_met_on_both_v1_and_v2
+    reject: point_estimate_lt_delta_and_ci_upper_lt_delta_or_any_leakage_or_calibration_failure
+    inconclusive: all_other_outcomes
+    fallback_on_reject_or_inconclusive: retain_best_baseline
+    no_post_hoc_retuning_or_metric_additions: true
+    tag: scientific_decision
+availability_protocols:
+  primary:
+    id: D_minus_1
+    lag_days: 1
+    history_end_offset_days: -1
+    status: retrospective_assumption_actual_reporting_times_unknown
+    used_for_c1_to_c9_acceptance: true
+  sensitivity:
+    id: D_minus_2
+    lag_days: 2
+    history_end_offset_days: -2
+    status: conservative_one_day_lag_sensitivity_reconstructed_from_phase_c
+    changes_acceptance_class: false
+    changes_claim: true
+evaluation_splits:
+  master_seed: 20261219
+  v1_unseen_participant:
+    SoccerMon:
+      outer_scheme: repeated_grouped_kfold_by_participant
+      n_outer_folds: 5
+      n_repeats: 1
+      n_inner_folds: 4
+      inner_scheme: grouped_kfold_by_participant
+      team_sensitivities:
+      - leave_TeamA_out
+      - leave_TeamB_out
+      optional_calendar_blocked_sensitivity: true
+      seed: 20261219
+    PMData:
+      outer_scheme: leave_one_participant_out
+      n_outer_folds: 16
+      n_repeats: 1
+      n_inner_folds: 5
+      inner_scheme: grouped_kfold_by_participant
+      seed: 20261219
+  v2_chronological:
+    max_approved_predictor_lookback_days: 28
+    max_b2_window_days_override: null
+    primary_purge_rule: max(max_approved_predictor_lookback_days, max_b2_window_days)
+      + horizon_days
+    primary_purge_intermediate_days:
+      day_readiness: 29
+      day_fatigue: 29
+      observed7: 35
+    primary_min_anchor_separation_days:
+      day_readiness: 30
+      day_fatigue: 30
+      observed7: 36
+    minimal_gap_rule: min intermediate days so training label_date <= first test history_end
+      (lag_days - 1 + horizon_days)
+    minimal_gap_intermediate_days_d_minus_1:
+      day_readiness: 1
+      day_fatigue: 1
+      observed7: 7
+    minimal_gap_intermediate_days_d_minus_2:
+      day_readiness: 2
+      day_fatigue: 2
+      observed7: 8
+    test_fraction: 0.2
+    n_expanding_folds: 3
+    seed: 20261219
+    tag: engineering_threshold_conservative_embargo
+  v3_prospective_personalization:
+    population_excludes_evaluation_participant: true
+    adaptation_is_strictly_prospective: true
+    retrospective_full_history_fit_allowed: false
+    configurable_history_grid: null
+    provisional_example_history_grid:
+    - 0
+    - 7
+    - 14
+    - 28
+    - 56
+    - 84
+cold_start_and_personalization:
+  s0_below_evaluated_support: abstain_insufficient_history
+  s0_b3_display_rule: descriptive_population_typical_only_not_personal_prediction
+  s1_role: personal_history_context_only_validated_in_v3
+  s2_enable_rule: smallest_h_in_grid_beating_b1_under_c1_c6_in_v3_and_remaining_true_for_larger_h
+  s3_status: disabled_until_prospective_app_data_exist
+  no_unsupported_personal_predictions: true
+baseline_policy:
+  central_tendency_primary: median
+  central_tendency_secondary: mean
+  median_tie_rule: evaluate_unrounded_midpoint_round_for_display_only
+  b2_selection_rule: inner_fold_macro_mae_on_training_participants_only
+  comparator_rule: strongest_applicable_inner_fold_baseline_among_b0_b2_or_b3_cold_start
+  identical_support_required: true
+  implementation_status: deferred_to_e2_2
+excluded_methods:
+  deep_sequence_models: excluded_insufficient_independent_participants_D_E10
+  cross_dataset_pooling: excluded
+  multi_output_primary: deferred_to_ablation_D_E01
+pending_pre_e3_parameters:
+  tag: pending_pre_e3
+  note: Final pre-E3 frozen protocol (original v1.0 and v1.0_frozen_PROPOSED preserved).
+    Conditional and unresolved statuses are semantically enforced by protocol.parse_pre_e3_contract().
+  parameters:
+    analysis_script_hashes_frozen_for_e3:
+      scripts/model_development/model2/__init__.py: ceed3c8986eff62904b80ef01b52626bca37cf81e2846e806b5f7f3c41134a43
+      scripts/model_development/model2/audits.py: 1413ccaf700a67e43c712d6f27e8ebee9611a8f5b64bf19a171643ecacfefd42
+      scripts/model_development/model2/baselines.py: 290432e9f075f2184f430d046cceadb39c0807288c0cbf828a70e414768b68b0
+      scripts/model_development/model2/candidates.py: 957a6bb835a644a547dab1a16e6092774aaeb3878d06bd146f07da732e70b48a
+      scripts/model_development/model2/d2_sensitivity.py: 85893aa66d72f5945ffb37b4bc0154b7aed65a03ec27cc7b340de89235f56862
+      scripts/model_development/model2/data_loader.py: d015279bde764513380f7c8ff5424a1073bde976380792aa4e33cb8817770cd2
+      scripts/model_development/model2/e2_experiment.py: b989347e7db6d912227928da1ff182d73ce161010359591fb10801c8c774de69
+      scripts/model_development/model2/history.py: 4b37f3d057a5de474e5aea1476626f19c126cf262802d6a06279624cca235b68
+      scripts/model_development/model2/metrics.py: e2819de7a923ec5da9883dfdd46de8c4eefd36fc4eb3e91199507d2bfcdfdcbf
+      scripts/model_development/model2/phase_e_pipeline.py: d018f450fbd790aca2128a2fc4cc828ed3f74433de185494801159117ca5d699
+      scripts/model_development/model2/preprocessing.py: 0d5ae7b00481b113c8600745c320429fb301ab8ae04825e6670226a5320e0175
+      scripts/model_development/model2/protocol.py: 8f898c86cf593ce58a66d4be2b26185ac39c8f5db85fa0a016b3584476dbd33c
+      scripts/model_development/model2/reproducibility.py: 47bc274aea3fd14df617025172e145c58b69b7e7444e429bd771f8c2dcc86052
+      scripts/model_development/model2/selection_calibration.py: 53b77c8e7e0330af0227e741339c931b2eebd40bebace89d63fd5de2daaed600
+      scripts/model_development/model2/splits.py: f4a6b2a78490890a80aa090d545e7ccdf45bc3ef17166c31a40b7ab9b45ea146
+      scripts/model_development/model2/tests_codex_core.py: 10349b3c3049cb3c4f8016dd6417c08805ecacfeb34a813461f0cdeb22b3e959
+      scripts/model_development/model2/validate_e2_1.py: f8e3eca3f8857ba1ddf63913aca9d57fdc83970e0be66b2803758863849619e7
+      scripts/model_development/run_phase_e.py: 34da33a17edfcf7e678841cdb42cdcc2490aa474db2b3c57ed821714912da56c
+      scripts/model_development/run_e2.py: e58af44d56c25729b1b3e337e8e232b825ec7be1862b834273b8940d120bf69f
+    b2_min_logged_outcomes: 3
+    b2_window_grid_days:
+    - 7
+    - 14
+    - 28
+    interval_score_definition_final: winkler_interval_score_alpha_0.10_outward_rounded_integer
+    min_train_anchors_per_participant_v2: 10
+    n_min_comparable_participant_labels_pmdata: 10
+    n_min_comparable_participant_labels_soccermon: 20
+    permutation_exact_pmdata: true
+    permutation_resamples_soccermon: 20000
+    pmdata_bvb_ci_half_width_result:
+      delta: 0.05
+      day_readiness_V1_max_hw: 0.140617
+      day_readiness_V2_max_hw: 0.204254
+      day_fatigue_V1_max_hw: 0.165521
+      day_fatigue_V2_max_hw: 0.278622
+      day_readiness_V1_B1_vs_B0_hw: 0.042684
+      day_readiness_V2_B1_vs_B0_hw: 0.105946
+      day_fatigue_V1_B1_vs_B0_hw: 0.034355
+      day_fatigue_V2_B1_vs_B0_hw: 0.21209
+    pmdata_resolvability_disposition: exploratory_only_baseline_remains_predetermined_product_method
+    pmdata_zero_value_semantics_resolution: unresolved_M2-PMD-003_withhold_ambiguous_zero_empirical_provisional_bounds
+    s1_history_trigger: conditional_pending_v3_candidate_curves_do_not_activate_automatically
+    s2_history_trigger: conditional_smallest_h_in_v3_grid_beating_b1_under_c1_c6_else_off
+    staleness_limit_days: 7
+    stratum_coverage_shortfall_limit_pp: 10.0
+    uncertainty_method_primary: split_conformal_isolated_calibration_outward_rounded_integer
+    v3_history_length_grid:
+    - 0
+    - 7
+    - 14
+    - 28
+    - 56
+    - 84
+    v3_min_eval_anchors_per_stratum: 50
+  descriptive_sensitivity_n_min_comparable_labels:
+    PMData: 5
+    SoccerMon: 10
+    cannot_override_primary: true
+    note: Descriptive sensitivity only; C1 macro MAE always uses all evaluated participants.
+  primary_candidate_selection_rule:
+    inner_tuning: nested_grouped_inner_cv_V1_or_chronological_inner_split_V2_zero_outer_test_peek
+    selection: candidates_passing_C1_to_C9_on_both_V1_and_V2_lowest_V1_macro_mae_complexity_tiebreak
+    complexity_order:
+    - ridge
+    - elastic_net
+    - ordinal_prop_odds
+    - hgbt
+    - random_forest
+    - mixed_effects_ri
+    baseline_fallback: retain_strongest_applicable_inner_fold_baseline_if_no_candidate_passes
+  staleness_policy_note: Configurable 7-day staleness limit aligned provisionally
+    with Phase D wellness window; distinct from B0/B1/B2 historical observation windows.
+  conformal_exchangeability_disclosure: No formal exchangeability or finite-sample
+    coverage guarantee claimed under participant dependence or temporal nonexchangeability.
+  min_train_anchors_v2_role: diagnostic_reporting_flag_only_does_not_exclude_participants_from_training_or_evaluation

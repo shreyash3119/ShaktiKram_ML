@@ -1,0 +1,71 @@
+# ShaktiKram ML — Model 3 (Muscle Development) Phase E Protocol v1.0
+# Deterministic muscle-exposure analytics and evidence-informed rules engine.
+# Reconciled against Phase D handoff (D5 v1.0) & Exercise_Muscle_Volume/v1.0.
+# NOT a supervised hypertrophy or muscle-growth prediction model.
+
+protocol_id: model3_phase_e_protocol_v1.0
+protocol_version: "1.0.0"
+model_family: "Model_3_Muscle_Development"
+status: "RECONCILED_FROM_PHASE_D_E1"
+created_date: "2026-12-22"
+
+authorities:
+  phase_e_plan: "docs/model_development_specifications/Model_3_Muscle_Development/ShaktiKram_Model_3_Rules_Engine_Scientific_Plan_v1.0.docx"
+  phase_d_handoff: "docs/feature_engineering_specifications/Model_3_Muscle_Development/Model3_Phase_D_Handoff_v1.0.md"
+  issue_register: "docs/preprocessing_specifications/Model_3_Muscle_Development/model3_open_issues_v1.1.csv"
+  catalogue_release:
+    dir: "datasets/muscle_development/features/Exercise_Muscle_Volume/v1.0"
+    run_id: "aa93938d-ad2c-413d-a66b-6bc5732f28a2"
+    total_exercises: 1324
+    mapped_exercises: 1115
+    unmapped_exercises: 209
+    involvement_links: 3247
+    taxonomy_status: "provisional_unverified"
+
+feature_and_rule_dispositions:
+  accepted: ["M01_direct_sets", "M02_indirect_sets", "M05_frequency", "M06_coverage_diversity", "M07_volume_delta_8w", "M08_consistency_2w", "M13_interruption_context", "M14_sufficiency_gates", "R1_INJURY_GUARD", "R2_DATA_SUFFICIENCY", "R3_INTERRUPTION_CONTEXT", "R4_CONFIG_PREREQUISITE", "R6_CONSISTENCY_AND_DESCRIPTIVE_FALLBACK"]
+  accepted_with_restrictions: ["M10_user_target_gap", "M11_weak_muscle_priority", "R5_WEAK_MUSCLE_PRIORITY"]
+  descriptive_only: ["M09_balance_ratios", "M15_rating_history_deltas", "Northampton_12_Week", "Northampton_Detraining", "Mendeley"]
+  disabled: ["M03_fractional_sets"]
+  deferred: ["M04_rir_sets", "M12_model1_overload"]
+  blocked: ["M16_optimal_volume_bands_M3-013", "supervised_hypertrophy_prediction", "muscle_growth_rate_prediction", "injury_prediction", "automatic_workout_programming"]
+
+rule_precedence:
+  - "R1_INJURY_GUARD"
+  - "R2_DATA_SUFFICIENCY"      # R2a feature availability (descriptive fallback) vs R2b recommendation eligibility
+  - "R3_INTERRUPTION_CONTEXT"
+  - "R4_CONFIG_PREREQUISITE"
+  - "R5_WEAK_MUSCLE_PRIORITY"
+  - "R6_CONSISTENCY_AND_DESCRIPTIVE_FALLBACK"
+
+provisional_thresholds_engineering_defaults:
+  min_classification_coverage: 0.95
+  min_mapping_coverage_global_and_regional: 0.90
+  regional_mapping_coverage_denominator: "reg_mapped_working_sets / (reg_mapped_working_sets + global_unmapped_working_sets)"
+  feature_history_windows_weeks: [1, 2, 4, 8]
+  consistency_min_weeks: 2
+  attention_min_weeks: 4
+  volume_delta_min_weeks: 8
+  rating_freshness_current_days: [0, 14]
+  rating_freshness_aging_days: [15, 28]
+  rating_freshness_stale_gt_days: 28
+  sensitivity_grids:
+    classification_coverage: [0.90, 0.95, 0.98]
+    mapping_coverage: [0.80, 0.90, 0.95]
+    rating_freshness_pairs: [[7, 14], [14, 28], [21, 42]]
+    history_min_weeks: [2, 4, 8]
+
+confidence_states_non_probabilistic:
+  rule: "weakest_relevant_data_quality_component"
+  states:
+    sufficient: "All hard gates pass (R1 clear, R2b pass, rating fresh, target present, no break/partial degradation)."
+    limited: "Hard gates pass with degraded soft input (aging rating, break context, partial mapping note, unknown injury log)."
+    insufficient: "Any hard gate fails (low classification/mapping coverage, <4w history, stale/missing rating, active injury suppression); abstain with reason code."
+
+cross_model_dependencies:
+  model_1: "optional_one_way_context_only_M12_deferred"
+  model_2: "optional_one_way_context_only"
+  model_4: "optional_one_way_context_only"
+  model_3_runs_independently: true
+
+preserved_issues: ["M3-001", "M3-002", "M3-003", "M3-004", "M3-005", "M3-006", "M3-007", "M3-008", "M3-009", "M3-010", "M3-011", "M3-012", "M3-013", "M3-014", "APP-SCHEMA-CONTRACT"]

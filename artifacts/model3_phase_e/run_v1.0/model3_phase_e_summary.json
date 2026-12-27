@@ -1,0 +1,99 @@
+{
+  "schema_version": "model3_phase_e_summary_v1.0",
+  "completed_at_utc": "2026-12-22T18:00:32.224589+00:00",
+  "elapsed_seconds": 0.03,
+  "protocol_sha256": "e822a8a441bd8b8fbc246c0c637e2327ae3b7820950d836a8ff8ceab9eee176c",
+  "catalogue_manifest_sha256": "65a01b32ba72276f29d1b71fda9000e8b25a548d89d14dd09538dd2b3a63ed14",
+  "catalogue_exercise_used": "0009",
+  "indirect_region_verified": "triceps",
+  "scenarios_passed": 11,
+  "scenarios": {
+    "S01_sufficient_weak_and_direct_indirect_sep": {
+      "status": "PASS",
+      "primary_rule": "R5_WEAK_MUSCLE_PRIORITY",
+      "chest_direct": 2,
+      "indirect_reg": "triceps",
+      "indirect_sets": 2,
+      "confidence": "limited"
+    },
+    "S02_sufficient_with_clean_injury_log": {
+      "status": "PASS",
+      "confidence": "sufficient"
+    },
+    "S03_insufficient_history_2w": {
+      "status": "PASS",
+      "primary_rule": "R2_DATA_SUFFICIENCY",
+      "overall_status": "DESCRIPTIVE_ONLY"
+    },
+    "S04_partial_unmapped_retains_known_exposure": {
+      "status": "PASS",
+      "retained_direct": 3,
+      "worst_case_cov": 0.6
+    },
+    "S05_classification_boundary_94_7_vs_95_0": {
+      "status": "PASS",
+      "cov_fail": 0.9473684210526315,
+      "cov_pass": 0.95
+    },
+    "S06_rating_freshness_aging_and_stale": {
+      "status": "PASS",
+      "aging_conf": "limited",
+      "stale_m11": "ABSTAIN"
+    },
+    "S07_average_and_strong_rating_guards": {
+      "status": "PASS",
+      "avg_m11": "NOT_PRIORITY",
+      "strong_m11": "NOT_PRIORITY"
+    },
+    "S08_missing_target_descriptive_fallback": {
+      "status": "PASS",
+      "primary_rule": "R4_CONFIG_PREREQUISITE",
+      "direct_still_reported": 3
+    },
+    "S09_conflicting_rules_injury_wins": {
+      "status": "PASS",
+      "primary_rule": "R1_INJURY_GUARD",
+      "suppressed": "M10;M11"
+    },
+    "S10_break_context_excluded": {
+      "status": "PASS",
+      "break_weeks_8w": 1,
+      "confidence": "limited"
+    },
+    "S11_deterministic_reproducibility": {
+      "status": "PASS",
+      "payload_identical": true
+    }
+  },
+  "sensitivity": {
+    "classification_coverage": {
+      "0.9": "R5_WEAK_MUSCLE_PRIORITY",
+      "0.95": "R2_DATA_SUFFICIENCY",
+      "0.98": "R2_DATA_SUFFICIENCY"
+    },
+    "mapping_coverage": {
+      "0.8": "R2_DATA_SUFFICIENCY",
+      "0.9": "R2_DATA_SUFFICIENCY",
+      "0.95": "R2_DATA_SUFFICIENCY"
+    },
+    "rating_freshness": {
+      "7/14": "stale:ABSTAIN",
+      "14/28": "aging:TRIGGERED",
+      "21/42": "current:TRIGGERED"
+    },
+    "history_min_weeks": {
+      "4": "R5_WEAK_MUSCLE_PRIORITY",
+      "8": "R2_DATA_SUFFICIENCY"
+    }
+  },
+  "blocked_or_deferred_excluded": [
+    "M03_fractional_sets",
+    "M04_rir_sets",
+    "M12_model1_overload",
+    "M16_optimal_volume_bands",
+    "composite_confidence_pct",
+    "hypertrophy_score",
+    "activation_coeff"
+  ],
+  "real_app_export_status": "pending_APP-SCHEMA-CONTRACT"
+}

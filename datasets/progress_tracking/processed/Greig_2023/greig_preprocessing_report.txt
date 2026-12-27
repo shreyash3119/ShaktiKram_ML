@@ -1,0 +1,55 @@
+ShaktiKram_ML — Greig 2023 preprocessing report (REFERENCE-ONLY, study-level)
+======================================================================
+Run ID: 9c699e77-348f-452f-9347-861a914d93b2
+Script: scripts/preprocessing/preprocess_greig.py v0.1.2   Specification: Greig 2023 Preprocessing Specification v1.0
+Processed at (UTC): 2026-12-13T18:58:49+00:00
+
+Licence: CC BY-NC-SA 4.0 (README). Dataset DOI 10.17605/OSF.IO/6DXP5; cite Greig, Aspe, Hall, Comfort, Cooper and Swinton (2023).
+
+INPUTS (read-only)
+  datasets\progress_tracking\raw\Greig_2023\GREIG 2023 The accuracy of load-velocity (DATASET)\GREIG 2023 Meta-analysis data aggregate OSF.csv
+    SHA-256: fe48a32e3d0981aab8dd2ad4010146f2407db49c9e77095bf3b59fdac5ee9f1a
+  datasets\progress_tracking\raw\Greig_2023\GREIG 2023 The accuracy of load-velocity (DATASET)\GREIG 2023 Supplementary file1.xlsx
+    SHA-256: 91c097fa952e0af56243d1c01acc374e5b3ef38210b256219e1237730c1fe339
+  Aggregate CSV encoding used: utf-8-sig; screening sheet: 'Sheet1'
+
+COUNTS
+  Aggregate: 107 rows x 12 columns -> 107 rows; distinct Covidence identifiers: 20
+  Screening metadata: 78 rows x 12 columns -> 78 rows
+  Duplicates (reported, not removed): candidate-key 0; exact 0
+
+MISSING VALUES (aggregate)
+  {'Mean.Pred.Act': 6, 'SEE_Percentage': 13, 'SEE_Percentage_Variance': 13}
+MISSING VALUES (screening)
+  {'Study.Title': 1, 'Study design': 6, 'Population': 7, 'Context': 7, 'Index.test': 7, 'Reference.Test': 7, 'Target.Variable': 7, 'Exclusion comment': 71}
+
+CATEGORY COUNTS (aggregate)
+  Model: {'1': 1, '2': 1, '3': 1, '4': 1, '5': 1, '6': 1, '7': 1, '8': 1, '9': 1, '10': 1, '11': 1, '12': 1, '13': 1, '14': 1, '15': 1, '16': 1, '17': 1, '18': 1, '19': 1, '20': 1, '21': 1, '22': 1, '23': 1, '24': 1, '25': 1, '26': 1, '27': 1, '28': 1, '29': 1, '30': 1, '31': 1, '32': 1, '33': 1, '34': 1, '35': 1, '36': 1, '37': 1, '38': 1, '39': 1, '40': 1, '41': 1, '42': 1, '43': 1, '44': 1, '45': 1, '46': 1, '47': 1, '48': 1, '49': 1, '50': 1, '51': 1, '52': 1, '53': 1, '54': 1, '55': 1, '56': 1, '57': 1, '58': 1, '59': 1, '60': 1, '61': 1, '62': 1, '63': 1, '64': 1, '65': 1, '66': 1, '67': 1, '68': 1, '69': 1, '70': 1, '71': 1, '72': 1, '73': 1, '74': 1, '75': 1, '76': 1, '77': 1, '78': 1, '79': 1, '80': 1, '81': 1, '82': 1, '83': 1, '84': 1, '85': 1, '86': 1, '87': 1, '88': 1, '89': 1, '90': 1, '91': 1, '92': 1, '93': 1, '94': 1, '95': 1, '96': 1, '97': 1, '98': 1, '99': 1, '100': 1, '101': 1, '102': 1, '103': 1, '104': 1, '105': 1, '106': 1, '107': 1}
+  Exercise: {'Deadlift': 24, 'Bench Press': 46, 'Squat': 35, 'Power clean': 2}
+  Modality: {'Free-weight': 90, 'Smith': 17}
+  Data.source: {'Author': 61, 'Digitised': 46}
+
+KNOWN LIMITATIONS AND UNRESOLVED ISSUES
+  - Study-level aggregate data; it cannot train a participant-level model.
+  - Whether Mean.Pred.Act equals Criterion.Mean is unconfirmed (M1-007).
+  - The README lists the aggregate file as xlsx; the supplied file is a CSV (M1-020).
+  - The participant-level file Meta_Data_Update.csv is not available (M1-006).
+
+SUPPLEMENTARY EVIDENCE COPIED (7 files, hashes verified):
+  README.txt
+  GREIG 2023 Load-velocity meta-analysis protocol OSF.pdf
+  GREIG 2023 Supplementary file2.docx
+  GREIG 2023 Supplementary file3.docx
+  GREIG 2023 Supplementary file4.docx
+  Code for analyses\One Stage IPD LG V3.R
+  Code for analyses\Two stage meta-analysis script LG V4.R
+
+VALIDATION
+  [PASS] V01: All nine source SHA-256 hashes unchanged after staging
+  [PASS] V02: headers match the specification (aggregate exact; screening compared after trimming)
+  [PASS] V03: aggregate rows 107 (observed: 107)
+  [PASS] V04: screening rows 78 (observed: 78)
+  [PASS] V05: non-numeric text in numeric columns: {'Mean.Pred.Act': 0, 'SEE.Est': 0, 'SEE_Percentage': 0, 'SEE_Percentage_Variance': 0, 'SEE_Var': 0}
+  [PASS] V06: Audited outcome missingness and exact duplicate groups: {'Model': 0, 'Author': 0, 'Covidence.identifier': 0, 'Study': 0, 'Mean.Pred.Act': 6, 'Exercise': 0, 'Modality': 0, 'Data.source': 0, 'SEE.Est': 0, 'SEE_Percentage': 13, 'SEE_Percentage_Variance': 13, 'SEE_Var': 0}, 0
+  [PASS] V07: Audited category counts: {'Model': {'1': 1, '2': 1, '3': 1, '4': 1, '5': 1, '6': 1, '7': 1, '8': 1, '9': 1, '10': 1, '11': 1, '12': 1, '13': 1, '14': 1, '15': 1, '16': 1, '17': 1, '18': 1, '19': 1, '20': 1, '21': 1, '22': 1, '23': 1, '24': 1, '25': 1, '26': 1, '27': 1, '28': 1, '29': 1, '30': 1, '31': 1, '32': 1, '33': 1, '34': 1, '35': 1, '36': 1, '37': 1, '38': 1, '39': 1, '40': 1, '41': 1, '42': 1, '43': 1, '44': 1, '45': 1, '46': 1, '47': 1, '48': 1, '49': 1, '50': 1, '51': 1, '52': 1, '53': 1, '54': 1, '55': 1, '56': 1, '57': 1, '58': 1, '59': 1, '60': 1, '61': 1, '62': 1, '63': 1, '64': 1, '65': 1, '66': 1, '67': 1, '68': 1, '69': 1, '70': 1, '71': 1, '72': 1, '73': 1, '74': 1, '75': 1, '76': 1, '77': 1, '78': 1, '79': 1, '80': 1, '81': 1, '82': 1, '83': 1, '84': 1, '85': 1, '86': 1, '87': 1, '88': 1, '89': 1, '90': 1, '91': 1, '92': 1, '93': 1, '94': 1, '95': 1, '96': 1, '97': 1, '98': 1, '99': 1, '100': 1, '101': 1, '102': 1, '103': 1, '104': 1, '105': 1, '106': 1, '107': 1}, 'Exercise': {'Deadlift': 24, 'Bench Press': 46, 'Squat': 35, 'Power clean': 2}, 'Modality': {'Free-weight': 90, 'Smith': 17}, 'Data.source': {'Author': 61, 'Digitised': 46}}
+  [PASS] V08: Staged schemas, rows, order, transformation log and seven evidence files verified

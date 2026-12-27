@@ -1,0 +1,30 @@
+{
+  "schema_version": "skx_ml_parity_v1.0",
+  "model_id": "m3",
+  "generated_by": "python_reference",
+  "generated_at_utc": "2026-12-23T10:32:02.058673+00:00",
+  "source_scripts": {
+    "engineer_model3_app.py": "114443996cead0ea55ea35e5919a9ca8ba4c1a6e633c366c4f111434a23b1016",
+    "engineer_model3_rules.py": "a393dd28659e0750db6524494bfcb12ace536c72ddaf40a80cf96be79614dca8"
+  },
+  "files": {
+    "m3_rules_and_exposure_contracts.json": {
+      "sha256": "3de4a4a591d1317df9d371f41111d4e05bc93d80d64648c2eb5aaa4b7809e7f5",
+      "function": "model3_exposure_and_rules_contracts",
+      "case_count": 13,
+      "tolerance": {
+        "kind": "exact"
+      }
+    },
+    "m3_target_conversion.json": {
+      "sha256": "107294b8c0e5554c72beb493611d3ce5d19ebc63034378dc13b3ddf8c1a531aa",
+      "function": "convert_4w_target_to_weekly",
+      "case_count": 2,
+      "tolerance": {
+        "kind": "abs",
+        "abs_tol": 1e-09
+      }
+    }
+  },
+  "total_cases": 15
+}

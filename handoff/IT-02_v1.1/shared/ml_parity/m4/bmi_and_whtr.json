@@ -1,0 +1,87 @@
+{
+  "function": "compute_bmi_and_whtr",
+  "cases": [
+    {
+      "name": "bmi_whtr_valid_male",
+      "input": {
+        "weight_kg": 73.0,
+        "height_cm": 174.0,
+        "waist_cm": 82.0,
+        "sex_code": "M"
+      },
+      "expect": {
+        "bmi": 24.111507464658473,
+        "whtr": 0.47126436781609193,
+        "whtr_availability_status": "available"
+      }
+    },
+    {
+      "name": "whtr_available_when_sex_null_rfm_abstains",
+      "input": {
+        "weight_kg": 73.0,
+        "height_cm": 174.0,
+        "waist_cm": 82.0,
+        "sex_code": null,
+        "age_years": 21
+      },
+      "expect": {
+        "whtr": 0.47126436781609193,
+        "whtr_availability_status": "available",
+        "rfm_availability_status": "abstained",
+        "rfm_reason_code": "MISSING_SEX"
+      }
+    },
+    {
+      "name": "whtr_abstains_missing_waist",
+      "input": {
+        "weight_kg": 73.0,
+        "height_cm": 174.0,
+        "waist_cm": null,
+        "sex_code": "M"
+      },
+      "expect": {
+        "whtr": null,
+        "whtr_availability_status": "abstained",
+        "whtr_reason_code": "MISSING_WAIST"
+      }
+    },
+    {
+      "name": "whtr_abstains_missing_height",
+      "input": {
+        "weight_kg": 73.0,
+        "height_cm": null,
+        "waist_cm": 82.0,
+        "sex_code": "M"
+      },
+      "expect": {
+        "whtr": null,
+        "whtr_availability_status": "abstained",
+        "whtr_reason_code": "MISSING_HEIGHT"
+      }
+    },
+    {
+      "name": "bmi_real_hist_172cm_78kg",
+      "input": {
+        "weight_kg": 78.0,
+        "height_cm": 172.0,
+        "waist_cm": null
+      },
+      "expect": {
+        "bmi": 26.365603028664147,
+        "whtr": null
+      }
+    },
+    {
+      "name": "bmi_real_hist_172cm_73kg",
+      "input": {
+        "weight_kg": 73.0,
+        "height_cm": 172.0,
+        "waist_cm": null
+      },
+      "expect": {
+        "bmi": 24.675500270416443,
+        "whtr": null
+      }
+    }
+  ]
+}

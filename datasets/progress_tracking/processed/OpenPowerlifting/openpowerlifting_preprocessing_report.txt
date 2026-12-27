@@ -1,0 +1,50 @@
+Run ID: 40f0f8a5-9def-486d-a699-c5766e20950a
+ShaktiKram_ML — OpenPowerlifting preprocessing report
+======================================================================
+Script: scripts/preprocessing/preprocess_openpowerlifting.py v0.1.1   Specification: OpenPowerlifting Preprocessing Specification v1.1
+Processed at (UTC): 2026-12-13T18:51:42+00:00
+Mode: FULL RUN
+
+INPUT (read-only)
+  datasets\progress_tracking\raw\OpenPowerlifting\openpowerlifting-2026-11-07\openpowerlifting-2026-11-07-f93a530c.csv
+    SHA-256 before: f6b6ce46917a4c0ea2972111f4b98e310ee8091b3cd06c5eb4258958ceb4bb46
+    SHA-256 after : f6b6ce46917a4c0ea2972111f4b98e310ee8091b3cd06c5eb4258958ceb4bb46
+    Expected SHA-256 supplied: f6b6ce46917a4c0ea2972111f4b98e310ee8091b3cd06c5eb4258958ceb4bb46
+
+COUNTS
+  Source records read: 4,063,068  -> competition_results rows: 4,063,068 (excluded: 0)
+  Distinct lifter_id values: not computed (constant-memory design; derive from the output if needed)
+  lift_attempts rows (re-read from the staged file): 14,125,985; competition_results rows (re-read): 4,063,068
+  Populated attempt cells: 14,125,985; unparsable (counted, not written): 0
+  Attempt cells: positive 10,636,128; negative 3,489,857; zero 0; populated for a lift not applicable to the Event (not output): 0
+  Zero-valued attempts retained for review (is_successful empty): 0
+
+Duplicate groups / excess records (all retained): {'exact': [3753, 4239], 'candidate': [193204, 202897]}
+Candidate key: lifter_id, Date, Federation, MeetName, Event, Equipment
+EVENT COUNTS
+  {'BD': 76375, 'B': 804764, 'SBD': 2934460, 'D': 220731, 'S': 20027, 'SB': 4187, 'SD': 2524}
+EQUIPMENT COUNTS
+  {'Unlimited': 324709, 'Raw': 1946454, 'Single-ply': 1416706, 'Wraps': 243553, 'Multi-ply': 131527, 'Straps': 119}
+
+MISSING VALUES BY SOURCE COLUMN (empty strings)
+  {'BirthYearClass': 1379414, 'Squat1Kg': 2724648, 'Squat2Kg': 2738559, 'Squat3Kg': 2770347, 'Squat4Kg': 4052989, 'Best3SquatKg': 1231975, 'Bench1Kg': 2124257, 'Bench2Kg': 2146718, 'Bench3Kg': 2202068, 'Bench4Kg': 4038168, 'Deadlift1Kg': 2565339, 'Deadlift2Kg': 2590579, 'Deadlift3Kg': 2642571, 'Deadlift4Kg': 4034588, 'Goodlift': 609840, 'State': 3190776, 'ParentFederation': 1597848, 'Best3DeadliftKg': 1021703, 'Age': 1466115, 'AgeClass': 1092226, 'Best3BenchKg': 457152, 'Tested': 966484, 'MeetState': 1190368, 'TotalKg': 271360, 'Dots': 297599, 'Wilks': 297599, 'Glossbrenner': 297599, 'Country': 100225, 'WeightClassKg': 60378, 'Division': 3821, 'BodyweightKg': 44454, 'MeetTown': 570061}
+
+VALIDATION
+  [PASS] V01: source CSV unchanged (SHA-256 before == after)
+  [PASS] V02: header matches the specification (42 columns)
+  [PASS] V03: staged lift_attempts rows 14,125,985 == populated applicable attempt cells 14,125,985
+  [PASS] V04: populated attempt cells 14,125,985 == numeric 14,125,985 + unparsable 0
+  [PASS] V05: applicable 14,125,985 + non-applicable 0 == numeric 14,125,985
+  [PASS] V06: staged competition_results rows 4,063,068 == source records read 4,063,068
+  [PASS] V07: records 4,063,068 (audited release: 4,063,068)
+  [PASS] V08: populated cells positive/negative/zero/total = 10,636,128/3,489,857/0/14,125,985 (audit: 10,636,128/3,489,857/0/14,125,985)
+  [PASS] V09: unknown Event values {}; unparsable attempt cells 0; blank Names 0
+  [PASS] V10: Malformed/non-finite attempt cells: 0
+  [PASS] V11: Invalid ISO meet dates retained: 0
+  [PASS] V12: Unmapped events: {}
+
+KNOWN LIMITATIONS AND UNRESOLVED ISSUES
+  - M1-008: Audited source SHA-256 recorded in the issue register. Compare full-run manifest before owner sign-off.
+  - M1-019: lifter_id is name-based; spelling variants cannot be linked; same-name lifters are separated only where the source added #n.
+  - Competition best-of attempts, not training logs; powerlifters only; self-selected population.
+  - Passing these checks does not validate the dataset for modelling.

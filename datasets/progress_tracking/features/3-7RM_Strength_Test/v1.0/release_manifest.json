@@ -1,0 +1,197 @@
+{
+  "dataset": "3-7RM_Strength_Test",
+  "run_id": "5e16ae59-fe99-49b6-ad62-82f2ecd42aa4",
+  "source_run_id": "43cddb99-6b04-4213-97d6-560f98130aa2",
+  "version": "0.1.1",
+  "specification": "3-7RM_Phase_D_v1.0.md",
+  "specification_version": "1.0",
+  "utc": "2026-12-15T13:56:38.693174+00:00",
+  "processed_dir": "F:\\Projects\\ShaktiKram_ML\\datasets\\progress_tracking\\processed\\3-7RM_Strength_Test",
+  "inputs_sha256_before_and_after": {
+    "F:\\Projects\\ShaktiKram_ML\\datasets\\progress_tracking\\processed\\3-7RM_Strength_Test\\exercise_performance.csv": "b980b0c312d4d85d3239ebed2f704e74191ee3b51a8f99274bf00a414e4b514a",
+    "F:\\Projects\\ShaktiKram_ML\\datasets\\progress_tracking\\processed\\3-7RM_Strength_Test\\participant_profile.csv": "5e225a6895d24bc0ab88892439b86eb31f583dcf97eeba687b1a0e79546a9109",
+    "F:\\Projects\\ShaktiKram_ML\\datasets\\progress_tracking\\processed\\3-7RM_Strength_Test\\anthropometric_profile.csv": "d47998dfb0ba02dc369f934faab66c5afca0322fdcce8e544e62ffae9c06b66f",
+    "F:\\Projects\\ShaktiKram_ML\\docs\\feature_engineering_specifications\\Model_1_Progress_Tracking\\3-7RM_Phase_D_v1.0.md": "cad92d147aee677966b0858ffdeac0ed85f2a8b0a84c9a5a819ad7c38cfa5378",
+    "F:\\Projects\\ShaktiKram_ML\\docs\\preprocessing_specifications\\Model_1_Progress_Tracking\\ShaktiKram_Model_1_Issue_Register_v1_2.csv": "bdba5aa59340fdddca8bbf7405e3d1ee1506182749d3c62a17fd6c8526ac45fc",
+    "F:\\Projects\\ShaktiKram_ML\\scripts\\feature_engineering\\model1_common.py": "6a348d5e4c2a9e9fd4be8f1318412be337dc7504bb90123cae1638346b38a305",
+    "F:\\Projects\\ShaktiKram_ML\\scripts\\feature_engineering\\engineer_3_7rm.py": "8dd9deb819b2ac922cafc8ba43faea25725d041b64b30efb81461d818710b8bb"
+  },
+  "counts": {
+    "participants": 28,
+    "source_performance_rows": 420,
+    "primary_norm_eligible": 411,
+    "flagged_reps_outside_3_7": 9,
+    "group_c_ratio_rows": 383,
+    "primary_descriptive_stat_rows": 450
+  },
+  "outputs": {
+    "strength_3_7rm_features.csv": {
+      "columns": [
+        "subject_id",
+        "exercise",
+        "sex_code",
+        "sex",
+        "age",
+        "body_mass_kg",
+        "height_m",
+        "training_experience_years",
+        "load_kg",
+        "reps",
+        "qa_flag",
+        "primary_norm_eligible",
+        "exclusion_reason",
+        "cand_e1rm_epley_kg",
+        "cand_e1rm_brzycki_kg",
+        "cand_e1rm_lombardi_kg",
+        "cand_e1rm_mayhew_kg",
+        "cand_rel_strength_epley",
+        "cand_rel_strength_brzycki",
+        "cand_rel_strength_lombardi",
+        "cand_rel_strength_mayhew"
+      ],
+      "rows": 420,
+      "sha256": "4781f5b0fbd8d990bdc7c304566d61fe359b34fda1638d669941145958238f91"
+    },
+    "descriptive_norms_primary.csv": {
+      "columns": [
+        "exercise",
+        "sex_code",
+        "sex",
+        "metric",
+        "unit",
+        "n_records",
+        "n_participants",
+        "median",
+        "q25",
+        "q75",
+        "iqr",
+        "min",
+        "max",
+        "sample_scope_note"
+      ],
+      "rows": 450,
+      "sha256": "8639381f02849a84e9f2c96c87d826161f758cc69eb2ab6f0b498a81b2aa7791"
+    },
+    "flagged_reps_separate_summary.csv": {
+      "columns": [
+        "subject_id",
+        "exercise",
+        "sex_code",
+        "sex",
+        "body_mass_kg",
+        "load_kg",
+        "reps",
+        "qa_flag",
+        "exclusion_reason",
+        "cand_e1rm_epley_kg",
+        "cand_e1rm_brzycki_kg",
+        "cand_e1rm_lombardi_kg",
+        "cand_e1rm_mayhew_kg",
+        "cand_rel_strength_epley",
+        "cand_rel_strength_brzycki",
+        "cand_rel_strength_lombardi",
+        "cand_rel_strength_mayhew"
+      ],
+      "rows": 9,
+      "sha256": "d2629ab0d13d27e0c1a937ad0c762fd96ee9656b647868dfa089a6fb1bafc6e6"
+    },
+    "cross_exercise_ratios_group_c.csv": {
+      "columns": [
+        "subject_id",
+        "exercise",
+        "reference_exercise",
+        "sex_code",
+        "sex",
+        "primary_norm_eligible",
+        "ratio_epley_vs_bench",
+        "ratio_brzycki_vs_bench",
+        "ratio_lombardi_vs_bench",
+        "ratio_mayhew_vs_bench",
+        "group_classification",
+        "scope_note"
+      ],
+      "rows": 383,
+      "sha256": "8578cef37fb96d92b15a99074b0eede7daf460b3771b530c8a9414fa892aeaba"
+    },
+    "coverage_eligibility.csv": {
+      "columns": [
+        "subject_id",
+        "exercise",
+        "qa_flag",
+        "reps",
+        "body_mass_valid",
+        "primary_norm_eligible",
+        "exclusion_reason"
+      ],
+      "rows": 420,
+      "sha256": "ebbefe3dcd4aa213366976587f9ecdde6057bef6fb4ca4b7d275c3f46e539a7d"
+    },
+    "lineage.csv": {
+      "columns": [
+        "subject_id",
+        "exercise",
+        "source_run_id",
+        "performance_file",
+        "performance_row",
+        "profile_file",
+        "profile_row",
+        "disposition"
+      ],
+      "rows": 420,
+      "sha256": "c55ed6bfb6213cb51e4da277901d0259939e1f5b25431087068297f8756fd89c"
+    },
+    "feature_definitions.csv": {
+      "columns": [
+        "feature_id",
+        "group",
+        "grain",
+        "unit",
+        "formula_or_rule",
+        "status",
+        "restriction_note"
+      ],
+      "rows": 9,
+      "sha256": "a126ba45993d870dd686502b5ee4b4e6b90eb5c402543b6bfd0b08fdff95c4a0"
+    },
+    "validation_results.csv": {
+      "columns": [
+        "run_id",
+        "check_id",
+        "description",
+        "expected",
+        "actual",
+        "status"
+      ],
+      "rows": 14,
+      "sha256": "e1050101ec2718f323d89b12f1c7ba830cd482c1813099e75692e386bfa38233"
+    },
+    "unresolved_issues.csv": {
+      "columns": [
+        "issue_id",
+        "status",
+        "disposition",
+        "evidence_reference"
+      ],
+      "rows": 8,
+      "sha256": "f7f33e5b9d4074364c821ed96e51b1ac3b1e845156696fba3df9480624dc2383"
+    },
+    "transformation_log.csv": {
+      "columns": [
+        "run_id",
+        "output_table",
+        "operation",
+        "rows_out"
+      ],
+      "rows": 9,
+      "sha256": "2b66b41e2fe2d6e14498963eff5a35dff71639db898ae513e0d13d7dcdea4fc4"
+    }
+  },
+  "validation_passed": 14,
+  "status": "PASS with documented restrictions",
+  "restrictions": [
+    "Supplementary descriptive reference only (n=28); no population-wide norms or supervised ML targets.",
+    "No default e1RM formula selected in Phase D (all four candidate formulas preserved).",
+    "M1-005 anthropometric units and M1-021 body_fat_pct blocked (Group D).",
+    "M1-016 licence/DOI unverified; do not redistribute outputs."
+  ]
+}

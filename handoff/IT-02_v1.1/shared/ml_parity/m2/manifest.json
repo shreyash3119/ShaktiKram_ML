@@ -1,0 +1,20 @@
+{
+  "schema_version": "skx_ml_parity_v1.0",
+  "model_id": "m2",
+  "generated_by": "python_reference",
+  "generated_at_utc": "2026-12-23T10:32:02.058673+00:00",
+  "source_scripts": {
+    "model2_phase_e_protocol_v1.0_frozen.yaml": "9fc8fea1709368fcdee1af364a42acb3e2041bb73b02612b1c5a630ec36945da"
+  },
+  "files": {
+    "m2_descriptive_and_stub_contracts.json": {
+      "sha256": "d19328b135a6605ec60aed4f54a1ac6307e42f9caefbf04f440ed314c3f4c31a",
+      "function": "m2_envelope_and_eligibility",
+      "case_count": 13,
+      "tolerance": {
+        "kind": "exact"
+      }
+    }
+  },
+  "total_cases": 13
+}

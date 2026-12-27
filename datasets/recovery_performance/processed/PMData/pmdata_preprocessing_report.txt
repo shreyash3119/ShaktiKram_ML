@@ -1,0 +1,33 @@
+PMData 0.1.0 | 2026-12-11T18:07:22.556368+00:00 | f34a9a46-5074-42c9-ab6e-fc57e9436e76 | WARN
+[PASS] Input inventory and schemas checked
+[PASS] Staged row counts and record locators reconciled
+[PASS] Before/after raw SHA-256 matched
+[PASS] 643 food images excluded
+[WARN] exact_duplicate: 10
+[WARN] repeated_candidate_key: 23
+[WARN] coverage_gap: 5
+[WARN] M2-PMD-001: 1
+[WARN] M2-PMD-002: 1
+[WARN] M2-PMD-003: 1
+[WARN] M2-PMD-004: 1
+[WARN] M2-PMD-005: 1
+pmdata_fitbit_sleep_score.csv: 1836 rows
+pmdata_food_reporting.csv: 1569 rows
+pmdata_injury_records.csv: 225 rows
+pmdata_session_rpe.csv: 783 rows
+pmdata_daily_wellness.csv: 1747 rows
+pmdata_participant_profile.csv: 16 rows
+pmdata_fitbit_calories.csv.gz: 3377529 rows
+pmdata_fitbit_distance.csv.gz: 1534705 rows
+pmdata_fitbit_exercise.csv.gz: 2440 rows
+pmdata_fitbit_heart_rate.csv.gz: 20991392 rows
+pmdata_fitbit_lightly_active_minutes.csv.gz: 2244 rows
+pmdata_fitbit_moderately_active_minutes.csv.gz: 2396 rows
+pmdata_fitbit_resting_heart_rate.csv.gz: 1803 rows
+pmdata_fitbit_sedentary_minutes.csv.gz: 2396 rows
+pmdata_fitbit_sleep.csv.gz: 2064 rows
+pmdata_fitbit_steps.csv.gz: 1534705 rows
+pmdata_fitbit_time_in_heart_rate_zones.csv.gz: 2178 rows
+pmdata_fitbit_very_active_minutes.csv.gz: 2396 rows
+PMData: A Sports Logging Dataset (https://datasets.simula.no/pmdata/)
+CC BY-NC 4.0 (non-commercial), per project dataset decision table; verify attribution before redistribution or deployment.

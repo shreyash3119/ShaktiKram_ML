@@ -1,0 +1,209 @@
+{
+  "function": "compute_app_analytics_contracts",
+  "cases": [
+    {
+      "name": "warmup_excluded_and_zero_wt_bw_excluded",
+      "input": {
+        "sets": [
+          {
+            "user_id": "u1",
+            "session_id": "s1",
+            "session_exercise_id": "se1",
+            "exercise_id": "ex_sq",
+            "equipment_type": "barbell",
+            "session_date": "2026-11-01",
+            "set_order": "1",
+            "weight_kg": "60",
+            "reps": "5",
+            "is_warmup": "true"
+          },
+          {
+            "user_id": "u1",
+            "session_id": "s1",
+            "session_exercise_id": "se1",
+            "exercise_id": "ex_sq",
+            "equipment_type": "barbell",
+            "session_date": "2026-11-01",
+            "set_order": "2",
+            "weight_kg": "100",
+            "reps": "5",
+            "is_warmup": "false"
+          },
+          {
+            "user_id": "u1",
+            "session_id": "s1",
+            "session_exercise_id": "se1",
+            "exercise_id": "ex_sq",
+            "equipment_type": "barbell",
+            "session_date": "2026-11-01",
+            "set_order": "3",
+            "weight_kg": "100",
+            "reps": "12",
+            "is_warmup": "false"
+          },
+          {
+            "user_id": "u1",
+            "session_id": "s1",
+            "session_exercise_id": "se2",
+            "exercise_id": "ex_pu",
+            "equipment_type": "pull_up_bar",
+            "session_date": "2026-11-01",
+            "set_order": "1",
+            "weight_kg": "0",
+            "reps": "8",
+            "is_warmup": "false"
+          }
+        ],
+        "formula": "epley",
+        "body_mass_kg": 75.0
+      },
+      "expect": {
+        "app_set_rows": 3,
+        "warmup_rows": 1,
+        "working_rows": 2,
+        "low_conf_rows": 1,
+        "session_best_e1rm_kg": 116.66666666666667,
+        "session_volume_load_kg": 1700.0,
+        "rel_strength": 1.5555555555555556
+      }
+    },
+    {
+      "name": "delete_set_invalidates_session_volume_and_best",
+      "input": {
+        "sets_after_delete": [
+          {
+            "user_id": "u1",
+            "session_id": "s1",
+            "session_exercise_id": "se1",
+            "exercise_id": "ex_sq",
+            "equipment_type": "barbell",
+            "session_date": "2026-11-01",
+            "set_order": "1",
+            "weight_kg": "60",
+            "reps": "5",
+            "is_warmup": "true"
+          },
+          {
+            "user_id": "u1",
+            "session_id": "s1",
+            "session_exercise_id": "se1",
+            "exercise_id": "ex_sq",
+            "equipment_type": "barbell",
+            "session_date": "2026-11-01",
+            "set_order": "2",
+            "weight_kg": "100",
+            "reps": "5",
+            "is_warmup": "false"
+          },
+          {
+            "user_id": "u1",
+            "session_id": "s1",
+            "session_exercise_id": "se2",
+            "exercise_id": "ex_pu",
+            "equipment_type": "pull_up_bar",
+            "session_date": "2026-11-01",
+            "set_order": "1",
+            "weight_kg": "0",
+            "reps": "8",
+            "is_warmup": "false"
+          }
+        ],
+        "formula": "epley"
+      },
+      "expect": {
+        "session_best_e1rm_kg_after": 116.66666666666667,
+        "session_volume_load_kg_after": 500.0,
+        "changed_from_original": true
+      }
+    },
+    {
+      "name": "canonical_set_order_separate_warmup_working",
+      "input": {
+        "raw_rows": [
+          {
+            "session_id": "s1",
+            "session_exercise_id": "se1",
+            "set_type": "working",
+            "set_number": 1,
+            "recorded_at_utc": "2026-11-01T10:05:00+00:00",
+            "set_id": "a"
+          },
+          {
+            "session_id": "s1",
+            "session_exercise_id": "se1",
+            "set_type": "warmup",
+            "set_number": 1,
+            "recorded_at_utc": "2026-11-01T10:01:00+00:00",
+            "set_id": "b"
+          }
+        ]
+      },
+      "expect": {
+        "ordered_set_ids": [
+          "b",
+          "a"
+        ],
+        "sequential_set_orders": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "name": "same_date_multi_session_distinct_ids",
+      "input": {
+        "session_ids": [
+          "s_am",
+          "s_pm"
+        ],
+        "session_date": "2026-11-01"
+      },
+      "expect": {
+        "merge_allowed": false,
+        "distinct_session_count": 2
+      }
+    },
+    {
+      "name": "unknown_legacy_exercise_type_contract",
+      "input": {
+        "exercise_type_raw": "",
+        "type_confirmed_at": null
+      },
+      "expect": {
+        "effective_type": "unknown",
+        "treat_as_verified_weighted": false
+      }
+    },
+    {
+      "name": "assisted_duration_semantics_contract",
+      "input": {
+        "exercise_types": [
+          "weighted",
+          "bodyweight",
+          "weighted_bodyweight",
+          "assisted",
+          "duration"
+        ]
+      },
+      "expect": {
+        "assisted_lower_is_better": true,
+        "duration_uses_duration_s": true,
+        "bodyweight_no_assumed_mass": true
+      }
+    },
+    {
+      "name": "f14_plateau_and_o3_hgbt_disabled",
+      "input": {
+        "outputs": [
+          "f14_plateau",
+          "o3_hgbt_competition"
+        ]
+      },
+      "expect": {
+        "f14_availability": "disabled",
+        "o3_app_active": false,
+        "o3_scientific_eligibility": "research_only"
+      }
+    }
+  ]
+}

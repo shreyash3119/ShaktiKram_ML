@@ -1,0 +1,109 @@
+{
+  "run_id": "40f0f8a5-9def-486d-a699-c5766e20950a",
+  "release": "openpowerlifting-2026-11-07-f93a530c",
+  "implementation_version": "0.1.1",
+  "specification": "OpenPowerlifting Preprocessing Specification v1.1",
+  "script_sha256": "03f499038818d5eaccc8d2323b2fd83db1a74b97dfa217b29e1ae04c34b1ac7b",
+  "mode": "full",
+  "source": "F:\\Projects\\ShaktiKram_ML\\datasets\\progress_tracking\\raw\\OpenPowerlifting\\openpowerlifting-2026-11-07\\openpowerlifting-2026-11-07-f93a530c.csv",
+  "output_dir": "F:\\Projects\\ShaktiKram_ML\\datasets\\progress_tracking\\processed\\OpenPowerlifting",
+  "cwd": "F:\\Projects\\ShaktiKram_ML",
+  "argv": [
+    "--source",
+    ".\\datasets\\progress_tracking\\raw\\OpenPowerlifting\\openpowerlifting-2026-11-07\\openpowerlifting-2026-11-07-f93a530c.csv",
+    "--output-dir",
+    ".\\datasets\\progress_tracking\\processed\\OpenPowerlifting",
+    "--expected-sha256",
+    "f6b6ce46917a4c0ea2972111f4b98e310ee8091b3cd06c5eb4258958ceb4bb46"
+  ],
+  "source_sha256_before": "f6b6ce46917a4c0ea2972111f4b98e310ee8091b3cd06c5eb4258958ceb4bb46",
+  "source_sha256_after": "f6b6ce46917a4c0ea2972111f4b98e310ee8091b3cd06c5eb4258958ceb4bb46",
+  "competition_rows": 4063068,
+  "applicable_attempt_rows": 14125985,
+  "counts": {
+    "rows": 4063068,
+    "populated": 14125985,
+    "all_positive": 10636128,
+    "out_positive": 10636128,
+    "all_negative": 3489857,
+    "out_negative": 3489857
+  },
+  "duplicate_counts_groups_and_excess": {
+    "exact": [
+      3753,
+      4239
+    ],
+    "candidate": [
+      193204,
+      202897
+    ]
+  },
+  "validation": [
+    [
+      "V01",
+      "PASS",
+      "source CSV unchanged (SHA-256 before == after)"
+    ],
+    [
+      "V02",
+      "PASS",
+      "header matches the specification (42 columns)"
+    ],
+    [
+      "V03",
+      "PASS",
+      "staged lift_attempts rows 14,125,985 == populated applicable attempt cells 14,125,985"
+    ],
+    [
+      "V04",
+      "PASS",
+      "populated attempt cells 14,125,985 == numeric 14,125,985 + unparsable 0"
+    ],
+    [
+      "V05",
+      "PASS",
+      "applicable 14,125,985 + non-applicable 0 == numeric 14,125,985"
+    ],
+    [
+      "V06",
+      "PASS",
+      "staged competition_results rows 4,063,068 == source records read 4,063,068"
+    ],
+    [
+      "V07",
+      "PASS",
+      "records 4,063,068 (audited release: 4,063,068)"
+    ],
+    [
+      "V08",
+      "PASS",
+      "populated cells positive/negative/zero/total = 10,636,128/3,489,857/0/14,125,985 (audit: 10,636,128/3,489,857/0/14,125,985)"
+    ],
+    [
+      "V09",
+      "PASS",
+      "unknown Event values {}; unparsable attempt cells 0; blank Names 0"
+    ],
+    [
+      "V10",
+      "PASS",
+      "Malformed/non-finite attempt cells: 0"
+    ],
+    [
+      "V11",
+      "PASS",
+      "Invalid ISO meet dates retained: 0"
+    ],
+    [
+      "V12",
+      "PASS",
+      "Unmapped events: {}"
+    ]
+  ],
+  "outputs_sha256": {
+    "competition_results.csv": "69a6cdde9ea8c0d30d6d17c09e1090e5244094037a0604634b51e095375eb91a",
+    "lift_attempts.csv.gz": "88e789b55da5a63cf46462ab9f8ac928ff5afc2ffcfb5fb1d52c3bc70d8ed415",
+    "openpowerlifting_preprocessing_report.txt": "e4ba9fb13bd2d5a2a7ab1758628391e71e9fe05c265212015684c4803ddb4230",
+    "openpowerlifting_transformation_log.csv": "c0caa7072083dc8cd6ace9605090e1c845cad11d623c94132ced6cf517aa5e82"
+  }
+}

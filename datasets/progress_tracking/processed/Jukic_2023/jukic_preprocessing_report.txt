@@ -1,0 +1,75 @@
+Run ID: 3a5c1ff8-b2d5-4add-a711-13e231f50afd
+ShaktiKram_ML — Jukic 2023 preprocessing report
+======================================================================
+Script: scripts/preprocessing/preprocess_jukic.py v0.1.1   Specification: Jukic 2023 Preprocessing Specification v1.1
+Processed at (UTC): 2026-12-12T23:36:40+00:00
+
+INPUTS (read-only)
+  F:\Projects\ShaktiKram_ML\datasets\progress_tracking\raw\Jukic_2023\Datasets\Dataset.xlsx
+    SHA-256 before: 397d9b8c327fed2d59ed85a119e45f8a5d955aa93ef5240863e1f1fb57e6574e
+    SHA-256 after : 397d9b8c327fed2d59ed85a119e45f8a5d955aa93ef5240863e1f1fb57e6574e
+  F:\Projects\ShaktiKram_ML\datasets\progress_tracking\raw\Jukic_2023\Datasets\Correlations.xlsx
+    SHA-256 before: c9a89ce5a0319ba38f3924fa3c23d23cdedb3dce13a7e2f04b3c2a080071d050
+    SHA-256 after : c9a89ce5a0319ba38f3924fa3c23d23cdedb3dce13a7e2f04b3c2a080071d050
+  Sheets: 'dataset' (Dataset), 'correlations' (Correlations)
+
+COUNTS
+  Dataset: 2601 rows x 23 columns -> 2601 rows (excluded: 0)
+  Correlations: 602 rows x 16 columns -> 602 rows (excluded: 0)
+  Participants: Dataset 46, Correlations 46; Sex per unique ID (Dataset): {'male': 31, 'female': 15}
+  Rows per ID (Dataset), min/max: 38/96
+  Duplicates (reported, not removed): candidate-key combinations 0; exact duplicate rows 0
+
+  Correlations exact duplicate groups (retained): 0
+MISSING VALUES (Dataset)
+  {}
+MISSING VALUES (Correlations)
+  {}
+
+CATEGORY COUNTS (Dataset; codes are preserved, not decoded)
+  Sex: {'male': 1676, 'female': 925}
+  Day: {'Day 1': 1295, 'Day 2': 1306}
+  Protocol: {'RTF': 2601}
+  Set.Type: {'RTF90': 418, 'RTF80': 842, 'RTF70': 1341}
+  VL: {'VL0': 307, 'VL10': 278, 'VL20': 247, 'VL35': 181, 'VL5': 229, 'VL25': 248, 'VL45': 110, 'VL15': 261, 'VL30': 210, 'VL40': 149, 'VL<5': 177, 'VL50': 83, 'VL60≥': 60, 'VL55': 61}
+  QRIR: {'1': 1693, '2': 908}
+  Qexp: {'2': 1325, '1': 1276}
+  Qreps: {'1': 653, '3': 936, '2': 1012}
+  Qload: {'3': 870, '1': 451, '2': 1280}
+NUMERIC RANGES (Dataset, units undocumented)
+  ID: (2, 53)
+  BM: (56.2, 125)
+  BH: (161, 198.3)
+  1RM/BM: (0.856598984771574, 2.60869565217391)
+  Weight: (39, 180)
+  Set: (5, 7)
+  Trial: (1, 1)
+  Rep: (1, 26)
+  Day.1RM: (56, 200)
+  Day.Perc.1RM: (62.6666666666667, 90.5882352941177)
+  RIGHT.GYM.MV: (0.13, 0.81)
+  RIGHT.GYM.PV: (0.33, 1.89)
+  Conscientiousness: (22, 50)
+  Emotional Stability: (19, 45)
+  QRIR: (1, 2)
+  Qexp: (1, 2)
+  Qreps: (1, 3)
+  Qload: (1, 3)
+
+VALIDATION
+  [PASS] V01: raw workbooks unchanged (SHA-256 before == after)
+  [PASS] V02: headers match the specification: 23 and 16 columns, original order
+  [PASS] V03: Dataset rows 2601 (observed in supplied version: 2601)
+  [PASS] V04: Correlations rows 602 (observed: 602)
+  [PASS] V05: unique participant IDs in Dataset: 46 (observed: 46)
+  [PASS] V06: each ID has a single Sex value; conflicts: []
+  [PASS] V07: Correlations IDs 46; not in Dataset: []
+  [PASS] V08: completely blank rows skipped: Dataset 0, Correlations 0
+  [PASS] V09: Unexpected category or numeric values: 0
+
+KNOWN LIMITATIONS AND UNRESOLVED ISSUES
+  - Units of BM, BH, Weight and Day.1RM are not documented (M1-002).
+  - Numeric meanings of QRIR, Qexp, Qreps and Qload are unknown; the paper's category boundaries are inconsistent (M1-003, M1-013).
+  - Day numbering and Day.1RM are not defined (M1-014).  - OSF data licence unverified (M1-015).
+  - Passing these checks does not validate the dataset for modelling.
+Staged headers, row order, precision and transformation log: PASS

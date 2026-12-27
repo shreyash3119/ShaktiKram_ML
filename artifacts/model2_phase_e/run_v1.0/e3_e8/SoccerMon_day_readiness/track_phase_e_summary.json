@@ -1,0 +1,2143 @@
+{
+  "track": "SoccerMon",
+  "target_id": "day_readiness",
+  "tier2_escalated": 0,
+  "candidate_evaluations": {
+    "ridge": {
+      "V1": {
+        "track": "SoccerMon",
+        "target_id": "day_readiness",
+        "regime": "V1",
+        "candidate": "ridge",
+        "comparator": "B2_median",
+        "min_labels_per_participant": 20,
+        "n_comparable_participants": 50,
+        "n_excluded_participants": 0,
+        "C1_practical_margin": {
+          "delta": 0.05,
+          "macro_mae_candidate": 0.9525519593921941,
+          "macro_mae_comparator": 0.755983559622332,
+          "relative_skill": -0.2600167652694221,
+          "sensitivity_pass": {
+            "0pct": 0,
+            "5pct": 0,
+            "10pct": 0
+          },
+          "passed": 0
+        },
+        "C2_statistical_superiority": {
+          "bootstrap": {
+            "point_estimate": -0.2600167652694221,
+            "ci_lower": -0.3557998808928351,
+            "ci_upper": -0.19015492157757002,
+            "half_width": 0.08282247965763254,
+            "n_participants": 50,
+            "n_resamples": 10000,
+            "method": "bca",
+            "seed": 20261219,
+            "degenerate": 0,
+            "reason": "ok"
+          },
+          "sign_flip": {
+            "observed_stat": -0.19656839976986207,
+            "p_value_one_sided": 1.0,
+            "n_participants": 50,
+            "mode": "monte_carlo",
+            "n_permutations": 20000,
+            "seed": 20261220,
+            "degenerate": 0,
+            "reason": "ok"
+          },
+          "team_skills": {
+            "TeamA": -0.25038344248609534,
+            "TeamB": -0.2727748832668433
+          },
+          "team_consistency_passed": 0,
+          "passed": 0
+        },
+        "C3_consistency": {
+          "n_comparable": 50,
+          "n_improved": 4,
+          "n_tied": 0,
+          "n_worse": 46,
+          "fraction_improved": 0.08,
+          "majority_improved": 0,
+          "sign_test_p_one_sided": 0.9999999999814584,
+          "degenerate": 0,
+          "reason": "ok",
+          "passed": 0
+        },
+        "C4_calibration": {
+          "macro_coverage": 0.9685693887449567,
+          "micro_coverage": 0.9742098002758952,
+          "comparator_macro_coverage": 0.9512971216963534,
+          "comparator_micro_coverage": 0.9605949739099142,
+          "mean_width": 4.943681401067594,
+          "comparator_mean_width": 3.971750734720806,
+          "q_hat": 1.988559537437478,
+          "n_calibration": 13044,
+          "passed": 1
+        },
+        "C5_interval_quality": {
+          "mean_interval_score": 5.686199244287171,
+          "comparator_mean_interval_score": 5.3272356504528275,
+          "passed": 0
+        },
+        "C6_leakage": {
+          "assertion_violations": 0,
+          "target_shuffle_passed": 1,
+          "passed": 1
+        },
+        "stratum_coverage_alerts": {
+          "TeamA": {
+            "micro_coverage": 0.9728041161337744,
+            "shortfall_pp": -7.280411613377435,
+            "exceeds_limit": 0
+          },
+          "TeamB": {
+            "micro_coverage": 0.9768526515805839,
+            "shortfall_pp": -7.685265158058385,
+            "exceeds_limit": 0
+          }
+        },
+        "outcome": "reject",
+        "descriptive_n_min_sensitivity": {
+          "min_labels_per_participant": 10,
+          "cannot_override_primary": 1,
+          "result": {
+            "track": "SoccerMon",
+            "target_id": "day_readiness",
+            "regime": "V1",
+            "candidate": "ridge",
+            "comparator": "B2_median",
+            "min_labels_per_participant": 10,
+            "n_comparable_participants": 50,
+            "n_excluded_participants": 0,
+            "C1_practical_margin": {
+              "delta": 0.05,
+              "macro_mae_candidate": 0.9525519593921941,
+              "macro_mae_comparator": 0.755983559622332,
+              "relative_skill": -0.2600167652694221,
+              "sensitivity_pass": {
+                "0pct": 0,
+                "5pct": 0,
+                "10pct": 0
+              },
+              "passed": 0
+            },
+            "C2_statistical_superiority": {
+              "bootstrap": {
+                "point_estimate": -0.2600167652694221,
+                "ci_lower": -0.3557998808928351,
+                "ci_upper": -0.19015492157757002,
+                "half_width": 0.08282247965763254,
+                "n_participants": 50,
+                "n_resamples": 10000,
+                "method": "bca",
+                "seed": 20261219,
+                "degenerate": 0,
+                "reason": "ok"
+              },
+              "sign_flip": {
+                "observed_stat": -0.19656839976986207,
+                "p_value_one_sided": 1.0,
+                "n_participants": 50,
+                "mode": "monte_carlo",
+                "n_permutations": 20000,
+                "seed": 20261220,
+                "degenerate": 0,
+                "reason": "ok"
+              },
+              "team_skills": {
+                "TeamA": -0.25038344248609534,
+                "TeamB": -0.2727748832668433
+              },
+              "team_consistency_passed": 0,
+              "passed": 0
+            },
+            "C3_consistency": {
+              "n_comparable": 50,
+              "n_improved": 4,
+              "n_tied": 0,
+              "n_worse": 46,
+              "fraction_improved": 0.08,
+              "majority_improved": 0,
+              "sign_test_p_one_sided": 0.9999999999814584,
+              "degenerate": 0,
+              "reason": "ok",
+              "passed": 0
+            },
+            "C4_calibration": {
+              "macro_coverage": 0.9685693887449567,
+              "micro_coverage": 0.9742098002758952,
+              "comparator_macro_coverage": 0.9512971216963534,
+              "comparator_micro_coverage": 0.9605949739099142,
+              "mean_width": 4.943681401067594,
+              "comparator_mean_width": 3.971750734720806,
+              "q_hat": 1.988559537437478,
+              "n_calibration": 13044,
+              "passed": 1
+            },
+            "C5_interval_quality": {
+              "mean_interval_score": 5.686199244287171,
+              "comparator_mean_interval_score": 5.3272356504528275,
+              "passed": 0
+            },
+            "C6_leakage": {
+              "assertion_violations": 0,
+              "target_shuffle_passed": 1,
+              "passed": 1
+            },
+            "stratum_coverage_alerts": {
+              "TeamA": {
+                "micro_coverage": 0.9728041161337744,
+                "shortfall_pp": -7.280411613377435,
+                "exceeds_limit": 0
+              },
+              "TeamB": {
+                "micro_coverage": 0.9768526515805839,
+                "shortfall_pp": -7.685265158058385,
+                "exceeds_limit": 0
+              }
+            },
+            "outcome": "reject"
+          }
+        },
+        "audits": {
+          "target_shuffle": {
+            "audit": "within_participant_target_shuffle",
+            "candidate": "ridge",
+            "split_id": "V1_SoccerMon_day_readiness_gkf5_r0_f4",
+            "shuffled_macro_mae": 1.084467618525353,
+            "bootstrap_skill": {
+              "point_estimate": -0.20119564585086458,
+              "ci_lower": -0.2938804642566852,
+              "ci_upper": -0.06559221448127228,
+              "half_width": 0.11414412488770645,
+              "n_participants": 10,
+              "n_resamples": 10000,
+              "method": "bca",
+              "seed": 20261296,
+              "degenerate": 0,
+              "reason": "ok"
+            },
+            "passed": 1
+          },
+          "identity_probe": {
+            "audit": "participant_identity_probe",
+            "split_id": "V1_SoccerMon_day_readiness_gkf5_r0_f4",
+            "train_between_participant_variance_share": 0.35747550332021005,
+            "test_pred_std": 0.8040334031051691,
+            "test_target_std": 1.3821305023760035,
+            "note": "Participant IDs are excluded from predictor allowlists; high eta^2 reflects repeated-measures clustering."
+          },
+          "subgroups": {
+            "by_team": {
+              "TeamA": 0.9973931487073218,
+              "TeamB": 0.8999123023700871
+            },
+            "by_day_of_week": {
+              "Friday": 1.0015707662970177,
+              "Monday": 0.9100667276834489,
+              "Saturday": 1.1748688139157821,
+              "Sunday": 0.980371855336655,
+              "Thursday": 0.8372554959809633,
+              "Tuesday": 0.9214094515727629,
+              "Wednesday": 0.8818577197362732
+            },
+            "by_missing_predictor_count": {
+              "0": 0.9523551622703171,
+              "1": 0.9550691055016203
+            },
+            "tail": {
+              "direction": "low",
+              "threshold": 6.0,
+              "n_days": 6402,
+              "mae": 1.1124445759440642
+            }
+          }
+        }
+      },
+      "V2": {
+        "track": "SoccerMon",
+        "target_id": "day_readiness",
+        "regime": "V2",
+        "candidate": "ridge",
+        "comparator": "B2_median",
+        "min_labels_per_participant": 20,
+        "n_comparable_participants": 42,
+        "n_excluded_participants": 5,
+        "C1_practical_margin": {
+          "delta": 0.05,
+          "macro_mae_candidate": 0.9844420788758667,
+          "macro_mae_comparator": 0.7659193679195464,
+          "relative_skill": -0.2853077231221999,
+          "sensitivity_pass": {
+            "0pct": 0,
+            "5pct": 0,
+            "10pct": 0
+          },
+          "passed": 0
+        },
+        "C2_statistical_superiority": {
+          "bootstrap": {
+            "point_estimate": -0.29334934671954627,
+            "ci_lower": -0.5036917773840106,
+            "ci_upper": -0.18620002890133883,
+            "half_width": 0.1587458742413359,
+            "n_participants": 42,
+            "n_resamples": 10000,
+            "method": "bca",
+            "seed": 20261219,
+            "degenerate": 0,
+            "reason": "ok"
+          },
+          "sign_flip": {
+            "observed_stat": -0.21391887909457127,
+            "p_value_one_sided": 1.0,
+            "n_participants": 42,
+            "mode": "monte_carlo",
+            "n_permutations": 20000,
+            "seed": 20261220,
+            "degenerate": 0,
+            "reason": "ok"
+          },
+          "team_skills": {
+            "TeamA": -0.2487633571678327,
+            "TeamB": -0.3365602541382098
+          },
+          "team_consistency_passed": 0,
+          "passed": 0
+        },
+        "C3_consistency": {
+          "n_comparable": 42,
+          "n_improved": 6,
+          "n_tied": 0,
+          "n_worse": 36,
+          "fraction_improved": 0.14285714285714285,
+          "majority_improved": 0,
+          "sign_test_p_one_sided": 0.9999997783147592,
+          "degenerate": 0,
+          "reason": "ok",
+          "passed": 0
+        },
+        "C4_calibration": {
+          "macro_coverage": 0.9625839372655818,
+          "micro_coverage": 0.9687924016282226,
+          "comparator_macro_coverage": 0.9452436248217303,
+          "comparator_micro_coverage": 0.9508819538670285,
+          "mean_width": 4.755766621438263,
+          "comparator_mean_width": 3.96010854816825,
+          "q_hat": 1.8966124043034727,
+          "n_calibration": 3014,
+          "passed": 1
+        },
+        "C5_interval_quality": {
+          "mean_interval_score": 5.73270013568521,
+          "comparator_mean_interval_score": 5.848846675712347,
+          "passed": 1
+        },
+        "C6_leakage": {
+          "assertion_violations": 0,
+          "target_shuffle_passed": 1,
+          "passed": 1
+        },
+        "stratum_coverage_alerts": {
+          "TeamA": {
+            "micro_coverage": 0.9666666666666667,
+            "shortfall_pp": -6.666666666666665,
+            "exceeds_limit": 0
+          },
+          "TeamB": {
+            "micro_coverage": 0.9737556561085973,
+            "shortfall_pp": -7.3755656108597245,
+            "exceeds_limit": 0
+          }
+        },
+        "outcome": "reject",
+        "descriptive_n_min_sensitivity": {
+          "min_labels_per_participant": 10,
+          "cannot_override_primary": 1,
+          "result": {
+            "track": "SoccerMon",
+            "target_id": "day_readiness",
+            "regime": "V2",
+            "candidate": "ridge",
+            "comparator": "B2_median",
+            "min_labels_per_participant": 10,
+            "n_comparable_participants": 44,
+            "n_excluded_participants": 3,
+            "C1_practical_margin": {
+              "delta": 0.05,
+              "macro_mae_candidate": 0.9844420788758667,
+              "macro_mae_comparator": 0.7659193679195464,
+              "relative_skill": -0.2853077231221999,
+              "sensitivity_pass": {
+                "0pct": 0,
+                "5pct": 0,
+                "10pct": 0
+              },
+              "passed": 0
+            },
+            "C2_statistical_superiority": {
+              "bootstrap": {
+                "point_estimate": -0.2862372882296169,
+                "ci_lower": -0.4690385163621,
+                "ci_upper": -0.18388012536847295,
+                "half_width": 0.14257919549681353,
+                "n_participants": 44,
+                "n_resamples": 10000,
+                "method": "bca",
+                "seed": 20261219,
+                "degenerate": 0,
+                "reason": "ok"
+              },
+              "sign_flip": {
+                "observed_stat": -0.21466632341989336,
+                "p_value_one_sided": 1.0,
+                "n_participants": 44,
+                "mode": "monte_carlo",
+                "n_permutations": 20000,
+                "seed": 20261220,
+                "degenerate": 0,
+                "reason": "ok"
+              },
+              "team_skills": {
+                "TeamA": -0.2487633571678327,
+                "TeamB": -0.3365602541382098
+              },
+              "team_consistency_passed": 0,
+              "passed": 0
+            },
+            "C3_consistency": {
+              "n_comparable": 44,
+              "n_improved": 6,
+              "n_tied": 0,
+              "n_worse": 38,
+              "fraction_improved": 0.13636363636363635,
+              "majority_improved": 0,
+              "sign_test_p_one_sided": 0.9999999297418753,
+              "degenerate": 0,
+              "reason": "ok",
+              "passed": 0
+            },
+            "C4_calibration": {
+              "macro_coverage": 0.9625839372655818,
+              "micro_coverage": 0.9687924016282226,
+              "comparator_macro_coverage": 0.9452436248217303,
+              "comparator_micro_coverage": 0.9508819538670285,
+              "mean_width": 4.755766621438263,
+              "comparator_mean_width": 3.96010854816825,
+              "q_hat": 1.8966124043034727,
+              "n_calibration": 3014,
+              "passed": 1
+            },
+            "C5_interval_quality": {
+              "mean_interval_score": 5.73270013568521,
+              "comparator_mean_interval_score": 5.848846675712347,
+              "passed": 1
+            },
+            "C6_leakage": {
+              "assertion_violations": 0,
+              "target_shuffle_passed": 1,
+              "passed": 1
+            },
+            "stratum_coverage_alerts": {
+              "TeamA": {
+                "micro_coverage": 0.9666666666666667,
+                "shortfall_pp": -6.666666666666665,
+                "exceeds_limit": 0
+              },
+              "TeamB": {
+                "micro_coverage": 0.9737556561085973,
+                "shortfall_pp": -7.3755656108597245,
+                "exceeds_limit": 0
+              }
+            },
+            "outcome": "reject"
+          }
+        },
+        "audits": {
+          "target_shuffle": {
+            "audit": "within_participant_target_shuffle",
+            "candidate": "ridge",
+            "split_id": "V2_SoccerMon_day_readiness_holdout_primary_D_minus_1_f0",
+            "shuffled_macro_mae": 0.9844420788758667,
+            "bootstrap_skill": {
+              "point_estimate": -0.2853077231221999,
+              "ci_lower": -0.4708564235765949,
+              "ci_upper": -0.17626150508542168,
+              "half_width": 0.14729745924558663,
+              "n_participants": 47,
+              "n_resamples": 10000,
+              "method": "bca",
+              "seed": 20261296,
+              "degenerate": 0,
+              "reason": "ok"
+            },
+            "passed": 1
+          },
+          "identity_probe": {
+            "audit": "participant_identity_probe",
+            "split_id": "V2_SoccerMon_day_readiness_holdout_primary_D_minus_1_f0",
+            "train_between_participant_variance_share": 0.34522061487964406,
+            "test_pred_std": 0.8716326390731862,
+            "test_target_std": 1.620085956687995,
+            "note": "Participant IDs are excluded from predictor allowlists; high eta^2 reflects repeated-measures clustering."
+          },
+          "subgroups": {
+            "by_team": {
+              "TeamA": 1.0496806657804545,
+              "TeamB": 0.9103073210297439
+            },
+            "by_day_of_week": {
+              "Friday": 1.0007601588533375,
+              "Monday": 0.8931999894268323,
+              "Saturday": 1.1252651586309546,
+              "Sunday": 0.9502502962012751,
+              "Thursday": 0.8566372786820197,
+              "Tuesday": 0.9936833666591459,
+              "Wednesday": 0.9833671270815417
+            },
+            "by_missing_predictor_count": {
+              "0": 0.9867835407396273,
+              "1": 0.9777862531151051
+            },
+            "tail": {
+              "direction": "low",
+              "threshold": 6.0,
+              "n_days": 1504,
+              "mae": 1.2420049872310477
+            }
+          }
+        }
+      }
+    },
+    "elastic_net": {
+      "V1": {
+        "track": "SoccerMon",
+        "target_id": "day_readiness",
+        "regime": "V1",
+        "candidate": "elastic_net",
+        "comparator": "B2_median",
+        "min_labels_per_participant": 20,
+        "n_comparable_participants": 50,
+        "n_excluded_participants": 0,
+        "C1_practical_margin": {
+          "delta": 0.05,
+          "macro_mae_candidate": 0.9628875417281744,
+          "macro_mae_comparator": 0.755983559622332,
+          "relative_skill": -0.27368846778785216,
+          "sensitivity_pass": {
+            "0pct": 0,
+            "5pct": 0,
+            "10pct": 0
+          },
+          "passed": 0
+        },
+        "C2_statistical_superiority": {
+          "bootstrap": {
+            "point_estimate": -0.27368846778785216,
+            "ci_lower": -0.38431823695173345,
+            "ci_upper": -0.19906151220088786,
+            "half_width": 0.0926283623754228,
+            "n_participants": 50,
+            "n_resamples": 10000,
+            "method": "bca",
+            "seed": 20261219,
+            "degenerate": 0,
+            "reason": "ok"
+          },
+          "sign_flip": {
+            "observed_stat": -0.2069039821058425,
+            "p_value_one_sided": 1.0,
+            "n_participants": 50,
+            "mode": "monte_carlo",
+            "n_permutations": 20000,
+            "seed": 20261220,
+            "degenerate": 0,
+            "reason": "ok"
+          },
+          "team_skills": {
+            "TeamA": -0.26582213780901087,
+            "TeamB": -0.284106427232792
+          },
+          "team_consistency_passed": 0,
+          "passed": 0
+        },
+        "C3_consistency": {
+          "n_comparable": 50,
+          "n_improved": 3,
+          "n_tied": 0,
+          "n_worse": 47,
+          "fraction_improved": 0.06,
+          "majority_improved": 0,
+          "sign_test_p_one_sided": 0.9999999999988667,
+          "degenerate": 0,
+          "reason": "ok",
+          "passed": 0
+        },
+        "C4_calibration": {
+          "macro_coverage": 0.967494124290663,
+          "micro_coverage": 0.9730702333113417,
+          "comparator_macro_coverage": 0.9512971216963534,
+          "comparator_micro_coverage": 0.9605949739099142,
+          "mean_width": 4.954537275835182,
+          "comparator_mean_width": 3.971750734720806,
+          "q_hat": 1.984027090253825,
+          "n_calibration": 13044,
+          "passed": 1
+        },
+        "C5_interval_quality": {
+          "mean_interval_score": 5.721046002519043,
+          "comparator_mean_interval_score": 5.3272356504528275,
+          "passed": 0
+        },
+        "C6_leakage": {
+          "assertion_violations": 0,
+          "target_shuffle_passed": 1,
+          "passed": 1
+        },
+        "stratum_coverage_alerts": {
+          "TeamA": {
+            "micro_coverage": 0.9711503123851525,
+            "shortfall_pp": -7.115031238515246,
+            "exceeds_limit": 0
+          },
+          "TeamB": {
+            "micro_coverage": 0.9766799101744689,
+            "shortfall_pp": -7.667991017446885,
+            "exceeds_limit": 0
+          }
+        },
+        "outcome": "reject",
+        "descriptive_n_min_sensitivity": {
+          "min_labels_per_participant": 10,
+          "cannot_override_primary": 1,
+          "result": {
+            "track": "SoccerMon",
+            "target_id": "day_readiness",
+            "regime": "V1",
+            "candidate": "elastic_net",
+            "comparator": "B2_median",
+            "min_labels_per_participant": 10,
+            "n_comparable_participants": 50,
+            "n_excluded_participants": 0,
+            "C1_practical_margin": {
+              "delta": 0.05,
+              "macro_mae_candidate": 0.9628875417281744,
+              "macro_mae_comparator": 0.755983559622332,
+              "relative_skill": -0.27368846778785216,
+              "sensitivity_pass": {
+                "0pct": 0,
+                "5pct": 0,
+                "10pct": 0
+              },
+              "passed": 0
+            },
+            "C2_statistical_superiority": {
+              "bootstrap": {
+                "point_estimate": -0.27368846778785216,
+                "ci_lower": -0.38431823695173345,
+                "ci_upper": -0.19906151220088786,
+                "half_width": 0.0926283623754228,
+                "n_participants": 50,
+                "n_resamples": 10000,
+                "method": "bca",
+                "seed": 20261219,
+                "degenerate": 0,
+                "reason": "ok"
+              },
+              "sign_flip": {
+                "observed_stat": -0.2069039821058425,
+                "p_value_one_sided": 1.0,
+                "n_participants": 50,
+                "mode": "monte_carlo",
+                "n_permutations": 20000,
+                "seed": 20261220,
+                "degenerate": 0,
+                "reason": "ok"
+              },
+              "team_skills": {
+                "TeamA": -0.26582213780901087,
+                "TeamB": -0.284106427232792
+              },
+              "team_consistency_passed": 0,
+              "passed": 0
+            },
+            "C3_consistency": {
+              "n_comparable": 50,
+              "n_improved": 3,
+              "n_tied": 0,
+              "n_worse": 47,
+              "fraction_improved": 0.06,
+              "majority_improved": 0,
+              "sign_test_p_one_sided": 0.9999999999988667,
+              "degenerate": 0,
+              "reason": "ok",
+              "passed": 0
+            },
+            "C4_calibration": {
+              "macro_coverage": 0.967494124290663,
+              "micro_coverage": 0.9730702333113417,
+              "comparator_macro_coverage": 0.9512971216963534,
+              "comparator_micro_coverage": 0.9605949739099142,
+              "mean_width": 4.954537275835182,
+              "comparator_mean_width": 3.971750734720806,
+              "q_hat": 1.984027090253825,
+              "n_calibration": 13044,
+              "passed": 1
+            },
+            "C5_interval_quality": {
+              "mean_interval_score": 5.721046002519043,
+              "comparator_mean_interval_score": 5.3272356504528275,
+              "passed": 0
+            },
+            "C6_leakage": {
+              "assertion_violations": 0,
+              "target_shuffle_passed": 1,
+              "passed": 1
+            },
+            "stratum_coverage_alerts": {
+              "TeamA": {
+                "micro_coverage": 0.9711503123851525,
+                "shortfall_pp": -7.115031238515246,
+                "exceeds_limit": 0
+              },
+              "TeamB": {
+                "micro_coverage": 0.9766799101744689,
+                "shortfall_pp": -7.667991017446885,
+                "exceeds_limit": 0
+              }
+            },
+            "outcome": "reject"
+          }
+        },
+        "audits": {
+          "target_shuffle": {
+            "audit": "within_participant_target_shuffle",
+            "candidate": "elastic_net",
+            "split_id": "V1_SoccerMon_day_readiness_gkf5_r0_f4",
+            "shuffled_macro_mae": 1.0795394848466657,
+            "bootstrap_skill": {
+              "point_estimate": -0.19573706634522692,
+              "ci_lower": -0.28594855217675436,
+              "ci_upper": -0.06010105788745425,
+              "half_width": 0.11292374714465006,
+              "n_participants": 10,
+              "n_resamples": 10000,
+              "method": "bca",
+              "seed": 20261296,
+              "degenerate": 0,
+              "reason": "ok"
+            },
+            "passed": 1
+          },
+          "identity_probe": {
+            "audit": "participant_identity_probe",
+            "split_id": "V1_SoccerMon_day_readiness_gkf5_r0_f4",
+            "train_between_participant_variance_share": 0.35747550332021005,
+            "test_pred_std": 0.8040334031051691,
+            "test_target_std": 1.3821305023760035,
+            "note": "Participant IDs are excluded from predictor allowlists; high eta^2 reflects repeated-measures clustering."
+          },
+          "subgroups": {
+            "by_team": {
+              "TeamA": 1.0097081301896738,
+              "TeamB": 0.9079242422298925
+            },
+            "by_day_of_week": {
+              "Friday": 1.0188700427140254,
+              "Monday": 0.9203068195647621,
+              "Saturday": 1.1798535879958056,
+              "Sunday": 0.9906399579020723,
+              "Thursday": 0.8471028749357477,
+              "Tuesday": 0.9320191824816615,
+              "Wednesday": 0.8900402399788391
+            },
+            "by_missing_predictor_count": {
+              "0": 0.9625259708500057,
+              "1": 0.9532941669564673
+            },
+            "tail": {
+              "direction": "low",
+              "threshold": 6.0,
+              "n_days": 6402,
+              "mae": 1.1315688371481778
+            }
+          }
+        }
+      },
+      "V2": {
+        "track": "SoccerMon",
+        "target_id": "day_readiness",
+        "regime": "V2",
+        "candidate": "elastic_net",
+        "comparator": "B2_median",
+        "min_labels_per_participant": 20,
+        "n_comparable_participants": 42,
+        "n_excluded_participants": 5,
+        "C1_practical_margin": {
+          "delta": 0.05,
+          "macro_mae_candidate": 0.9853063834983086,
+          "macro_mae_comparator": 0.7659193679195464,
+          "relative_skill": -0.286436176923792,
+          "sensitivity_pass": {
+            "0pct": 0,
+            "5pct": 0,
+            "10pct": 0
+          },
+          "passed": 0
+        },
+        "C2_statistical_superiority": {
+          "bootstrap": {
+            "point_estimate": -0.3081879389722215,
+            "ci_lower": -0.5594434988247945,
+            "ci_upper": -0.19226700156205467,
+            "half_width": 0.1835882486313699,
+            "n_participants": 42,
+            "n_resamples": 10000,
+            "method": "bca",
+            "seed": 20261219,
+            "degenerate": 0,
+            "reason": "ok"
+          },
+          "sign_flip": {
+            "observed_stat": -0.22473961231770825,
+            "p_value_one_sided": 1.0,
+            "n_participants": 42,
+            "mode": "monte_carlo",
+            "n_permutations": 20000,
+            "seed": 20261220,
+            "degenerate": 0,
+            "reason": "ok"
+          },
+          "team_skills": {
+            "TeamA": -0.256692545783215,
+            "TeamB": -0.32815085270896716
+          },
+          "team_consistency_passed": 0,
+          "passed": 0
+        },
+        "C3_consistency": {
+          "n_comparable": 42,
+          "n_improved": 8,
+          "n_tied": 0,
+          "n_worse": 34,
+          "fraction_improved": 0.19047619047619047,
+          "majority_improved": 0,
+          "sign_test_p_one_sided": 0.9999924513995211,
+          "degenerate": 0,
+          "reason": "ok",
+          "passed": 0
+        },
+        "C4_calibration": {
+          "macro_coverage": 0.9564402988955466,
+          "micro_coverage": 0.9614654002713704,
+          "comparator_macro_coverage": 0.9452436248217303,
+          "comparator_micro_coverage": 0.9508819538670285,
+          "mean_width": 4.785888738127544,
+          "comparator_mean_width": 3.96010854816825,
+          "q_hat": 1.9480593776103907,
+          "n_calibration": 3014,
+          "passed": 1
+        },
+        "C5_interval_quality": {
+          "mean_interval_score": 5.893080054274084,
+          "comparator_mean_interval_score": 5.848846675712347,
+          "passed": 0
+        },
+        "C6_leakage": {
+          "assertion_violations": 0,
+          "target_shuffle_passed": 1,
+          "passed": 1
+        },
+        "stratum_coverage_alerts": {
+          "TeamA": {
+            "micro_coverage": 0.9631782945736435,
+            "shortfall_pp": -6.317829457364343,
+            "exceeds_limit": 0
+          },
+          "TeamB": {
+            "micro_coverage": 0.9574660633484163,
+            "shortfall_pp": -5.746606334841631,
+            "exceeds_limit": 0
+          }
+        },
+        "outcome": "reject",
+        "descriptive_n_min_sensitivity": {
+          "min_labels_per_participant": 10,
+          "cannot_override_primary": 1,
+          "result": {
+            "track": "SoccerMon",
+            "target_id": "day_readiness",
+            "regime": "V2",
+            "candidate": "elastic_net",
+            "comparator": "B2_median",
+            "min_labels_per_participant": 10,
+            "n_comparable_participants": 44,
+            "n_excluded_participants": 3,
+            "C1_practical_margin": {
+              "delta": 0.05,
+              "macro_mae_candidate": 0.9853063834983086,
+              "macro_mae_comparator": 0.7659193679195464,
+              "relative_skill": -0.286436176923792,
+              "sensitivity_pass": {
+                "0pct": 0,
+                "5pct": 0,
+                "10pct": 0
+              },
+              "passed": 0
+            },
+            "C2_statistical_superiority": {
+              "bootstrap": {
+                "point_estimate": -0.29767047529993107,
+                "ci_lower": -0.5175512508711242,
+                "ci_upper": -0.18839694064531462,
+                "half_width": 0.16457715511290477,
+                "n_participants": 44,
+                "n_resamples": 10000,
+                "method": "bca",
+                "seed": 20261219,
+                "degenerate": 0,
+                "reason": "ok"
+              },
+              "sign_flip": {
+                "observed_stat": -0.22324074867572294,
+                "p_value_one_sided": 1.0,
+                "n_participants": 44,
+                "mode": "monte_carlo",
+                "n_permutations": 20000,
+                "seed": 20261220,
+                "degenerate": 0,
+                "reason": "ok"
+              },
+              "team_skills": {
+                "TeamA": -0.256692545783215,
+                "TeamB": -0.32815085270896716
+              },
+              "team_consistency_passed": 0,
+              "passed": 0
+            },
+            "C3_consistency": {
+              "n_comparable": 44,
+              "n_improved": 8,
+              "n_tied": 0,
+              "n_worse": 36,
+              "fraction_improved": 0.18181818181818182,
+              "majority_improved": 0,
+              "sign_test_p_one_sided": 0.9999973502091279,
+              "degenerate": 0,
+              "reason": "ok",
+              "passed": 0
+            },
+            "C4_calibration": {
+              "macro_coverage": 0.9564402988955466,
+              "micro_coverage": 0.9614654002713704,
+              "comparator_macro_coverage": 0.9452436248217303,
+              "comparator_micro_coverage": 0.9508819538670285,
+              "mean_width": 4.785888738127544,
+              "comparator_mean_width": 3.96010854816825,
+              "q_hat": 1.9480593776103907,
+              "n_calibration": 3014,
+              "passed": 1
+            },
+            "C5_interval_quality": {
+              "mean_interval_score": 5.893080054274084,
+              "comparator_mean_interval_score": 5.848846675712347,
+              "passed": 0
+            },
+            "C6_leakage": {
+              "assertion_violations": 0,
+              "target_shuffle_passed": 1,
+              "passed": 1
+            },
+            "stratum_coverage_alerts": {
+              "TeamA": {
+                "micro_coverage": 0.9631782945736435,
+                "shortfall_pp": -6.317829457364343,
+                "exceeds_limit": 0
+              },
+              "TeamB": {
+                "micro_coverage": 0.9574660633484163,
+                "shortfall_pp": -5.746606334841631,
+                "exceeds_limit": 0
+              }
+            },
+            "outcome": "reject"
+          }
+        },
+        "audits": {
+          "target_shuffle": {
+            "audit": "within_participant_target_shuffle",
+            "candidate": "elastic_net",
+            "split_id": "V2_SoccerMon_day_readiness_holdout_primary_D_minus_1_f0",
+            "shuffled_macro_mae": 0.9853063834983086,
+            "bootstrap_skill": {
+              "point_estimate": -0.286436176923792,
+              "ci_lower": -0.5012912683759958,
+              "ci_upper": -0.17286802273317378,
+              "half_width": 0.164211622821411,
+              "n_participants": 47,
+              "n_resamples": 10000,
+              "method": "bca",
+              "seed": 20261296,
+              "degenerate": 0,
+              "reason": "ok"
+            },
+            "passed": 1
+          },
+          "identity_probe": {
+            "audit": "participant_identity_probe",
+            "split_id": "V2_SoccerMon_day_readiness_holdout_primary_D_minus_1_f0",
+            "train_between_participant_variance_share": 0.34522061487964406,
+            "test_pred_std": 0.8716326390731862,
+            "test_target_std": 1.620085956687995,
+            "note": "Participant IDs are excluded from predictor allowlists; high eta^2 reflects repeated-measures clustering."
+          },
+          "subgroups": {
+            "by_team": {
+              "TeamA": 1.0563457524336775,
+              "TeamB": 0.9045798278899352
+            },
+            "by_day_of_week": {
+              "Friday": 1.0062961930250454,
+              "Monday": 0.9012760984209255,
+              "Saturday": 1.1278792965779898,
+              "Sunday": 0.9643330921639726,
+              "Thursday": 0.8678462957005256,
+              "Tuesday": 0.9988166694704057,
+              "Wednesday": 0.9743862066638087
+            },
+            "by_missing_predictor_count": {
+              "0": 0.9978279911359598,
+              "1": 0.8666770430261903
+            },
+            "tail": {
+              "direction": "low",
+              "threshold": 6.0,
+              "n_days": 1504,
+              "mae": 1.2911999671826173
+            }
+          }
+        }
+      }
+    },
+    "ordinal_prop_odds": {
+      "V1": {
+        "track": "SoccerMon",
+        "target_id": "day_readiness",
+        "regime": "V1",
+        "candidate": "ordinal_prop_odds",
+        "comparator": "B2_median",
+        "min_labels_per_participant": 20,
+        "n_comparable_participants": 50,
+        "n_excluded_participants": 0,
+        "C1_practical_margin": {
+          "delta": 0.05,
+          "macro_mae_candidate": 0.9491664251213541,
+          "macro_mae_comparator": 0.755983559622332,
+          "relative_skill": -0.25553844794658076,
+          "sensitivity_pass": {
+            "0pct": 0,
+            "5pct": 0,
+            "10pct": 0
+          },
+          "passed": 0
+        },
+        "C2_statistical_superiority": {
+          "bootstrap": {
+            "point_estimate": -0.25553844794658076,
+            "ci_lower": -0.3395869067026011,
+            "ci_upper": -0.18987434198403613,
+            "half_width": 0.07485628235928249,
+            "n_participants": 50,
+            "n_resamples": 10000,
+            "method": "bca",
+            "seed": 20261219,
+            "degenerate": 0,
+            "reason": "ok"
+          },
+          "sign_flip": {
+            "observed_stat": -0.1931828654990222,
+            "p_value_one_sided": 1.0,
+            "n_participants": 50,
+            "mode": "monte_carlo",
+            "n_permutations": 20000,
+            "seed": 20261220,
+            "degenerate": 0,
+            "reason": "ok"
+          },
+          "team_skills": {
+            "TeamA": -0.2405963346156883,
+            "TeamB": -0.2753273877853164
+          },
+          "team_consistency_passed": 0,
+          "passed": 0
+        },
+        "C3_consistency": {
+          "n_comparable": 50,
+          "n_improved": 4,
+          "n_tied": 0,
+          "n_worse": 46,
+          "fraction_improved": 0.08,
+          "majority_improved": 0,
+          "sign_test_p_one_sided": 0.9999999999814584,
+          "degenerate": 0,
+          "reason": "ok",
+          "passed": 0
+        },
+        "C4_calibration": {
+          "macro_coverage": 0.9636759639036208,
+          "micro_coverage": 0.9704912133389312,
+          "comparator_macro_coverage": 0.9512971216963534,
+          "comparator_micro_coverage": 0.9605949739099142,
+          "mean_width": 4.811791519222695,
+          "comparator_mean_width": 3.971750734720806,
+          "q_hat": 1.9291498893277605,
+          "n_calibration": 13044,
+          "passed": 1
+        },
+        "C5_interval_quality": {
+          "mean_interval_score": 5.677862412283332,
+          "comparator_mean_interval_score": 5.3272356504528275,
+          "passed": 0
+        },
+        "C6_leakage": {
+          "assertion_violations": 0,
+          "target_shuffle_passed": 1,
+          "passed": 1
+        },
+        "stratum_coverage_alerts": {
+          "TeamA": {
+            "micro_coverage": 0.9687614847482543,
+            "shortfall_pp": -6.876148474825428,
+            "exceeds_limit": 0
+          },
+          "TeamB": {
+            "micro_coverage": 0.9737433062705131,
+            "shortfall_pp": -7.3743306270513065,
+            "exceeds_limit": 0
+          }
+        },
+        "outcome": "reject",
+        "descriptive_n_min_sensitivity": {
+          "min_labels_per_participant": 10,
+          "cannot_override_primary": 1,
+          "result": {
+            "track": "SoccerMon",
+            "target_id": "day_readiness",
+            "regime": "V1",
+            "candidate": "ordinal_prop_odds",
+            "comparator": "B2_median",
+            "min_labels_per_participant": 10,
+            "n_comparable_participants": 50,
+            "n_excluded_participants": 0,
+            "C1_practical_margin": {
+              "delta": 0.05,
+              "macro_mae_candidate": 0.9491664251213541,
+              "macro_mae_comparator": 0.755983559622332,
+              "relative_skill": -0.25553844794658076,
+              "sensitivity_pass": {
+                "0pct": 0,
+                "5pct": 0,
+                "10pct": 0
+              },
+              "passed": 0
+            },
+            "C2_statistical_superiority": {
+              "bootstrap": {
+                "point_estimate": -0.25553844794658076,
+                "ci_lower": -0.3395869067026011,
+                "ci_upper": -0.18987434198403613,
+                "half_width": 0.07485628235928249,
+                "n_participants": 50,
+                "n_resamples": 10000,
+                "method": "bca",
+                "seed": 20261219,
+                "degenerate": 0,
+                "reason": "ok"
+              },
+              "sign_flip": {
+                "observed_stat": -0.1931828654990222,
+                "p_value_one_sided": 1.0,
+                "n_participants": 50,
+                "mode": "monte_carlo",
+                "n_permutations": 20000,
+                "seed": 20261220,
+                "degenerate": 0,
+                "reason": "ok"
+              },
+              "team_skills": {
+                "TeamA": -0.2405963346156883,
+                "TeamB": -0.2753273877853164
+              },
+              "team_consistency_passed": 0,
+              "passed": 0
+            },
+            "C3_consistency": {
+              "n_comparable": 50,
+              "n_improved": 4,
+              "n_tied": 0,
+              "n_worse": 46,
+              "fraction_improved": 0.08,
+              "majority_improved": 0,
+              "sign_test_p_one_sided": 0.9999999999814584,
+              "degenerate": 0,
+              "reason": "ok",
+              "passed": 0
+            },
+            "C4_calibration": {
+              "macro_coverage": 0.9636759639036208,
+              "micro_coverage": 0.9704912133389312,
+              "comparator_macro_coverage": 0.9512971216963534,
+              "comparator_micro_coverage": 0.9605949739099142,
+              "mean_width": 4.811791519222695,
+              "comparator_mean_width": 3.971750734720806,
+              "q_hat": 1.9291498893277605,
+              "n_calibration": 13044,
+              "passed": 1
+            },
+            "C5_interval_quality": {
+              "mean_interval_score": 5.677862412283332,
+              "comparator_mean_interval_score": 5.3272356504528275,
+              "passed": 0
+            },
+            "C6_leakage": {
+              "assertion_violations": 0,
+              "target_shuffle_passed": 1,
+              "passed": 1
+            },
+            "stratum_coverage_alerts": {
+              "TeamA": {
+                "micro_coverage": 0.9687614847482543,
+                "shortfall_pp": -6.876148474825428,
+                "exceeds_limit": 0
+              },
+              "TeamB": {
+                "micro_coverage": 0.9737433062705131,
+                "shortfall_pp": -7.3743306270513065,
+                "exceeds_limit": 0
+              }
+            },
+            "outcome": "reject"
+          }
+        },
+        "audits": {
+          "target_shuffle": {
+            "audit": "within_participant_target_shuffle",
+            "candidate": "ordinal_prop_odds",
+            "split_id": "V1_SoccerMon_day_readiness_gkf5_r0_f4",
+            "shuffled_macro_mae": 1.0971070906898572,
+            "bootstrap_skill": {
+              "point_estimate": -0.2151955833967183,
+              "ci_lower": -0.3057289120124789,
+              "ci_upper": -0.06511462521904883,
+              "half_width": 0.12030714339671505,
+              "n_participants": 10,
+              "n_resamples": 10000,
+              "method": "bca",
+              "seed": 20261296,
+              "degenerate": 0,
+              "reason": "ok"
+            },
+            "passed": 1
+          },
+          "identity_probe": {
+            "audit": "participant_identity_probe",
+            "split_id": "V1_SoccerMon_day_readiness_gkf5_r0_f4",
+            "train_between_participant_variance_share": 0.35747550332021005,
+            "test_pred_std": 0.8040334031051691,
+            "test_target_std": 1.3821305023760035,
+            "note": "Participant IDs are excluded from predictor allowlists; high eta^2 reflects repeated-measures clustering."
+          },
+          "subgroups": {
+            "by_team": {
+              "TeamA": 0.9895862680306272,
+              "TeamB": 0.9017170443148161
+            },
+            "by_day_of_week": {
+              "Friday": 0.9883566703855299,
+              "Monday": 0.9150344446584887,
+              "Saturday": 1.1714362394008442,
+              "Sunday": 0.9794744450544388,
+              "Thursday": 0.8289590533811497,
+              "Tuesday": 0.9152308214900668,
+              "Wednesday": 0.8834314874588685
+            },
+            "by_missing_predictor_count": {
+              "0": 0.9491184733336715,
+              "1": 0.9513741321280529
+            },
+            "tail": {
+              "direction": "low",
+              "threshold": 6.0,
+              "n_days": 6402,
+              "mae": 1.1093988001387394
+            }
+          }
+        }
+      },
+      "V2": {
+        "track": "SoccerMon",
+        "target_id": "day_readiness",
+        "regime": "V2",
+        "candidate": "ordinal_prop_odds",
+        "comparator": "B2_median",
+        "min_labels_per_participant": 20,
+        "n_comparable_participants": 42,
+        "n_excluded_participants": 5,
+        "C1_practical_margin": {
+          "delta": 0.05,
+          "macro_mae_candidate": 0.9809539081016835,
+          "macro_mae_comparator": 0.7659193679195464,
+          "relative_skill": -0.28075349597991206,
+          "sensitivity_pass": {
+            "0pct": 0,
+            "5pct": 0,
+            "10pct": 0
+          },
+          "passed": 0
+        },
+        "C2_statistical_superiority": {
+          "bootstrap": {
+            "point_estimate": -0.277226297507426,
+            "ci_lower": -0.43289531300210465,
+            "ci_upper": -0.1761435601962009,
+            "half_width": 0.1283758764029519,
+            "n_participants": 42,
+            "n_resamples": 10000,
+            "method": "bca",
+            "seed": 20261219,
+            "degenerate": 0,
+            "reason": "ok"
+          },
+          "sign_flip": {
+            "observed_stat": -0.20216148248328525,
+            "p_value_one_sided": 1.0,
+            "n_participants": 42,
+            "mode": "monte_carlo",
+            "n_permutations": 20000,
+            "seed": 20261220,
+            "degenerate": 0,
+            "reason": "ok"
+          },
+          "team_skills": {
+            "TeamA": -0.23207629383087758,
+            "TeamB": -0.34902201693417534
+          },
+          "team_consistency_passed": 0,
+          "passed": 0
+        },
+        "C3_consistency": {
+          "n_comparable": 42,
+          "n_improved": 5,
+          "n_tied": 0,
+          "n_worse": 37,
+          "fraction_improved": 0.11904761904761904,
+          "majority_improved": 0,
+          "sign_test_p_one_sided": 0.9999999717342689,
+          "degenerate": 0,
+          "reason": "ok",
+          "passed": 0
+        },
+        "C4_calibration": {
+          "macro_coverage": 0.9486472443373852,
+          "micro_coverage": 0.9633649932157394,
+          "comparator_macro_coverage": 0.9452436248217303,
+          "comparator_micro_coverage": 0.9508819538670285,
+          "mean_width": 4.560922659430122,
+          "comparator_mean_width": 3.96010854816825,
+          "q_hat": 1.8361404346976364,
+          "n_calibration": 3014,
+          "passed": 1
+        },
+        "C5_interval_quality": {
+          "mean_interval_score": 5.727815468113976,
+          "comparator_mean_interval_score": 5.848846675712347,
+          "passed": 1
+        },
+        "C6_leakage": {
+          "assertion_violations": 0,
+          "target_shuffle_passed": 1,
+          "passed": 1
+        },
+        "stratum_coverage_alerts": {
+          "TeamA": {
+            "micro_coverage": 0.9616279069767442,
+            "shortfall_pp": -6.162790697674414,
+            "exceeds_limit": 0
+          },
+          "TeamB": {
+            "micro_coverage": 0.967420814479638,
+            "shortfall_pp": -6.742081447963799,
+            "exceeds_limit": 0
+          }
+        },
+        "outcome": "reject",
+        "descriptive_n_min_sensitivity": {
+          "min_labels_per_participant": 10,
+          "cannot_override_primary": 1,
+          "result": {
+            "track": "SoccerMon",
+            "target_id": "day_readiness",
+            "regime": "V2",
+            "candidate": "ordinal_prop_odds",
+            "comparator": "B2_median",
+            "min_labels_per_participant": 10,
+            "n_comparable_participants": 44,
+            "n_excluded_participants": 3,
+            "C1_practical_margin": {
+              "delta": 0.05,
+              "macro_mae_candidate": 0.9809539081016835,
+              "macro_mae_comparator": 0.7659193679195464,
+              "relative_skill": -0.28075349597991206,
+              "sensitivity_pass": {
+                "0pct": 0,
+                "5pct": 0,
+                "10pct": 0
+              },
+              "passed": 0
+            },
+            "C2_statistical_superiority": {
+              "bootstrap": {
+                "point_estimate": -0.2727853400186657,
+                "ci_lower": -0.4160755422752096,
+                "ci_upper": -0.17721840739029363,
+                "half_width": 0.11942856744245799,
+                "n_participants": 44,
+                "n_resamples": 10000,
+                "method": "bca",
+                "seed": 20261219,
+                "degenerate": 0,
+                "reason": "ok"
+              },
+              "sign_flip": {
+                "observed_stat": -0.20457790942205226,
+                "p_value_one_sided": 1.0,
+                "n_participants": 44,
+                "mode": "monte_carlo",
+                "n_permutations": 20000,
+                "seed": 20261220,
+                "degenerate": 0,
+                "reason": "ok"
+              },
+              "team_skills": {
+                "TeamA": -0.23207629383087758,
+                "TeamB": -0.34902201693417534
+              },
+              "team_consistency_passed": 0,
+              "passed": 0
+            },
+            "C3_consistency": {
+              "n_comparable": 44,
+              "n_improved": 5,
+              "n_tied": 0,
+              "n_worse": 39,
+              "fraction_improved": 0.11363636363636363,
+              "majority_improved": 0,
+              "sign_test_p_one_sided": 0.999999991474283,
+              "degenerate": 0,
+              "reason": "ok",
+              "passed": 0
+            },
+            "C4_calibration": {
+              "macro_coverage": 0.9486472443373852,
+              "micro_coverage": 0.9633649932157394,
+              "comparator_macro_coverage": 0.9452436248217303,
+              "comparator_micro_coverage": 0.9508819538670285,
+              "mean_width": 4.560922659430122,
+              "comparator_mean_width": 3.96010854816825,
+              "q_hat": 1.8361404346976364,
+              "n_calibration": 3014,
+              "passed": 1
+            },
+            "C5_interval_quality": {
+              "mean_interval_score": 5.727815468113976,
+              "comparator_mean_interval_score": 5.848846675712347,
+              "passed": 1
+            },
+            "C6_leakage": {
+              "assertion_violations": 0,
+              "target_shuffle_passed": 1,
+              "passed": 1
+            },
+            "stratum_coverage_alerts": {
+              "TeamA": {
+                "micro_coverage": 0.9616279069767442,
+                "shortfall_pp": -6.162790697674414,
+                "exceeds_limit": 0
+              },
+              "TeamB": {
+                "micro_coverage": 0.967420814479638,
+                "shortfall_pp": -6.742081447963799,
+                "exceeds_limit": 0
+              }
+            },
+            "outcome": "reject"
+          }
+        },
+        "audits": {
+          "target_shuffle": {
+            "audit": "within_participant_target_shuffle",
+            "candidate": "ordinal_prop_odds",
+            "split_id": "V2_SoccerMon_day_readiness_holdout_primary_D_minus_1_f0",
+            "shuffled_macro_mae": 0.9809539081016835,
+            "bootstrap_skill": {
+              "point_estimate": -0.28075349597991206,
+              "ci_lower": -0.4367758050911117,
+              "ci_upper": -0.17432471026905297,
+              "half_width": 0.13122554741102938,
+              "n_participants": 47,
+              "n_resamples": 10000,
+              "method": "bca",
+              "seed": 20261296,
+              "degenerate": 0,
+              "reason": "ok"
+            },
+            "passed": 1
+          },
+          "identity_probe": {
+            "audit": "participant_identity_probe",
+            "split_id": "V2_SoccerMon_day_readiness_holdout_primary_D_minus_1_f0",
+            "train_between_participant_variance_share": 0.34522061487964406,
+            "test_pred_std": 0.8716326390731862,
+            "test_target_std": 1.620085956687995,
+            "note": "Participant IDs are excluded from predictor allowlists; high eta^2 reflects repeated-measures clustering."
+          },
+          "subgroups": {
+            "by_team": {
+              "TeamA": 1.035653918716718,
+              "TeamB": 0.9187948051300533
+            },
+            "by_day_of_week": {
+              "Friday": 0.9809206686065473,
+              "Monday": 0.8924678255653993,
+              "Saturday": 1.120680039956942,
+              "Sunday": 0.9474570717013338,
+              "Thursday": 0.8390452067269186,
+              "Tuesday": 0.9902335012698539,
+              "Wednesday": 0.9790048592515382
+            },
+            "by_missing_predictor_count": {
+              "0": 0.9765928900308937,
+              "1": 1.094634748705353
+            },
+            "tail": {
+              "direction": "low",
+              "threshold": 6.0,
+              "n_days": 1504,
+              "mae": 1.2093795566837744
+            }
+          }
+        }
+      }
+    },
+    "hgbt": {
+      "V1": {
+        "track": "SoccerMon",
+        "target_id": "day_readiness",
+        "regime": "V1",
+        "candidate": "hgbt",
+        "comparator": "B2_median",
+        "min_labels_per_participant": 20,
+        "n_comparable_participants": 50,
+        "n_excluded_participants": 0,
+        "C1_practical_margin": {
+          "delta": 0.05,
+          "macro_mae_candidate": 0.9521646582080976,
+          "macro_mae_comparator": 0.755983559622332,
+          "relative_skill": -0.2595044509747966,
+          "sensitivity_pass": {
+            "0pct": 0,
+            "5pct": 0,
+            "10pct": 0
+          },
+          "passed": 0
+        },
+        "C2_statistical_superiority": {
+          "bootstrap": {
+            "point_estimate": -0.2595044509747966,
+            "ci_lower": -0.3714395924327729,
+            "ci_upper": -0.1826687490155638,
+            "half_width": 0.09438542170860456,
+            "n_participants": 50,
+            "n_resamples": 10000,
+            "method": "bca",
+            "seed": 20261219,
+            "degenerate": 0,
+            "reason": "ok"
+          },
+          "sign_flip": {
+            "observed_stat": -0.19618109858576552,
+            "p_value_one_sided": 1.0,
+            "n_participants": 50,
+            "mode": "monte_carlo",
+            "n_permutations": 20000,
+            "seed": 20261220,
+            "degenerate": 0,
+            "reason": "ok"
+          },
+          "team_skills": {
+            "TeamA": -0.24975039879798255,
+            "TeamB": -0.2724224597889702
+          },
+          "team_consistency_passed": 0,
+          "passed": 0
+        },
+        "C3_consistency": {
+          "n_comparable": 50,
+          "n_improved": 4,
+          "n_tied": 0,
+          "n_worse": 46,
+          "fraction_improved": 0.08,
+          "majority_improved": 0,
+          "sign_test_p_one_sided": 0.9999999999814584,
+          "degenerate": 0,
+          "reason": "ok",
+          "passed": 0
+        },
+        "C4_calibration": {
+          "macro_coverage": 0.9735532887721599,
+          "micro_coverage": 0.9790079769687519,
+          "comparator_macro_coverage": 0.9512971216963534,
+          "comparator_micro_coverage": 0.9605949739099142,
+          "mean_width": 5.327355604870149,
+          "comparator_mean_width": 3.971750734720806,
+          "q_hat": 2.1985154272766874,
+          "n_calibration": 13044,
+          "passed": 1
+        },
+        "C5_interval_quality": {
+          "mean_interval_score": 5.937923589036166,
+          "comparator_mean_interval_score": 5.3272356504528275,
+          "passed": 0
+        },
+        "C6_leakage": {
+          "assertion_violations": 0,
+          "target_shuffle_passed": 1,
+          "passed": 1
+        },
+        "stratum_coverage_alerts": {
+          "TeamA": {
+            "micro_coverage": 0.9784086732818816,
+            "shortfall_pp": -7.840867328188161,
+            "exceeds_limit": 0
+          },
+          "TeamB": {
+            "micro_coverage": 0.9801347382967698,
+            "shortfall_pp": -8.013473829676975,
+            "exceeds_limit": 0
+          }
+        },
+        "outcome": "reject",
+        "descriptive_n_min_sensitivity": {
+          "min_labels_per_participant": 10,
+          "cannot_override_primary": 1,
+          "result": {
+            "track": "SoccerMon",
+            "target_id": "day_readiness",
+            "regime": "V1",
+            "candidate": "hgbt",
+            "comparator": "B2_median",
+            "min_labels_per_participant": 10,
+            "n_comparable_participants": 50,
+            "n_excluded_participants": 0,
+            "C1_practical_margin": {
+              "delta": 0.05,
+              "macro_mae_candidate": 0.9521646582080976,
+              "macro_mae_comparator": 0.755983559622332,
+              "relative_skill": -0.2595044509747966,
+              "sensitivity_pass": {
+                "0pct": 0,
+                "5pct": 0,
+                "10pct": 0
+              },
+              "passed": 0
+            },
+            "C2_statistical_superiority": {
+              "bootstrap": {
+                "point_estimate": -0.2595044509747966,
+                "ci_lower": -0.3714395924327729,
+                "ci_upper": -0.1826687490155638,
+                "half_width": 0.09438542170860456,
+                "n_participants": 50,
+                "n_resamples": 10000,
+                "method": "bca",
+                "seed": 20261219,
+                "degenerate": 0,
+                "reason": "ok"
+              },
+              "sign_flip": {
+                "observed_stat": -0.19618109858576552,
+                "p_value_one_sided": 1.0,
+                "n_participants": 50,
+                "mode": "monte_carlo",
+                "n_permutations": 20000,
+                "seed": 20261220,
+                "degenerate": 0,
+                "reason": "ok"
+              },
+              "team_skills": {
+                "TeamA": -0.24975039879798255,
+                "TeamB": -0.2724224597889702
+              },
+              "team_consistency_passed": 0,
+              "passed": 0
+            },
+            "C3_consistency": {
+              "n_comparable": 50,
+              "n_improved": 4,
+              "n_tied": 0,
+              "n_worse": 46,
+              "fraction_improved": 0.08,
+              "majority_improved": 0,
+              "sign_test_p_one_sided": 0.9999999999814584,
+              "degenerate": 0,
+              "reason": "ok",
+              "passed": 0
+            },
+            "C4_calibration": {
+              "macro_coverage": 0.9735532887721599,
+              "micro_coverage": 0.9790079769687519,
+              "comparator_macro_coverage": 0.9512971216963534,
+              "comparator_micro_coverage": 0.9605949739099142,
+              "mean_width": 5.327355604870149,
+              "comparator_mean_width": 3.971750734720806,
+              "q_hat": 2.1985154272766874,
+              "n_calibration": 13044,
+              "passed": 1
+            },
+            "C5_interval_quality": {
+              "mean_interval_score": 5.937923589036166,
+              "comparator_mean_interval_score": 5.3272356504528275,
+              "passed": 0
+            },
+            "C6_leakage": {
+              "assertion_violations": 0,
+              "target_shuffle_passed": 1,
+              "passed": 1
+            },
+            "stratum_coverage_alerts": {
+              "TeamA": {
+                "micro_coverage": 0.9784086732818816,
+                "shortfall_pp": -7.840867328188161,
+                "exceeds_limit": 0
+              },
+              "TeamB": {
+                "micro_coverage": 0.9801347382967698,
+                "shortfall_pp": -8.013473829676975,
+                "exceeds_limit": 0
+              }
+            },
+            "outcome": "reject"
+          }
+        },
+        "audits": {
+          "target_shuffle": {
+            "audit": "within_participant_target_shuffle",
+            "candidate": "hgbt",
+            "split_id": "V1_SoccerMon_day_readiness_gkf5_r0_f4",
+            "shuffled_macro_mae": 1.049377917012474,
+            "bootstrap_skill": {
+              "point_estimate": -0.16232902046578257,
+              "ci_lower": -0.24918159423849764,
+              "ci_upper": -0.004520543345770793,
+              "half_width": 0.12233052544636343,
+              "n_participants": 10,
+              "n_resamples": 10000,
+              "method": "bca",
+              "seed": 20261296,
+              "degenerate": 0,
+              "reason": "ok"
+            },
+            "passed": 1
+          },
+          "identity_probe": {
+            "audit": "participant_identity_probe",
+            "split_id": "V1_SoccerMon_day_readiness_gkf5_r0_f4",
+            "train_between_participant_variance_share": 0.35747550332021005,
+            "test_pred_std": 0.8040334031051691,
+            "test_target_std": 1.3821305023760035,
+            "note": "Participant IDs are excluded from predictor allowlists; high eta^2 reflects repeated-measures clustering."
+          },
+          "subgroups": {
+            "by_team": {
+              "TeamA": 0.9968881888558856,
+              "TeamB": 0.8996631222302591
+            },
+            "by_day_of_week": {
+              "Friday": 0.996846315421078,
+              "Monday": 0.9158094111021083,
+              "Saturday": 1.1751990583251297,
+              "Sunday": 0.978092391415386,
+              "Thursday": 0.8385052725149358,
+              "Tuesday": 0.9173942007071567,
+              "Wednesday": 0.8834421283821512
+            },
+            "by_missing_predictor_count": {
+              "0": 0.9509466403045704,
+              "1": 1.035179235446557
+            },
+            "tail": {
+              "direction": "low",
+              "threshold": 6.0,
+              "n_days": 6402,
+              "mae": 1.1495377576371029
+            }
+          }
+        }
+      },
+      "V2": {
+        "track": "SoccerMon",
+        "target_id": "day_readiness",
+        "regime": "V2",
+        "candidate": "hgbt",
+        "comparator": "B2_median",
+        "min_labels_per_participant": 20,
+        "n_comparable_participants": 42,
+        "n_excluded_participants": 5,
+        "C1_practical_margin": {
+          "delta": 0.05,
+          "macro_mae_candidate": 0.940881525783933,
+          "macro_mae_comparator": 0.7659193679195464,
+          "relative_skill": -0.22843417361233898,
+          "sensitivity_pass": {
+            "0pct": 0,
+            "5pct": 0,
+            "10pct": 0
+          },
+          "passed": 0
+        },
+        "C2_statistical_superiority": {
+          "bootstrap": {
+            "point_estimate": -0.251403187418608,
+            "ci_lower": -0.3905644506833585,
+            "ci_upper": -0.1534543078715576,
+            "half_width": 0.11855507140590045,
+            "n_participants": 42,
+            "n_resamples": 10000,
+            "method": "bca",
+            "seed": 20261219,
+            "degenerate": 0,
+            "reason": "ok"
+          },
+          "sign_flip": {
+            "observed_stat": -0.18333051924198351,
+            "p_value_one_sided": 1.0,
+            "n_participants": 42,
+            "mode": "monte_carlo",
+            "n_permutations": 20000,
+            "seed": 20261220,
+            "degenerate": 0,
+            "reason": "ok"
+          },
+          "team_skills": {
+            "TeamA": -0.20977102896480648,
+            "TeamB": -0.25460875278271966
+          },
+          "team_consistency_passed": 0,
+          "passed": 0
+        },
+        "C3_consistency": {
+          "n_comparable": 42,
+          "n_improved": 4,
+          "n_tied": 0,
+          "n_worse": 38,
+          "fraction_improved": 0.09523809523809523,
+          "majority_improved": 0,
+          "sign_test_p_one_sided": 0.9999999971842044,
+          "degenerate": 0,
+          "reason": "ok",
+          "passed": 0
+        },
+        "C4_calibration": {
+          "macro_coverage": 0.9597004940043694,
+          "micro_coverage": 0.9666214382632293,
+          "comparator_macro_coverage": 0.9452436248217303,
+          "comparator_micro_coverage": 0.9508819538670285,
+          "mean_width": 4.785074626865671,
+          "comparator_mean_width": 3.96010854816825,
+          "q_hat": 1.9225757377206145,
+          "n_calibration": 3014,
+          "passed": 1
+        },
+        "C5_interval_quality": {
+          "mean_interval_score": 5.816282225237449,
+          "comparator_mean_interval_score": 5.848846675712347,
+          "passed": 1
+        },
+        "C6_leakage": {
+          "assertion_violations": 0,
+          "target_shuffle_passed": 1,
+          "passed": 1
+        },
+        "stratum_coverage_alerts": {
+          "TeamA": {
+            "micro_coverage": 0.9666666666666667,
+            "shortfall_pp": -6.666666666666665,
+            "exceeds_limit": 0
+          },
+          "TeamB": {
+            "micro_coverage": 0.9665158371040724,
+            "shortfall_pp": -6.651583710407238,
+            "exceeds_limit": 0
+          }
+        },
+        "outcome": "reject",
+        "descriptive_n_min_sensitivity": {
+          "min_labels_per_participant": 10,
+          "cannot_override_primary": 1,
+          "result": {
+            "track": "SoccerMon",
+            "target_id": "day_readiness",
+            "regime": "V2",
+            "candidate": "hgbt",
+            "comparator": "B2_median",
+            "min_labels_per_participant": 10,
+            "n_comparable_participants": 44,
+            "n_excluded_participants": 3,
+            "C1_practical_margin": {
+              "delta": 0.05,
+              "macro_mae_candidate": 0.940881525783933,
+              "macro_mae_comparator": 0.7659193679195464,
+              "relative_skill": -0.22843417361233898,
+              "sensitivity_pass": {
+                "0pct": 0,
+                "5pct": 0,
+                "10pct": 0
+              },
+              "passed": 0
+            },
+            "C2_statistical_superiority": {
+              "bootstrap": {
+                "point_estimate": -0.24567933629311778,
+                "ci_lower": -0.3758672998547272,
+                "ci_upper": -0.15415555047963392,
+                "half_width": 0.11085587468754665,
+                "n_participants": 44,
+                "n_resamples": 10000,
+                "method": "bca",
+                "seed": 20261219,
+                "degenerate": 0,
+                "reason": "ok"
+              },
+              "sign_flip": {
+                "observed_stat": -0.18424950916938657,
+                "p_value_one_sided": 1.0,
+                "n_participants": 44,
+                "mode": "monte_carlo",
+                "n_permutations": 20000,
+                "seed": 20261220,
+                "degenerate": 0,
+                "reason": "ok"
+              },
+              "team_skills": {
+                "TeamA": -0.20977102896480648,
+                "TeamB": -0.25460875278271966
+              },
+              "team_consistency_passed": 0,
+              "passed": 0
+            },
+            "C3_consistency": {
+              "n_comparable": 44,
+              "n_improved": 4,
+              "n_tied": 0,
+              "n_worse": 40,
+              "fraction_improved": 0.09090909090909091,
+              "majority_improved": 0,
+              "sign_test_p_one_sided": 0.9999999991908339,
+              "degenerate": 0,
+              "reason": "ok",
+              "passed": 0
+            },
+            "C4_calibration": {
+              "macro_coverage": 0.9597004940043694,
+              "micro_coverage": 0.9666214382632293,
+              "comparator_macro_coverage": 0.9452436248217303,
+              "comparator_micro_coverage": 0.9508819538670285,
+              "mean_width": 4.785074626865671,
+              "comparator_mean_width": 3.96010854816825,
+              "q_hat": 1.9225757377206145,
+              "n_calibration": 3014,
+              "passed": 1
+            },
+            "C5_interval_quality": {
+              "mean_interval_score": 5.816282225237449,
+              "comparator_mean_interval_score": 5.848846675712347,
+              "passed": 1
+            },
+            "C6_leakage": {
+              "assertion_violations": 0,
+              "target_shuffle_passed": 1,
+              "passed": 1
+            },
+            "stratum_coverage_alerts": {
+              "TeamA": {
+                "micro_coverage": 0.9666666666666667,
+                "shortfall_pp": -6.666666666666665,
+                "exceeds_limit": 0
+              },
+              "TeamB": {
+                "micro_coverage": 0.9665158371040724,
+                "shortfall_pp": -6.651583710407238,
+                "exceeds_limit": 0
+              }
+            },
+            "outcome": "reject"
+          }
+        },
+        "audits": {
+          "target_shuffle": {
+            "audit": "within_participant_target_shuffle",
+            "candidate": "hgbt",
+            "split_id": "V2_SoccerMon_day_readiness_holdout_primary_D_minus_1_f0",
+            "shuffled_macro_mae": 0.9383201205066923,
+            "bootstrap_skill": {
+              "point_estimate": -0.22508995046754743,
+              "ci_lower": -0.3556152000424258,
+              "ci_upper": -0.10790948755081854,
+              "half_width": 0.12385285624580364,
+              "n_participants": 47,
+              "n_resamples": 10000,
+              "method": "bca",
+              "seed": 20261296,
+              "degenerate": 0,
+              "reason": "ok"
+            },
+            "passed": 1
+          },
+          "identity_probe": {
+            "audit": "participant_identity_probe",
+            "split_id": "V2_SoccerMon_day_readiness_holdout_primary_D_minus_1_f0",
+            "train_between_participant_variance_share": 0.34522061487964406,
+            "test_pred_std": 0.8716326390731862,
+            "test_target_std": 1.620085956687995,
+            "note": "Participant IDs are excluded from predictor allowlists; high eta^2 reflects repeated-measures clustering."
+          },
+          "subgroups": {
+            "by_team": {
+              "TeamA": 1.0169046455733035,
+              "TeamB": 0.8544916169323756
+            },
+            "by_day_of_week": {
+              "Friday": 0.9415445428218718,
+              "Monday": 0.878889610710739,
+              "Saturday": 1.0819467254178115,
+              "Sunday": 0.9260845207660524,
+              "Thursday": 0.8138268316126911,
+              "Tuesday": 0.9535946371392288,
+              "Wednesday": 0.9577842223538209
+            },
+            "by_missing_predictor_count": {
+              "0": 0.9487422059452495,
+              "1": 0.9536656002292454
+            },
+            "tail": {
+              "direction": "low",
+              "threshold": 6.0,
+              "n_days": 1504,
+              "mae": 1.176774726461006
+            }
+          }
+        }
+      }
+    }
+  },
+  "candidate_decisions": {
+    "ridge": {
+      "final_class": "reject",
+      "selected_method": "B2_median",
+      "retained_baseline_fallback": 1,
+      "v1_outcome": "reject",
+      "v2_outcome": "reject",
+      "pmdata_exploratory_only": 0
+    },
+    "elastic_net": {
+      "final_class": "reject",
+      "selected_method": "B2_median",
+      "retained_baseline_fallback": 1,
+      "v1_outcome": "reject",
+      "v2_outcome": "reject",
+      "pmdata_exploratory_only": 0
+    },
+    "ordinal_prop_odds": {
+      "final_class": "reject",
+      "selected_method": "B2_median",
+      "retained_baseline_fallback": 1,
+      "v1_outcome": "reject",
+      "v2_outcome": "reject",
+      "pmdata_exploratory_only": 0
+    },
+    "hgbt": {
+      "final_class": "reject",
+      "selected_method": "B2_median",
+      "retained_baseline_fallback": 1,
+      "v1_outcome": "reject",
+      "v2_outcome": "reject",
+      "pmdata_exploratory_only": 0
+    }
+  },
+  "final_selection": {
+    "final_class": "baseline_retained",
+    "selected_method": "B2_median",
+    "retained_baseline_fallback": 1,
+    "pmdata_exploratory_only": 0
+  },
+  "serialization_verification": {
+    "status": "BASELINE_ONLY_NO_LEARNED_MODEL_SERIALIZED"
+  },
+  "handoff_contract": {
+    "track": "SoccerMon",
+    "target_id": "day_readiness",
+    "evidence_class": "confirmatory",
+    "selected_method": "B2_median",
+    "selection_class": "baseline_retained",
+    "retained_baseline_fallback": 1,
+    "required_predictors": [
+      "last_readiness",
+      "age_readiness",
+      "last_fatigue",
+      "age_fatigue",
+      "last_soreness",
+      "age_soreness",
+      "last_mood",
+      "age_mood",
+      "last_stress",
+      "age_stress",
+      "last_sleep_quality",
+      "age_sleep_quality",
+      "last_sleep_duration",
+      "age_sleep_duration",
+      "logged_days7",
+      "recency28"
+    ],
+    "native_scale": [
+      1.0,
+      10.0
+    ],
+    "zero_semantics_established": 1,
+    "availability_assumption": "D-1 retrospective; actual historical reporting times unknown",
+    "s0_abstention_rule": "abstain_insufficient_history; B3 descriptive_only",
+    "s1_activated": 0,
+    "s2_activated": 0,
+    "s1_s2_note": "Activation requires V3 candidate curves & C1-C6 checks; never activated from anchor counts alone.",
+    "s3_status": "disabled_until_prospective_app_data_exist",
+    "exchangeability_guarantee_claimed": 0,
+    "pre_e3_contract_enforced": {
+      "pmdata_exploratory_only": 1,
+      "pmdata_zero_semantics_unresolved": 1,
+      "s1_auto_activate": 0,
+      "s2_auto_activate": 0,
+      "s1_mode": "conditional_pending_v3",
+      "s2_mode": "conditional_v3_rule",
+      "uncertainty_method": "split_conformal_isolated_calibration_outward_rounded_integer",
+      "interval_score_definition": "winkler_interval_score_alpha_0.10_outward_rounded_integer",
+      "min_train_anchors_v2_is_diagnostic_only": 1,
+      "exchangeability_guarantee_claimed": 0
+    },
+    "tier2_escalated": 0,
+    "licence_note": "Reported CC BY 4.0; confirmation pending before redistribution/deployment (D-E14).",
+    "clinical_or_injury_claims_allowed": 0
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "run_id": "14f63d17-5b9c-448a-b1d5-7d447444b324",
+  "source": "data/exercises.json",
+  "schema": "data/exercises.schema.json",
+  "status": "PASS",
+  "counts": {
+    "records": 1324,
+    "profiles": 37,
+    "taxonomy": 22,
+    "primary_muscle": 1295,
+    "secondary_muscle": 1245,
+    "volume": 1115,
+    "body_region": 1115,
+    "movement_group": 1115,
+    "volume_profile": 1115
+  },
+  "records_schema_validated": 1324,
+  "invalid_records": 0,
+  "duplicate_ids": 0,
+  "format_checks": [
+    "date-time"
+  ],
+  "categories": {
+    "strength": 1201,
+    "stretch": 69,
+    "cardio": 34,
+    "olympic": 20
+  },
+  "missing_by_field": {
+    "id": 0,
+    "name": 0,
+    "equipment": 0,
+    "category": 0,
+    "instructions": 0,
+    "instruction_steps": 0,
+    "primary_muscle": 29,
+    "secondary_muscle": 79,
+    "body_region": 209,
+    "movement_group": 209,
+    "volume_profile": 209,
+    "volume": 209,
+    "created_at": 0
+  },
+  "staged_outputs_reconciled": [
+    "exercise_master.csv",
+    "exercise_muscle_mapping.csv",
+    "exercise_volume_mapping.csv",
+    "exercise_classification.csv",
+    "volume_profile_registry.csv",
+    "muscle_taxonomy.csv",
+    "exercise_instructions.json",
+    "exercises_canonical.json"
+  ],
+  "raw_integrity": "PASS"
+}

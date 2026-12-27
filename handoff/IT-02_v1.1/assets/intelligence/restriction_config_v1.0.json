@@ -1,0 +1,137 @@
+{
+  "schema_version": "skx_restriction_and_gate_register_v1.0",
+  "generated_at_utc": "2026-12-23T10:32:02.058673+00:00",
+  "policy": "Owner acceptance never substitutes for actual licence permission. Unresolved gates keep affected outputs inactive.",
+  "gates": [
+    {
+      "gate_id": "DM1-12",
+      "component": "M1 O3 HGBT research .joblib",
+      "type": "licensing_scientific",
+      "eng_ok": false,
+      "personal_active": false,
+      "redistribution_ok": false,
+      "status": "OPEN",
+      "requirement": "Legal review; excluded from app packaging"
+    },
+    {
+      "gate_id": "M1-014/M1-002",
+      "component": "M1 Jukic O2 formula eval",
+      "type": "scientific",
+      "eng_ok": false,
+      "personal_active": false,
+      "redistribution_ok": false,
+      "status": "OPEN",
+      "requirement": "Preserved exclusion"
+    },
+    {
+      "gate_id": "D-E14_PMDATA",
+      "component": "M2 PMData CC BY-NC 4.0 artifacts",
+      "type": "licensing",
+      "eng_ok": false,
+      "personal_active": false,
+      "redistribution_ok": false,
+      "status": "BLOCKED_COMMERCIAL",
+      "requirement": "Legal review; M2 baseline stub-only"
+    },
+    {
+      "gate_id": "D-E14_SOCCERMON",
+      "component": "M2 SoccerMon artifacts",
+      "type": "licensing",
+      "eng_ok": false,
+      "personal_active": false,
+      "redistribution_ok": false,
+      "status": "OPEN",
+      "requirement": "Confirm reported CC BY 4.0 terms"
+    },
+    {
+      "gate_id": "M2-PMD-003",
+      "component": "M2 PMData zero-value semantics",
+      "type": "scientific",
+      "eng_ok": false,
+      "personal_active": false,
+      "redistribution_ok": false,
+      "status": "OPEN",
+      "requirement": "Unresolved; no app crosswalk"
+    },
+    {
+      "gate_id": "D-F09_REDESIGN",
+      "component": "M2 active B1/B2 baselines",
+      "type": "data_scientific",
+      "eng_ok": false,
+      "personal_active": false,
+      "redistribution_ok": false,
+      "status": "OPEN",
+      "requirement": "Future compatible questionnaire redesign (OD-04)"
+    },
+    {
+      "gate_id": "M3-012",
+      "component": "M3 external catalogue / MIT notice",
+      "type": "licensing",
+      "eng_ok": true,
+      "personal_active": false,
+      "redistribution_ok": false,
+      "status": "OPEN",
+      "requirement": "Retain MIT notice & provenance if used"
+    },
+    {
+      "gate_id": "M3-013",
+      "component": "M3 M16 optimal-volume bands",
+      "type": "scientific",
+      "eng_ok": false,
+      "personal_active": false,
+      "redistribution_ok": false,
+      "status": "BLOCKED",
+      "requirement": "Pelland source absent"
+    },
+    {
+      "gate_id": "D-F06_AUDIT",
+      "component": "M3 native exercise_muscles authority",
+      "type": "data_scientific",
+      "eng_ok": true,
+      "personal_active": false,
+      "redistribution_ok": false,
+      "status": "CONDITIONAL",
+      "requirement": "Structural checks passed; semantic review of primary/secondary & abductors->glutes open"
+    },
+    {
+      "gate_id": "M4-032/M4-033",
+      "component": "M4 RFM_recal US-adult DXA / FFM!=muscle",
+      "type": "scientific_disclosure",
+      "eng_ok": true,
+      "personal_active": false,
+      "redistribution_ok": true,
+      "status": "CONDITIONAL_DISCLOSURE",
+      "requirement": "Display locked R2 disclosures; no South Asian correction"
+    },
+    {
+      "gate_id": "D-F08_REAL_INPUTS",
+      "component": "M4 real-data RFM_recal inference",
+      "type": "data",
+      "eng_ok": true,
+      "personal_active": false,
+      "redistribution_ok": false,
+      "status": "OPEN",
+      "requirement": "Real sex & waist_cm absent in validated export"
+    },
+    {
+      "gate_id": "D-F07_TYPE_CONFIRM",
+      "component": "M1 confirmed exercise_type",
+      "type": "data",
+      "eng_ok": true,
+      "personal_active": false,
+      "redistribution_ok": false,
+      "status": "OPEN",
+      "requirement": "Legacy 151/151 rows lack explicit confirmation"
+    },
+    {
+      "gate_id": "OD-10_BACKUP",
+      "component": "All Supabase/schema migrations",
+      "type": "operational",
+      "eng_ok": false,
+      "personal_active": false,
+      "redistribution_ok": false,
+      "status": "OPEN",
+      "requirement": "Verify off-machine backup before any migration execution"
+    }
+  ]
+}

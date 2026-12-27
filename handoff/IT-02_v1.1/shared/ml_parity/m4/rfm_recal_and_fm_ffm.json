@@ -1,0 +1,117 @@
+{
+  "function": "compute_rfm_recal_and_fm_ffm",
+  "cases": [
+    {
+      "name": "rfm_male_174_82_73",
+      "input": {
+        "height_cm": 174.0,
+        "waist_cm": 82.0,
+        "sex_code": "M",
+        "weight_kg": 73.0,
+        "age_years": 22
+      },
+      "expect": {
+        "bf_pct_est": 21.758289695471017,
+        "interval_lo_pp": 16.093178874443257,
+        "interval_hi_pp": 27.423400516498777,
+        "conformal_90_half_width_pp": 5.66511082102776,
+        "fat_mass_kg": 15.883551477693842,
+        "ffm_kg": 57.11644852230616,
+        "fm_plus_ffm_minus_weight_kg": 0.0,
+        "scientific_eligibility": "personal_provisional_restricted",
+        "output_class": "formula_estimate",
+        "disclosure_ids": [
+          "DIS_M4_ESTIMATED",
+          "DIS_M4_RFM",
+          "DIS_M4_RANGE",
+          "DIS_M4_FFM",
+          "DIS_M4_SCALE_VS_DXA"
+        ]
+      }
+    },
+    {
+      "name": "rfm_female_162_72_58",
+      "input": {
+        "height_cm": 162.0,
+        "waist_cm": 72.0,
+        "sex_code": "F",
+        "weight_kg": 58.0,
+        "age_years": 30
+      },
+      "expect": {
+        "bf_pct_est": 30.003099845455267,
+        "interval_lo_pp": 24.337989024427507,
+        "interval_hi_pp": 35.66821066648303,
+        "conformal_90_half_width_pp": 5.66511082102776,
+        "fat_mass_kg": 17.401797910364056,
+        "ffm_kg": 40.59820208963595,
+        "fm_plus_ffm_minus_weight_kg": 0.0,
+        "scientific_eligibility": "personal_provisional_restricted",
+        "output_class": "formula_estimate",
+        "disclosure_ids": [
+          "DIS_M4_ESTIMATED",
+          "DIS_M4_RFM",
+          "DIS_M4_RANGE",
+          "DIS_M4_FFM",
+          "DIS_M4_SCALE_VS_DXA"
+        ]
+      }
+    },
+    {
+      "name": "rfm_age_18_lower_bound",
+      "input": {
+        "height_cm": 175.0,
+        "waist_cm": 80.0,
+        "sex_code": "M",
+        "weight_kg": 70.0,
+        "age_years": 18
+      },
+      "expect": {
+        "bf_pct_est": 20.61317717463987,
+        "interval_lo_pp": 14.94806635361211,
+        "interval_hi_pp": 26.27828799566763,
+        "conformal_90_half_width_pp": 5.66511082102776,
+        "fat_mass_kg": 14.429224022247908,
+        "ffm_kg": 55.57077597775209,
+        "fm_plus_ffm_minus_weight_kg": 0.0,
+        "scientific_eligibility": "personal_provisional_restricted",
+        "output_class": "formula_estimate",
+        "disclosure_ids": [
+          "DIS_M4_ESTIMATED",
+          "DIS_M4_RFM",
+          "DIS_M4_RANGE",
+          "DIS_M4_FFM",
+          "DIS_M4_SCALE_VS_DXA"
+        ]
+      }
+    },
+    {
+      "name": "rfm_age_59_upper_bound",
+      "input": {
+        "height_cm": 165.0,
+        "waist_cm": 85.0,
+        "sex_code": "F",
+        "weight_kg": 68.0,
+        "age_years": 59
+      },
+      "expect": {
+        "bf_pct_est": 35.398130654952496,
+        "interval_lo_pp": 29.733019833924736,
+        "interval_hi_pp": 41.063241475980256,
+        "conformal_90_half_width_pp": 5.66511082102776,
+        "fat_mass_kg": 24.070728845367697,
+        "ffm_kg": 43.9292711546323,
+        "fm_plus_ffm_minus_weight_kg": 0.0,
+        "scientific_eligibility": "personal_provisional_restricted",
+        "output_class": "formula_estimate",
+        "disclosure_ids": [
+          "DIS_M4_ESTIMATED",
+          "DIS_M4_RFM",
+          "DIS_M4_RANGE",
+          "DIS_M4_FFM",
+          "DIS_M4_SCALE_VS_DXA"
+        ]
+      }
+    }
+  ]
+}

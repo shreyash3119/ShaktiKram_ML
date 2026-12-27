@@ -1,0 +1,249 @@
+{
+  "dataset": "OpenPowerlifting",
+  "run_id": "084bb049-73e3-49a2-9485-2d1ddfdf0e0b",
+  "source_run_id": "40f0f8a5-9def-486d-a699-c5766e20950a",
+  "version": "0.1.0",
+  "specification": "OpenPowerlifting_Phase_D_v1.0.md",
+  "specification_version": "1.0",
+  "utc": "2026-12-15T14:08:30.328999+00:00",
+  "processed_dir": "F:\\Projects\\ShaktiKram_ML\\datasets\\progress_tracking\\processed\\OpenPowerlifting",
+  "inputs_sha256_before_and_after": {
+    "F:\\Projects\\ShaktiKram_ML\\datasets\\progress_tracking\\processed\\OpenPowerlifting\\competition_results.csv": "69a6cdde9ea8c0d30d6d17c09e1090e5244094037a0604634b51e095375eb91a",
+    "F:\\Projects\\ShaktiKram_ML\\datasets\\progress_tracking\\processed\\OpenPowerlifting\\lift_attempts.csv.gz": "88e789b55da5a63cf46462ab9f8ac928ff5afc2ffcfb5fb1d52c3bc70d8ed415",
+    "F:\\Projects\\ShaktiKram_ML\\docs\\feature_engineering_specifications\\Model_1_Progress_Tracking\\OpenPowerlifting_Phase_D_v1.0.md": "75f0793bf1db21539f2f88ae8c2ec480c5a574489fd75f9527648500934a65e9",
+    "F:\\Projects\\ShaktiKram_ML\\docs\\preprocessing_specifications\\Model_1_Progress_Tracking\\ShaktiKram_Model_1_Issue_Register_v1_2.csv": "bdba5aa59340fdddca8bbf7405e3d1ee1506182749d3c62a17fd6c8526ac45fc",
+    "F:\\Projects\\ShaktiKram_ML\\scripts\\feature_engineering\\model1_common.py": "6a348d5e4c2a9e9fd4be8f1318412be337dc7504bb90123cae1638346b38a305",
+    "F:\\Projects\\ShaktiKram_ML\\scripts\\feature_engineering\\engineer_openpowerlifting.py": "28e3e4a9a104a15fa4be5d08bd4e3c1413cab15232c211eae510d765b231c13e"
+  },
+  "counts": {
+    "competition_results_total_rows": 4063068,
+    "raw_sbd_source_rows": 1201640,
+    "exact_duplicates_collapsed": 718,
+    "distinct_lifter_date_anchors": 1124185,
+    "conflicted_same_date_anchors_withheld": 75017,
+    "feature_available_anchors": 1046984,
+    "feature_available_with_age": 885614,
+    "t2_squat_pairs": 417786,
+    "t2_bench_pairs": 415485,
+    "t2_deadlift_pairs": 415671,
+    "percentile_strata": 4488
+  },
+  "outputs": {
+    "opl_raw_sbd_anchors.csv.gz": {
+      "columns": [
+        "source_record_id",
+        "lifter_id",
+        "meet_date",
+        "sex",
+        "age_years",
+        "age_present",
+        "age_class",
+        "bodyweight_kg",
+        "weight_class_kg",
+        "best3_squat_kg",
+        "best3_bench_kg",
+        "best3_deadlift_kg",
+        "rel_squat",
+        "rel_bench",
+        "rel_deadlift",
+        "prior_meet_count",
+        "days_since_prev_meet",
+        "prev_log_change_squat",
+        "prev_log_change_bench",
+        "prev_log_change_deadlift",
+        "prev_bw_change_kg",
+        "weight_class_changed",
+        "same_date_conflict",
+        "feature_available",
+        "lifter_split_group",
+        "temporal_anchor_band"
+      ],
+      "rows": 1124185,
+      "sha256": "201fb9b08682dc34517d701d939bb0984dd62ce45a04472b18768ac964ccd648"
+    },
+    "opl_t2_pairs_squat.csv.gz": {
+      "columns": [
+        "lifter_id",
+        "anchor_meet_date",
+        "anchor_source_record_id",
+        "sex",
+        "age_years",
+        "age_present",
+        "age_pair_complete",
+        "bodyweight_kg",
+        "current_best_squat_kg",
+        "current_rel_squat",
+        "prior_meet_count",
+        "days_since_prev_meet",
+        "prev_log_change_squat",
+        "prev_bw_change_kg",
+        "weight_class_changed",
+        "target_meet_date",
+        "target_source_record_id",
+        "horizon_days_observed",
+        "target_best3_squat_kg",
+        "y_log_ratio_squat",
+        "target_eligible_squat",
+        "evaluation_eligible_squat",
+        "lifter_split_group",
+        "temporal_split"
+      ],
+      "rows": 417786,
+      "sha256": "2f380b218efde7c6f9e4ff2bc972699f0d959b1af338cd488dc789aaf524522e"
+    },
+    "opl_t2_pairs_bench.csv.gz": {
+      "columns": [
+        "lifter_id",
+        "anchor_meet_date",
+        "anchor_source_record_id",
+        "sex",
+        "age_years",
+        "age_present",
+        "age_pair_complete",
+        "bodyweight_kg",
+        "current_best_bench_kg",
+        "current_rel_bench",
+        "prior_meet_count",
+        "days_since_prev_meet",
+        "prev_log_change_bench",
+        "prev_bw_change_kg",
+        "weight_class_changed",
+        "target_meet_date",
+        "target_source_record_id",
+        "horizon_days_observed",
+        "target_best3_bench_kg",
+        "y_log_ratio_bench",
+        "target_eligible_bench",
+        "evaluation_eligible_bench",
+        "lifter_split_group",
+        "temporal_split"
+      ],
+      "rows": 415485,
+      "sha256": "ddc1333d64b9cad205e27511e7d561197111efd6d2681a3a0936e2a621715072"
+    },
+    "opl_t2_pairs_deadlift.csv.gz": {
+      "columns": [
+        "lifter_id",
+        "anchor_meet_date",
+        "anchor_source_record_id",
+        "sex",
+        "age_years",
+        "age_present",
+        "age_pair_complete",
+        "bodyweight_kg",
+        "current_best_deadlift_kg",
+        "current_rel_deadlift",
+        "prior_meet_count",
+        "days_since_prev_meet",
+        "prev_log_change_deadlift",
+        "prev_bw_change_kg",
+        "weight_class_changed",
+        "target_meet_date",
+        "target_source_record_id",
+        "horizon_days_observed",
+        "target_best3_deadlift_kg",
+        "y_log_ratio_deadlift",
+        "target_eligible_deadlift",
+        "evaluation_eligible_deadlift",
+        "lifter_split_group",
+        "temporal_split"
+      ],
+      "rows": 415671,
+      "sha256": "36e7300e5c10696a01829291ca06b8ce7f95a0489d934b37d89ff07809b42e66"
+    },
+    "opl_percentile_reference.csv": {
+      "columns": [
+        "lift",
+        "sex",
+        "age_class",
+        "weight_class_kg",
+        "n_records",
+        "thin_stratum_flag",
+        "p10",
+        "p25",
+        "p50",
+        "p75",
+        "p90",
+        "reference_window",
+        "scope_note"
+      ],
+      "rows": 4488,
+      "sha256": "7c1fa5ceb82130b60e4737e6dbbc25411d59fa25265d3995d509c1ba50638903"
+    },
+    "coverage_eligibility.csv": {
+      "columns": [
+        "metric",
+        "count",
+        "scope_note"
+      ],
+      "rows": 17,
+      "sha256": "7a1f24dac76d892cfe5e63c4737bc661fabb198b699e7c313da5946468ba0d36"
+    },
+    "lineage.csv": {
+      "columns": [
+        "lifter_id",
+        "meet_date",
+        "disposition",
+        "collapsed_exact_count",
+        "anchor_record_count",
+        "source_record_ids"
+      ],
+      "rows": 75726,
+      "sha256": "003957c8ba3779ca3e58671c832f21c53c8e1519736947067cce6df5e2c7a9bb"
+    },
+    "feature_definitions.csv": {
+      "columns": [
+        "feature_id",
+        "group",
+        "grain",
+        "unit",
+        "formula_or_rule",
+        "status",
+        "restriction_note"
+      ],
+      "rows": 6,
+      "sha256": "29a0c0333e6f8253254d78f5437fcd3c1317aaace8f3033f09417256c89a2516"
+    },
+    "validation_results.csv": {
+      "columns": [
+        "run_id",
+        "check_id",
+        "description",
+        "expected",
+        "actual",
+        "status"
+      ],
+      "rows": 16,
+      "sha256": "cd4bab1814b5f016c9de9b1a53709013ee8a74f06a38d4da4c5e872d51170a3b"
+    },
+    "unresolved_issues.csv": {
+      "columns": [
+        "issue_id",
+        "status",
+        "disposition",
+        "evidence_reference"
+      ],
+      "rows": 4,
+      "sha256": "1a7295ddc3c651f745ca839743d24ecce0a2bebac65e7c5d4e6fea49cb3655a3"
+    },
+    "transformation_log.csv": {
+      "columns": [
+        "run_id",
+        "output_table",
+        "operation",
+        "rows_out"
+      ],
+      "rows": 10,
+      "sha256": "f508586d1304796a467b7d882a11cbe1c7223c90e17c8270aa68862ce612ac68"
+    }
+  },
+  "validation_passed": 16,
+  "status": "PASS with documented restrictions (no ML training; competition context only)",
+  "restrictions": [
+    "Raw + SBD competitive powerlifting population only; not individual gym-strength forecasts.",
+    "M1-019: lifter_id is name-based SHA-256 pseudonym; spelling variants unlinked.",
+    "Conflicted same-date (lifter_id, Date) records withheld without arbitrary tie-breaking.",
+    "Age optional; missing-age records preserved with age_present flags.",
+    "No ML model training performed in Phase D."
+  ]
+}

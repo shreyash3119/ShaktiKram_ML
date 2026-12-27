@@ -1,0 +1,624 @@
+{
+  "root": "Pelland_Meta_Regression",
+  "path_basis": "relative to package root",
+  "directories": [
+    "Data + Code + Analysis Materials",
+    "Data + Code + Analysis Materials/R Scripts",
+    "Data + Code + Analysis Materials/R Scripts/Data Files",
+    "Funnel Plots",
+    "Moderator Analyses",
+    "Primary Meta-Regressions",
+    "Primary Meta-Regressions/Frequency",
+    "Primary Meta-Regressions/Frequency/Hypertrophy",
+    "Primary Meta-Regressions/Frequency/Strength",
+    "Primary Meta-Regressions/Weekly Volume",
+    "Primary Meta-Regressions/Weekly Volume/Hypertrophy",
+    "Primary Meta-Regressions/Weekly Volume/Strength",
+    "Primary Meta-Regressions -- Pairwise Comparison Tables",
+    "Secondary Meta-Analysis",
+    "Secondary Meta-Analysis/Frequency",
+    "Secondary Meta-Analysis/Frequency/Hypertrophy",
+    "Secondary Meta-Analysis/Frequency/Strength",
+    "Secondary Meta-Analysis/Weekly Volume",
+    "Secondary Meta-Analysis/Weekly Volume/Hypertrophy",
+    "Secondary Meta-Analysis/Weekly Volume/Strength"
+  ],
+  "files": [
+    {
+      "path": "Data + Code + Analysis Materials/Extracted Data.xlsx",
+      "size_bytes": 263393,
+      "sha256": "8237b09419783ca45261d2517ba4c87fba486882413a3230d49a59f2e267d73a",
+      "format": "XLSX",
+      "category": "extracted research dataset"
+    },
+    {
+      "path": "Data + Code + Analysis Materials/frequency.indirect.set.analysis.pdf",
+      "size_bytes": 7715,
+      "sha256": "1c9b3473f9191afb6c4f63c43d8101a411fb1c01463a737cee087764e8171c64",
+      "format": "PDF",
+      "category": "supplementary figure",
+      "pages": 1
+    },
+    {
+      "path": "Data + Code + Analysis Materials/Inclusion and Exclusion Criteria (PICOS FRAMEWORK).pdf",
+      "size_bytes": 48081,
+      "sha256": "2b2bff9230f0d42c35f1b1d20403400aa731328a4d9172d1800f2f7127994e0a",
+      "format": "PDF",
+      "category": "eligibility methodology",
+      "pages": 1
+    },
+    {
+      "path": "Data + Code + Analysis Materials/Muscle Size Timelines Figure.pdf",
+      "size_bytes": 56116,
+      "sha256": "4d106aebc41ffb097be67c9406f3ec44ac05494f228bd65f7281220b0231b25f",
+      "format": "PDF",
+      "category": "supplementary figure",
+      "pages": 1
+    },
+    {
+      "path": "Data + Code + Analysis Materials/R Scripts/0.Functions.R",
+      "size_bytes": 129217,
+      "sha256": "9535fa4984d4b6a6be74cf48f901fe366d22ab59753c00f5f761662c92bf32e8",
+      "format": "R source",
+      "category": "analysis script"
+    },
+    {
+      "path": "Data + Code + Analysis Materials/R Scripts/1.Setup.R",
+      "size_bytes": 17529,
+      "sha256": "b5f659358a523f7c6b6aba198b402aee409425aa0e76141762c35153c61f2099",
+      "format": "R source",
+      "category": "analysis script"
+    },
+    {
+      "path": "Data + Code + Analysis Materials/R Scripts/2.Frequency.Fractional.R",
+      "size_bytes": 11787,
+      "sha256": "46fb6b90f6e2155be4ebbe3adc19971dad26afe97cc78bea802abe391087e248",
+      "format": "R source",
+      "category": "analysis script"
+    },
+    {
+      "path": "Data + Code + Analysis Materials/R Scripts/3.Frequency.Direct.R",
+      "size_bytes": 11561,
+      "sha256": "4c0decc90d2d55a0820a0a939c913298594f12e069520d35e5f285c4640939df",
+      "format": "R source",
+      "category": "analysis script"
+    },
+    {
+      "path": "Data + Code + Analysis Materials/R Scripts/4.Frequency.Total.R",
+      "size_bytes": 11408,
+      "sha256": "fe548ea81cfc065bb5a20a9886b151a84c33fd8533650bd05247bf998651a521",
+      "format": "R source",
+      "category": "analysis script"
+    },
+    {
+      "path": "Data + Code + Analysis Materials/R Scripts/5.Sets.Week.Fractional.R",
+      "size_bytes": 14458,
+      "sha256": "c42fe73e0554bad219300a697aff4081a864340e0084724b81be5ff302974aab",
+      "format": "R source",
+      "category": "analysis script"
+    },
+    {
+      "path": "Data + Code + Analysis Materials/R Scripts/6.Sets.Week.Direct.R",
+      "size_bytes": 11543,
+      "sha256": "8c2ff82dd7fefdf31719c5f3df9d65a07e404f0103b2f002fa1bfec97de1cff6",
+      "format": "R source",
+      "category": "analysis script"
+    },
+    {
+      "path": "Data + Code + Analysis Materials/R Scripts/7.Sets.Week.Total.R",
+      "size_bytes": 11405,
+      "sha256": "2bed0f6667f1e5685125c5f1e14818222611545b262d0d17f9fc84da8ea72087",
+      "format": "R source",
+      "category": "analysis script"
+    },
+    {
+      "path": "Data + Code + Analysis Materials/R Scripts/Arm.Model.Comparison.R",
+      "size_bytes": 57887,
+      "sha256": "a21ffc0172ad7d304a369394aecc7abef5b83995507280df8616361b0b0550a6",
+      "format": "R source",
+      "category": "analysis script"
+    },
+    {
+      "path": "Data + Code + Analysis Materials/R Scripts/Control.Group.Steele.2023.R",
+      "size_bytes": 11736,
+      "sha256": "08a8931a6d8a92f1d5c892018f8f530bc49af8e62ca5dbffe648dddbdf7e9a73",
+      "format": "R source",
+      "category": "analysis script"
+    },
+    {
+      "path": "Data + Code + Analysis Materials/R Scripts/Data Files/data.hyp.RData",
+      "size_bytes": 98507,
+      "sha256": "ebfee324457644cde7f90297022afafff37ef50c8d52c1cb847a13204d9f064b",
+      "format": "gzip / R workspace v3 (XDR)",
+      "category": "serialized analysis data"
+    },
+    {
+      "path": "Data + Code + Analysis Materials/R Scripts/Data Files/data.str.RData",
+      "size_bytes": 153394,
+      "sha256": "76a1e9d4c153452449242d6dbb4640c16d54fbe2e6f595a87a7699627a3981ba",
+      "format": "gzip / R workspace v3 (XDR)",
+      "category": "serialized analysis data"
+    },
+    {
+      "path": "Data + Code + Analysis Materials/R Scripts/Data Files/data.wide.hyp.RData",
+      "size_bytes": 98729,
+      "sha256": "ee2988498e316ec8dfbdb4feb69a6cd9509203cef7692903caa20d458e636821",
+      "format": "gzip / R workspace v3 (XDR)",
+      "category": "serialized analysis data"
+    },
+    {
+      "path": "Data + Code + Analysis Materials/R Scripts/Data Files/data.wide.str.RData",
+      "size_bytes": 163427,
+      "sha256": "e088c929e85fff399b9cdd7fcef039d8a7c85f8b87bd88dd0db0012cdc0a69b6",
+      "format": "gzip / R workspace v3 (XDR)",
+      "category": "serialized analysis data"
+    },
+    {
+      "path": "Data + Code + Analysis Materials/R Scripts/Method.Model.Comparisons.R",
+      "size_bytes": 14914,
+      "sha256": "49f900270583151593288958dab1a6b8b0a0c78f2f8f5e3057f45b297bd173b4",
+      "format": "R source",
+      "category": "analysis script"
+    },
+    {
+      "path": "Data + Code + Analysis Materials/R Scripts/Pub.Bias.Check.Frequency.R",
+      "size_bytes": 26212,
+      "sha256": "3ced97b08410c93b4cf26c8c4b1c93b52fe7697f47a867099d079ee2eddb9718",
+      "format": "R source",
+      "category": "analysis script"
+    },
+    {
+      "path": "Data + Code + Analysis Materials/R Scripts/Pub.Bias.Check.Weekly.Volume.R",
+      "size_bytes": 26253,
+      "sha256": "8095b06849c32793d35e0b4b5e6750190b54af5f1aa9eeb947eef16775c42295",
+      "format": "R source",
+      "category": "analysis script"
+    },
+    {
+      "path": "Data + Code + Analysis Materials/SDES.Analysis.Plot.pdf",
+      "size_bytes": 74394,
+      "sha256": "7b8e66e87427802bae85f3c64938340012b926ae80340db77de34bdd17ec388a",
+      "format": "PDF",
+      "category": "supplementary figure",
+      "pages": 1
+    },
+    {
+      "path": "Data + Code + Analysis Materials/sets.week.indirect.set.analysis.pdf",
+      "size_bytes": 7890,
+      "sha256": "ff6b1e8392e594293c24cf5aaee0385e446fd3b9e10459817394d63d1a24db99",
+      "format": "PDF",
+      "category": "supplementary figure",
+      "pages": 1
+    },
+    {
+      "path": "Data + Code + Analysis Materials/TestEx.xlsx",
+      "size_bytes": 154159,
+      "sha256": "cad8eb49f9025350cb73a22acc2a4f6a03be8aed9af30635392f371889637047",
+      "format": "XLSX",
+      "category": "study quality assessment"
+    },
+    {
+      "path": "Funnel Plots/hypertrophy.frequency.pub.bias.plot.pdf",
+      "size_bytes": 35616,
+      "sha256": "802127928acab7ac1b4c735853cc9b980ac72005333c38233401984295205705",
+      "format": "PDF",
+      "category": "Funnel Plots plot",
+      "pages": 1
+    },
+    {
+      "path": "Funnel Plots/hypertrophy.sets.week.pub.bias.plot.pdf",
+      "size_bytes": 39595,
+      "sha256": "09f77e98b74e3e6c6bd7648fddce23bd076a8b37fb07ca72e049e6e394049e25",
+      "format": "PDF",
+      "category": "Funnel Plots plot",
+      "pages": 1
+    },
+    {
+      "path": "Funnel Plots/strength.frequency.pub.bias.plot.pdf",
+      "size_bytes": 66090,
+      "sha256": "af963bba4ee66624e44998159f7601a03c4702fab23be80c47064433fedd34cf",
+      "format": "PDF",
+      "category": "Funnel Plots plot",
+      "pages": 1
+    },
+    {
+      "path": "Funnel Plots/strength.sets.week.pub.bias.plot.pdf",
+      "size_bytes": 71857,
+      "sha256": "99945773219ee644e00b7db3dd8e8fedc793fa002de262cfac411a3b2a97b2f3",
+      "format": "PDF",
+      "category": "Funnel Plots plot",
+      "pages": 1
+    },
+    {
+      "path": "Moderator Analyses/hypertrophy.sets.week.fractional.interaction.plots.pdf",
+      "size_bytes": 176654,
+      "sha256": "d8a0888650b01068a6c6b743f281482a767dcca54969b0af92f3e1b70fab0a9f",
+      "format": "PDF",
+      "category": "Moderator Analyses plot",
+      "pages": 14
+    },
+    {
+      "path": "Moderator Analyses/interaction.plots.variables.pdf",
+      "size_bytes": 44417,
+      "sha256": "4197a6ae80f017046118911b95a07eb861bf7c83b5665458b46b46e52d523789",
+      "format": "PDF",
+      "category": "Moderator Analyses plot",
+      "pages": 2
+    },
+    {
+      "path": "Moderator Analyses/strength.sets.week.fractional.interaction.plots.pdf",
+      "size_bytes": 140439,
+      "sha256": "f8baa115726dae3573c69eab62e85aaba1d7018bf716fba5618a4eb0e063676d",
+      "format": "PDF",
+      "category": "Moderator Analyses plot",
+      "pages": 15
+    },
+    {
+      "path": "Pelland_2026_Resistance_Training_Dose_Response.pdf",
+      "size_bytes": 2610940,
+      "sha256": "c70f2414145436f558a466a9914d06868118359acea6b3df7292a2436992c74f",
+      "format": "PDF",
+      "category": "published article",
+      "pages": 25
+    },
+    {
+      "path": "Primary Meta-Regressions/Frequency/Hypertrophy/hypertrophy.frequency.direct.plot.pdf",
+      "size_bytes": 24106,
+      "sha256": "c449bc297aa2c5a9c5af43e1b8c213f83c51ab3d04871d52e0b0f64e3daa9247",
+      "format": "PDF",
+      "category": "Primary Meta-Regressions plot",
+      "pages": 1
+    },
+    {
+      "path": "Primary Meta-Regressions/Frequency/Hypertrophy/hypertrophy.frequency.direct.table.png",
+      "size_bytes": 112265,
+      "sha256": "bad2120571b257aed161d986f80e0fc9e5c8eababd783ab2e70fff04dbd92547",
+      "format": "PNG",
+      "category": "primary numerical table",
+      "pixels": [
+        1820,
+        720
+      ]
+    },
+    {
+      "path": "Primary Meta-Regressions/Frequency/Hypertrophy/Hypertrophy.frequency.fractional.plot.pdf",
+      "size_bytes": 24178,
+      "sha256": "83f33b6bbb5ade9b86fb3b28ec54bfbbc969edacfeb2cded6884a195be62a8f7",
+      "format": "PDF",
+      "category": "Primary Meta-Regressions plot",
+      "pages": 1
+    },
+    {
+      "path": "Primary Meta-Regressions/Frequency/Hypertrophy/hypertrophy.frequency.fractional.table.png",
+      "size_bytes": 109419,
+      "sha256": "49af3499795e59eae0e0af9ccd798ce7e7975b588e225d4839664054eb2468ce",
+      "format": "PNG",
+      "category": "primary numerical table",
+      "pixels": [
+        1820,
+        720
+      ]
+    },
+    {
+      "path": "Primary Meta-Regressions/Frequency/Hypertrophy/Hypertrophy.frequency.total.plot.pdf",
+      "size_bytes": 23834,
+      "sha256": "e4c74d23d51ac897d7307246154ac1bf0bf92cf719d425a963ba564f37e5995f",
+      "format": "PDF",
+      "category": "Primary Meta-Regressions plot",
+      "pages": 1
+    },
+    {
+      "path": "Primary Meta-Regressions/Frequency/Hypertrophy/hypertrophy.frequency.total.table.png",
+      "size_bytes": 112542,
+      "sha256": "1e86e8060a6175a3858fc10030eabb6ea09c55823e20923a1346dc03985929cc",
+      "format": "PNG",
+      "category": "primary numerical table",
+      "pixels": [
+        1820,
+        720
+      ]
+    },
+    {
+      "path": "Primary Meta-Regressions/Frequency/Strength/strength.frequency.direct.plot.pdf",
+      "size_bytes": 38434,
+      "sha256": "96f601eae2aeff232c9b4d649dd5a3674f565c8b63d84ef8d93de6dc6de7570a",
+      "format": "PDF",
+      "category": "Primary Meta-Regressions plot",
+      "pages": 1
+    },
+    {
+      "path": "Primary Meta-Regressions/Frequency/Strength/strength.frequency.direct.table.png",
+      "size_bytes": 117542,
+      "sha256": "138b5e5b86d850933d8a4c3e6c68c07348713a57648fca3b379e410ba583c752",
+      "format": "PNG",
+      "category": "primary numerical table",
+      "pixels": [
+        1820,
+        720
+      ]
+    },
+    {
+      "path": "Primary Meta-Regressions/Frequency/Strength/Strength.frequency.fractional.plot.pdf",
+      "size_bytes": 38672,
+      "sha256": "a2dfcb6f8b903b3f8e3fadb1ccc8ccff71d95a85c4d5ddce66ffdc27e53bb012",
+      "format": "PDF",
+      "category": "Primary Meta-Regressions plot",
+      "pages": 1
+    },
+    {
+      "path": "Primary Meta-Regressions/Frequency/Strength/strength.frequency.fractional.table.png",
+      "size_bytes": 114419,
+      "sha256": "a5314e18c39c32751808360a1f0693299b0e24ea3cc99bae0b1c4113b0052fc5",
+      "format": "PNG",
+      "category": "primary numerical table",
+      "pixels": [
+        1820,
+        720
+      ]
+    },
+    {
+      "path": "Primary Meta-Regressions/Frequency/Strength/Strength.frequency.total.plot.pdf",
+      "size_bytes": 38559,
+      "sha256": "abee93c9fcb1bc35635d1730385c30ee856819fa4daa164ef7be0c69c98cca8c",
+      "format": "PDF",
+      "category": "Primary Meta-Regressions plot",
+      "pages": 1
+    },
+    {
+      "path": "Primary Meta-Regressions/Frequency/Strength/strength.frequency.total.table.png",
+      "size_bytes": 110532,
+      "sha256": "aa4db8c42f65fcb7ee5f463496f8216d122d1ce3a2930a08b5477751e4a08aee",
+      "format": "PNG",
+      "category": "primary numerical table",
+      "pixels": [
+        1820,
+        720
+      ]
+    },
+    {
+      "path": "Primary Meta-Regressions/Weekly Volume/Hypertrophy/hypertrophy.sets.week.direct.plot.pdf",
+      "size_bytes": 27912,
+      "sha256": "a5a00d40da0a826a4847f5c3665158de49d1e46f1d29133bab0980749a1ff79a",
+      "format": "PDF",
+      "category": "Primary Meta-Regressions plot",
+      "pages": 1
+    },
+    {
+      "path": "Primary Meta-Regressions/Weekly Volume/Hypertrophy/hypertrophy.sets.week.direct.table.png",
+      "size_bytes": 470552,
+      "sha256": "39d2ed70d936186ac3c59f0755663ef1c492cc80837aa97575e67e46e7fe9e80",
+      "format": "PNG",
+      "category": "primary numerical table",
+      "pixels": [
+        1820,
+        3450
+      ]
+    },
+    {
+      "path": "Primary Meta-Regressions/Weekly Volume/Hypertrophy/hypertrophy.sets.week.fractional.plot.pdf",
+      "size_bytes": 27897,
+      "sha256": "798853ffdfbce875413d827101fb27e62219f3d03081ac8a255f5336aa749aa1",
+      "format": "PDF",
+      "category": "Primary Meta-Regressions plot",
+      "pages": 1
+    },
+    {
+      "path": "Primary Meta-Regressions/Weekly Volume/Hypertrophy/hypertrophy.sets.week.fractional.table.png",
+      "size_bytes": 471771,
+      "sha256": "57dd91b1b728070c2d50354587e44a6ed21d53dcd6125cdbfeaad830873ce139",
+      "format": "PNG",
+      "category": "primary numerical table",
+      "pixels": [
+        1820,
+        3450
+      ]
+    },
+    {
+      "path": "Primary Meta-Regressions/Weekly Volume/Hypertrophy/hypertrophy.sets.week.total.plot.pdf",
+      "size_bytes": 28318,
+      "sha256": "d8f5ba1543bc57a6bbff76db102be8a0224d93c5d04da668f2af635c5ff474d2",
+      "format": "PDF",
+      "category": "Primary Meta-Regressions plot",
+      "pages": 1
+    },
+    {
+      "path": "Primary Meta-Regressions/Weekly Volume/Hypertrophy/hypertrophy.sets.week.total.table.png",
+      "size_bytes": 510870,
+      "sha256": "f50403af2583f4587f283ef3aec172010a1e230727b5c9c7679f1f25acd4a8b4",
+      "format": "PNG",
+      "category": "primary numerical table",
+      "pixels": [
+        1820,
+        3660
+      ]
+    },
+    {
+      "path": "Primary Meta-Regressions/Weekly Volume/Strength/strength.sets.week.direct.plot.pdf",
+      "size_bytes": 39134,
+      "sha256": "fcbb0b1756639eceee8228dcccfa2f2660c41d907ad98cc7a7a2f3a0f00cacd2",
+      "format": "PDF",
+      "category": "Primary Meta-Regressions plot",
+      "pages": 1
+    },
+    {
+      "path": "Primary Meta-Regressions/Weekly Volume/Strength/strength.sets.week.direct.table.png",
+      "size_bytes": 213129,
+      "sha256": "10ba9c29bad76a9d8bcf81e7640b7a8ed8f4af3dbcc4de90fc2e16ad53780aef",
+      "format": "PNG",
+      "category": "primary numerical table",
+      "pixels": [
+        1820,
+        1420
+      ]
+    },
+    {
+      "path": "Primary Meta-Regressions/Weekly Volume/Strength/strength.sets.week.fractional.plot.pdf",
+      "size_bytes": 40926,
+      "sha256": "157470f6d00dbed8d973f0dd8b9c4e1637c64bad59b60e5a7d9180ecc9f8be4c",
+      "format": "PDF",
+      "category": "Primary Meta-Regressions plot",
+      "pages": 1
+    },
+    {
+      "path": "Primary Meta-Regressions/Weekly Volume/Strength/strength.sets.week.fractional.table.png",
+      "size_bytes": 355275,
+      "sha256": "8e6d4fdd77c7a3fd8b4ae8507bdc817a61572dd70c9d27079bc0ea154ef60b36",
+      "format": "PNG",
+      "category": "primary numerical table",
+      "pixels": [
+        1820,
+        2540
+      ]
+    },
+    {
+      "path": "Primary Meta-Regressions/Weekly Volume/Strength/strength.sets.week.total.plot.pdf",
+      "size_bytes": 42868,
+      "sha256": "c8892070183648baad32c59b39c0d38d085411605047489e57db32bde173a41f",
+      "format": "PDF",
+      "category": "Primary Meta-Regressions plot",
+      "pages": 1
+    },
+    {
+      "path": "Primary Meta-Regressions/Weekly Volume/Strength/strength.sets.week.total.table.png",
+      "size_bytes": 501684,
+      "sha256": "d1daca0d5721af03fe5033fc678bd7493076a47ced12693fee02039f07eba1fd",
+      "format": "PNG",
+      "category": "primary numerical table",
+      "pixels": [
+        1820,
+        3660
+      ]
+    },
+    {
+      "path": "Primary Meta-Regressions -- Pairwise Comparison Tables/Pairwise.Comparision.Tables.R",
+      "size_bytes": 6176,
+      "sha256": "5b793fb78c9f38f130b91b96e4c2a258c9960a7cc3898ab0fc83f8417dd04bbd",
+      "format": "R source",
+      "category": "analysis script"
+    },
+    {
+      "path": "Primary Meta-Regressions -- Pairwise Comparison Tables/pairwise.comparisons.frequency.fractional.hyp.doc",
+      "size_bytes": 15605,
+      "sha256": "ddb040103d412e3fded82362c865f1255f583b107cc34687240973994ac5ce55",
+      "format": "HTML table (.doc)",
+      "category": "pairwise numerical table"
+    },
+    {
+      "path": "Primary Meta-Regressions -- Pairwise Comparison Tables/pairwise.comparisons.frequency.fractional.str.doc",
+      "size_bytes": 15576,
+      "sha256": "1f303a6e201709bc3e4024b9626a0ce2c45a07144d8bd6826ce6dea3acb61d1e",
+      "format": "HTML table (.doc)",
+      "category": "pairwise numerical table"
+    },
+    {
+      "path": "Primary Meta-Regressions -- Pairwise Comparison Tables/pairwise.comparisons.sets.week.fractional.hyp.doc",
+      "size_bytes": 698351,
+      "sha256": "b7f22145ede04d7f198f251a594f2d15bfccfd774f1dfbb8e2a54aa16e266179",
+      "format": "HTML table (.doc)",
+      "category": "pairwise numerical table"
+    },
+    {
+      "path": "Primary Meta-Regressions -- Pairwise Comparison Tables/pairwise.comparisons.sets.week.fractional.str.doc",
+      "size_bytes": 356671,
+      "sha256": "43f929ba34123f59e08c55ecbd81239547fc23430259f1449b4f445d378c87fc",
+      "format": "HTML table (.doc)",
+      "category": "pairwise numerical table"
+    },
+    {
+      "path": "Secondary Meta-Analysis/Frequency/Hypertrophy/hypertrophy.frequency.direct.secondary.plot.pdf",
+      "size_bytes": 164590,
+      "sha256": "32197004b556623e7336911033b2d0e4b1dccd19d38237a1634f0279b1c08a7c",
+      "format": "PDF",
+      "category": "Secondary Meta-Analysis plot",
+      "pages": 1
+    },
+    {
+      "path": "Secondary Meta-Analysis/Frequency/Hypertrophy/hypertrophy.frequency.fractional.secondary.plot.pdf",
+      "size_bytes": 170322,
+      "sha256": "801f708f622db2107c68a178cdae5c152845000bc69bcca8217a2a6920d6946d",
+      "format": "PDF",
+      "category": "Secondary Meta-Analysis plot",
+      "pages": 1
+    },
+    {
+      "path": "Secondary Meta-Analysis/Frequency/Hypertrophy/hypertrophy.frequency.total.secondary.plot.pdf",
+      "size_bytes": 170189,
+      "sha256": "f87d500bdb7648fe4916703e82e7a8368ed36df347c834ed8d4d02059bd44956",
+      "format": "PDF",
+      "category": "Secondary Meta-Analysis plot",
+      "pages": 1
+    },
+    {
+      "path": "Secondary Meta-Analysis/Frequency/Strength/strength.frequency.direct.secondary.plot.pdf",
+      "size_bytes": 239938,
+      "sha256": "5d06c505877e9ef9ca35838e47b03aa06346126367b4cba3f8212f37d971fad9",
+      "format": "PDF",
+      "category": "Secondary Meta-Analysis plot",
+      "pages": 1
+    },
+    {
+      "path": "Secondary Meta-Analysis/Frequency/Strength/strength.frequency.fractional.secondary.plot.pdf",
+      "size_bytes": 307695,
+      "sha256": "61c975ed3e4847bfc56b464762757c3c94f3e812aff542a2609ab01ee4d780f7",
+      "format": "PDF",
+      "category": "Secondary Meta-Analysis plot",
+      "pages": 1
+    },
+    {
+      "path": "Secondary Meta-Analysis/Frequency/Strength/strength.frequency.total.secondary.plot.pdf",
+      "size_bytes": 307553,
+      "sha256": "567b05ea1f8da7996ef24a17e4fe92afff476249f717fd065ddd9ab6cb0b7f9e",
+      "format": "PDF",
+      "category": "Secondary Meta-Analysis plot",
+      "pages": 1
+    },
+    {
+      "path": "Secondary Meta-Analysis/Weekly Volume/Hypertrophy/hypertrophy.sets.week.direct.secondary.plot.pdf",
+      "size_bytes": 273273,
+      "sha256": "b17963b8755273eeb9c4c0e0c5dee556e7960cb90c6d858c902b39b62a77e22d",
+      "format": "PDF",
+      "category": "Secondary Meta-Analysis plot",
+      "pages": 1
+    },
+    {
+      "path": "Secondary Meta-Analysis/Weekly Volume/Hypertrophy/hypertrophy.sets.week.fractional.secondary.plot.pdf",
+      "size_bytes": 303394,
+      "sha256": "c67e68bd10f402e9826ca0cf4228a53dc5e0564121aba75c77b75faad3564ce6",
+      "format": "PDF",
+      "category": "Secondary Meta-Analysis plot",
+      "pages": 1
+    },
+    {
+      "path": "Secondary Meta-Analysis/Weekly Volume/Hypertrophy/hypertrophy.sets.week.total.secondary.plot.pdf",
+      "size_bytes": 303673,
+      "sha256": "9380ad7b926c319948a35a3e72779ab0ad3db9e2db7707acf358e92649452bbc",
+      "format": "PDF",
+      "category": "Secondary Meta-Analysis plot",
+      "pages": 1
+    },
+    {
+      "path": "Secondary Meta-Analysis/Weekly Volume/Strength/strength.sets.week.direct.secondary.plot.pdf",
+      "size_bytes": 373029,
+      "sha256": "34914a9c5c9a141666be78e23f1e7735dfa3b7f5ca716ba89733161809b47b5d",
+      "format": "PDF",
+      "category": "Secondary Meta-Analysis plot",
+      "pages": 1
+    },
+    {
+      "path": "Secondary Meta-Analysis/Weekly Volume/Strength/strength.sets.week.fractional.secondary.plot.pdf",
+      "size_bytes": 509752,
+      "sha256": "6b7af19564e2143ef74b03f5ada9b72c34dd6039afcf504af78ab33a337ed6e5",
+      "format": "PDF",
+      "category": "Secondary Meta-Analysis plot",
+      "pages": 1
+    },
+    {
+      "path": "Secondary Meta-Analysis/Weekly Volume/Strength/strength.sets.week.total.secondary.plot.pdf",
+      "size_bytes": 509139,
+      "sha256": "dfa7f1ec051d761d5ddf128b98bcac6ce0fddaa8d0d54b764db311d7149e6bb2",
+      "format": "PDF",
+      "category": "Secondary Meta-Analysis plot",
+      "pages": 1
+    }
+  ]
+}

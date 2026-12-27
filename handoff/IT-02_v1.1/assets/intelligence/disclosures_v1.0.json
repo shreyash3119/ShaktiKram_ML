@@ -1,0 +1,18 @@
+{
+  "schema_version": "skx_disclosures_v1.0",
+  "generated_at_utc": "2026-12-23T10:32:02.058673+00:00",
+  "disclosures": {
+    "DIS_M1_DISPLAY_DEFAULT": "Epley is the default display formula only — not established as superior or authoritative.",
+    "DIS_M1_LOW_CONF_GT10": "Low confidence (>10 reps): estimated 1RM accuracy decreases at higher repetitions.",
+    "DIS_M1_FORMULA_SPREAD": "Different formulas give different estimates. The spread shows how much they disagree, not how accurate they are.",
+    "DIS_M2_DESCRIPTIVE_ONLY": "Summary of what you logged — not a readiness score, medical advice, or injury prediction.",
+    "DIS_M3_R2_SUPPRESSED": "Not enough mapped or logged data for this muscle yet. No recommendation shown.",
+    "DIS_M3_ADDUCTORS_NO_SHAPE": "Tracked for exposure — not shown on body map.",
+    "DIS_M4_ESTIMATED": "Estimated from your measurements with a formula. It is not a measurement of your body fat.",
+    "DIS_M4_RFM": "Provisional estimate from height, waist and sex using a recalibrated Relative Fat Mass formula built on US adults aged 18–59 measured by DXA. Not validated for Indian/South Asian populations; no correction applied. Personal tracking only.",
+    "DIS_M4_RANGE": "Nominal 90% range (~±5.7 percentage points) on US DXA calibration data. Actual accuracy may be lower for your body and population; this is not a guarantee.",
+    "DIS_M4_FFM": "Fat-free mass includes muscle, bone, organs and water. It is not skeletal muscle.",
+    "DIS_M4_SCALE_VS_DXA": "Scale weight is not identical to DXA total mass.",
+    "DIS_M4_LEGACY_BF": "Entered by you / Navy method (historical). Do not compare across different methods in one trend."
+  }
+}

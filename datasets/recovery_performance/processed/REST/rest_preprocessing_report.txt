@@ -1,0 +1,16 @@
+REST 0.1.0 | 2026-12-11T17:59:03.083870+00:00 | eda7d870-7097-477f-ac03-aea854bc953c | WARN
+[PASS] Source schemas checked
+[PASS] Staged counts and source record locators reconciled
+[PASS] Raw SHA-256 unchanged
+[WARN] exact_duplicate_rows: 1
+[WARN] blank_id: 1
+[WARN] M2-REST-001: 1
+[WARN] M2-REST-002: 1
+[WARN] M2-REST-003: 1
+[WARN] M2-REST-004: 1
+[WARN] M2-REST-005: 1
+[WARN] M2-REST-006: 1
+rest_actigraphy.csv.gz: 1018080 rows
+rest_daily_responses.csv: 370 rows
+rest_initial_questionnaire.csv: 22 rows
+See preprocessing_report.json for source counts, temporal diagnostics and ID coverage.

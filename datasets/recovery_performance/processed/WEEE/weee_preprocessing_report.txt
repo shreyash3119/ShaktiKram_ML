@@ -1,0 +1,29 @@
+WEEE 0.1.0 | 0d0c43d0-9f09-44bc-82b2-b3762681a768 | WARN | 2,475 inputs | 851 partitions | 62,436,562 records
+{
+  "PASS": [
+    "Inventory reconciled",
+    "Staged schemas, provenance, locators and counts reconciled",
+    "Raw SHA-256 unchanged"
+  ],
+  "WARN": {
+    "backwards": 216,
+    "longer_than_first_positive_interval": 326,
+    "irregular_width": 10,
+    "unverified_format": 218,
+    "adjacent_identical_rows": 180,
+    "repeated_payloads": 184,
+    "possible_sentinel_cells": 66,
+    "repeated_raw_clock_values": 84,
+    "blank_hr": 24,
+    "adjacent_equal": 65,
+    "blank": 34,
+    "zero_hr": 4,
+    "M2-WEEE-001": 1,
+    "M2-WEEE-002": 1,
+    "M2-WEEE-003": 1,
+    "M2-WEEE-004": 1,
+    "M2-WEEE-005": 1,
+    "M2-WEEE-006": 1,
+    "M2-WEEE-007": 1
+  }
+}

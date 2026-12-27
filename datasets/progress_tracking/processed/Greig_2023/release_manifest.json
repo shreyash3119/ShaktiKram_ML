@@ -1,0 +1,83 @@
+{
+  "run_id": "9c699e77-348f-452f-9347-861a914d93b2",
+  "implementation_version": "0.1.2",
+  "specification": "Greig 2023 Preprocessing Specification v1.0",
+  "cwd": "F:\\Projects\\ShaktiKram_ML",
+  "argv": [
+    "--raw-dir",
+    ".\\datasets\\progress_tracking\\raw\\Greig_2023\\GREIG 2023 The accuracy of load-velocity (DATASET)",
+    "--output-dir",
+    ".\\datasets\\progress_tracking\\processed\\Greig_2023"
+  ],
+  "raw_dir": "F:\\Projects\\ShaktiKram_ML\\datasets\\progress_tracking\\raw\\Greig_2023\\GREIG 2023 The accuracy of load-velocity (DATASET)",
+  "output_dir": "F:\\Projects\\ShaktiKram_ML\\datasets\\progress_tracking\\processed\\Greig_2023",
+  "source_sha256": {
+    "GREIG 2023 Meta-analysis data aggregate OSF.csv": "fe48a32e3d0981aab8dd2ad4010146f2407db49c9e77095bf3b59fdac5ee9f1a",
+    "GREIG 2023 Supplementary file1.xlsx": "91c097fa952e0af56243d1c01acc374e5b3ef38210b256219e1237730c1fe339",
+    "README.txt": "25f5797809a6410dded72448c94b7203e794c4dec2734b65cc6996db8702f3ad",
+    "GREIG 2023 Load-velocity meta-analysis protocol OSF.pdf": "2c12a82c825d82cf5bfd6c5771901ea888e0f4a7961118b08c1e27b04e4c3918",
+    "GREIG 2023 Supplementary file2.docx": "9affe7c599de2143bb64ad34d325a5f3a3bb2d08f7715012ef18216e197d6976",
+    "GREIG 2023 Supplementary file3.docx": "06b79e634143eb4a3d428cfe5237fd4d10600588c98bc2ad95923e43b15320a4",
+    "GREIG 2023 Supplementary file4.docx": "88de18674fcc9e9affcb4aa7cd2e89e5dec5870cec1ac350be8adccf23523a0a",
+    "Code for analyses/One Stage IPD LG V3.R": "f7dbdf5181b7cb909fe7aa01e938c62e82aa752dc68916f7e57efc0fce28dcfe",
+    "Code for analyses/Two stage meta-analysis script LG V4.R": "a0ac73ac3802bd912440f8a88a82928282c19f5bb4647a5249068c525f360967"
+  },
+  "aggregate_rows": 107,
+  "screening_rows": 78,
+  "evidence_files": 7,
+  "validation": [
+    {
+      "check": "V01",
+      "status": "PASS",
+      "detail": "All nine source SHA-256 hashes unchanged after staging"
+    },
+    {
+      "check": "V02",
+      "status": "PASS",
+      "detail": "headers match the specification (aggregate exact; screening compared after trimming)"
+    },
+    {
+      "check": "V03",
+      "status": "PASS",
+      "detail": "aggregate rows 107 (observed: 107)"
+    },
+    {
+      "check": "V04",
+      "status": "PASS",
+      "detail": "screening rows 78 (observed: 78)"
+    },
+    {
+      "check": "V05",
+      "status": "PASS",
+      "detail": "non-numeric text in numeric columns: {'Mean.Pred.Act': 0, 'SEE.Est': 0, 'SEE_Percentage': 0, 'SEE_Percentage_Variance': 0, 'SEE_Var': 0}"
+    },
+    {
+      "check": "V06",
+      "status": "PASS",
+      "detail": "Audited outcome missingness and exact duplicate groups: {'Model': 0, 'Author': 0, 'Covidence.identifier': 0, 'Study': 0, 'Mean.Pred.Act': 6, 'Exercise': 0, 'Modality': 0, 'Data.source': 0, 'SEE.Est': 0, 'SEE_Percentage': 13, 'SEE_Percentage_Variance': 13, 'SEE_Var': 0}, 0"
+    },
+    {
+      "check": "V07",
+      "status": "PASS",
+      "detail": "Audited category counts: {'Model': {'1': 1, '2': 1, '3': 1, '4': 1, '5': 1, '6': 1, '7': 1, '8': 1, '9': 1, '10': 1, '11': 1, '12': 1, '13': 1, '14': 1, '15': 1, '16': 1, '17': 1, '18': 1, '19': 1, '20': 1, '21': 1, '22': 1, '23': 1, '24': 1, '25': 1, '26': 1, '27': 1, '28': 1, '29': 1, '30': 1, '31': 1, '32': 1, '33': 1, '34': 1, '35': 1, '36': 1, '37': 1, '38': 1, '39': 1, '40': 1, '41': 1, '42': 1, '43': 1, '44': 1, '45': 1, '46': 1, '47': 1, '48': 1, '49': 1, '50': 1, '51': 1, '52': 1, '53': 1, '54': 1, '55': 1, '56': 1, '57': 1, '58': 1, '59': 1, '60': 1, '61': 1, '62': 1, '63': 1, '64': 1, '65': 1, '66': 1, '67': 1, '68': 1, '69': 1, '70': 1, '71': 1, '72': 1, '73': 1, '74': 1, '75': 1, '76': 1, '77': 1, '78': 1, '79': 1, '80': 1, '81': 1, '82': 1, '83': 1, '84': 1, '85': 1, '86': 1, '87': 1, '88': 1, '89': 1, '90': 1, '91': 1, '92': 1, '93': 1, '94': 1, '95': 1, '96': 1, '97': 1, '98': 1, '99': 1, '100': 1, '101': 1, '102': 1, '103': 1, '104': 1, '105': 1, '106': 1, '107': 1}, 'Exercise': {'Deadlift': 24, 'Bench Press': 46, 'Squat': 35, 'Power clean': 2}, 'Modality': {'Free-weight': 90, 'Smith': 17}, 'Data.source': {'Author': 61, 'Digitised': 46}}"
+    },
+    {
+      "check": "V08",
+      "status": "PASS",
+      "detail": "Staged schemas, rows, order, transformation log and seven evidence files verified"
+    }
+  ],
+  "outputs_sha256": {
+    "greig_meta_analysis_results.csv": "256c6b4115eb52f8e7d2a83f0b4defa6a5f37c36d5998c809691b1cc93053565",
+    "greig_preprocessing_report.txt": "4da22257d5d1c5841b6b06a589528232ab92044b36df64af9791357d229d0a38",
+    "greig_study_screening_metadata.csv": "8db10f69de22872aa37cb48013858b5018d8911a8b9fb9da900b73070aef2bf9",
+    "greig_transformation_log.csv": "a9a25b10c53d917d442193a95b5fdecab70379527a8dcd1518ea723e94e02813",
+    "greig_supplementary_evidence/GREIG 2023 Load-velocity meta-analysis protocol OSF.pdf": "2c12a82c825d82cf5bfd6c5771901ea888e0f4a7961118b08c1e27b04e4c3918",
+    "greig_supplementary_evidence/GREIG 2023 Supplementary file2.docx": "9affe7c599de2143bb64ad34d325a5f3a3bb2d08f7715012ef18216e197d6976",
+    "greig_supplementary_evidence/GREIG 2023 Supplementary file3.docx": "06b79e634143eb4a3d428cfe5237fd4d10600588c98bc2ad95923e43b15320a4",
+    "greig_supplementary_evidence/GREIG 2023 Supplementary file4.docx": "88de18674fcc9e9affcb4aa7cd2e89e5dec5870cec1ac350be8adccf23523a0a",
+    "greig_supplementary_evidence/README.txt": "25f5797809a6410dded72448c94b7203e794c4dec2734b65cc6996db8702f3ad",
+    "greig_supplementary_evidence/Code for analyses/One Stage IPD LG V3.R": "f7dbdf5181b7cb909fe7aa01e938c62e82aa752dc68916f7e57efc0fce28dcfe",
+    "greig_supplementary_evidence/Code for analyses/Two stage meta-analysis script LG V4.R": "a0ac73ac3802bd912440f8a88a82928282c19f5bb4647a5249068c525f360967"
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "soccermon_daily_wellness.csv": {
+    "columns": [
+      "player_id",
+      "date_raw",
+      "date_parsed",
+      "metric_name",
+      "metric_value",
+      "source_dataset",
+      "source_file",
+      "source_row"
+    ],
+    "source_files": [
+      "subjective/wellness/fatigue.csv",
+      "subjective/wellness/mood.csv",
+      "subjective/wellness/readiness.csv",
+      "subjective/wellness/sleep_duration.csv",
+      "subjective/wellness/sleep_quality.csv",
+      "subjective/wellness/soreness.csv",
+      "subjective/wellness/stress.csv"
+    ],
+    "grain": "one player cell per metric/source row",
+    "types": {
+      "player_id": "text",
+      "date_raw": "text",
+      "date_parsed": "text",
+      "metric_name": "text",
+      "metric_value": "text",
+      "source_dataset": "text",
+      "source_file": "text",
+      "source_row": "integer"
+    },
+    "units": "unverified",
+    "nullable": [
+      "date_raw",
+      "date_parsed",
+      "metric_value"
+    ],
+    "timestamp_semantics": "Original date/time retained; date_parsed is ISO calendar date only after full-file validation; timezone unverified."
+  },
+  "soccermon_training_load.csv": {
+    "columns": [
+      "player_id",
+      "date_raw",
+      "date_parsed",
+      "metric_name",
+      "metric_value",
+      "source_dataset",
+      "source_file",
+      "source_row"
+    ],
+    "source_files": [
+      "subjective/training-load/acwr.csv",
+      "subjective/training-load/atl.csv",
+      "subjective/training-load/ctl28.csv",
+      "subjective/training-load/ctl42.csv",
+      "subjective/training-load/daily_load.csv",
+      "subjective/training-load/weekly_load.csv",
+      "subjective/training-load/monotony.csv",
+      "subjective/training-load/strain.csv"
+    ],
+    "grain": "one player cell per metric/source row",
+    "types": {
+      "player_id": "text",
+      "date_raw": "text",
+      "date_parsed": "text",
+      "metric_name": "text",
+      "metric_value": "text",
+      "source_dataset": "text",
+      "source_file": "text",
+      "source_row": "integer"
+    },
+    "units": "unverified",
+    "nullable": [
+      "date_raw",
+      "date_parsed",
+      "metric_value"
+    ],
+    "timestamp_semantics": "Original date/time retained; date_parsed is ISO calendar date only after full-file validation; timezone unverified."
+  },
+  "soccermon_session_records.csv": {
+    "columns": [
+      "player_id",
+      "date_raw",
+      "date_parsed",
+      "srpe",
+      "rpe",
+      "duration",
+      "source_dataset",
+      "source_file",
+      "source_array_index"
+    ],
+    "source_files": [
+      "subjective/training-load/session.json"
+    ],
+    "grain": "one item per player array index",
+    "types": {
+      "player_id": "text",
+      "date_raw": "text",
+      "date_parsed": "text",
+      "srpe": "text",
+      "rpe": "text",
+      "duration": "text",
+      "source_dataset": "text",
+      "source_file": "text",
+      "source_array_index": "integer"
+    },
+    "units": "unverified",
+    "nullable": [
+      "date_raw",
+      "date_parsed",
+      "srpe",
+      "rpe",
+      "duration"
+    ],
+    "timestamp_semantics": "Original date/time retained; date_parsed is ISO calendar date only after full-file validation; timezone unverified."
+  },
+  "soccermon_injury_events.csv": {
+    "columns": [
+      "player_name",
+      "type",
+      "timestamp",
+      "source_dataset",
+      "source_file",
+      "source_row"
+    ],
+    "source_files": [
+      "subjective/injury/injury.csv"
+    ],
+    "grain": "one source event row",
+    "types": {
+      "player_name": "text",
+      "type": "text",
+      "timestamp": "text",
+      "source_dataset": "text",
+      "source_file": "text",
+      "source_row": "integer"
+    },
+    "units": "unverified",
+    "nullable": [
+      "player_name",
+      "type",
+      "timestamp"
+    ],
+    "timestamp_semantics": "Original date/time retained; date_parsed is ISO calendar date only after full-file validation; timezone unverified."
+  },
+  "soccermon_illness_events.csv": {
+    "columns": [
+      "player_name",
+      "problems",
+      "timestamp",
+      "source_dataset",
+      "source_file",
+      "source_row"
+    ],
+    "source_files": [
+      "subjective/illness/illness.csv"
+    ],
+    "grain": "one source event row",
+    "types": {
+      "player_name": "text",
+      "problems": "text",
+      "timestamp": "text",
+      "source_dataset": "text",
+      "source_file": "text",
+      "source_row": "integer"
+    },
+    "units": "unverified",
+    "nullable": [
+      "player_name",
+      "problems",
+      "timestamp"
+    ],
+    "timestamp_semantics": "Original date/time retained; date_parsed is ISO calendar date only after full-file validation; timezone unverified."
+  },
+  "soccermon_game_performance.csv": {
+    "columns": [
+      "player_name",
+      "team_performance",
+      "offensive_performance",
+      "defensive_performance",
+      "timestamp",
+      "source_dataset",
+      "source_file",
+      "source_row"
+    ],
+    "source_files": [
+      "subjective/game-performance/game-performance.csv"
+    ],
+    "grain": "one source event row",
+    "types": {
+      "player_name": "text",
+      "team_performance": "text",
+      "offensive_performance": "text",
+      "defensive_performance": "text",
+      "timestamp": "text",
+      "source_dataset": "text",
+      "source_file": "text",
+      "source_row": "integer"
+    },
+    "units": "unverified",
+    "nullable": [
+      "player_name",
+      "team_performance",
+      "offensive_performance",
+      "defensive_performance",
+      "timestamp"
+    ],
+    "timestamp_semantics": "Original date/time retained; date_parsed is ISO calendar date only after full-file validation; timezone unverified."
+  }
+}

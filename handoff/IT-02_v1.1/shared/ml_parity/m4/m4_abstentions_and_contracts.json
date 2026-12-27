@@ -1,0 +1,128 @@
+{
+  "function": "model4_eligibility_and_integrity",
+  "cases": [
+    {
+      "name": "missing_sex_abstains",
+      "input": {
+        "height_cm": 174.0,
+        "waist_cm": 82.0,
+        "sex_code": null,
+        "age_years": 22
+      },
+      "expect": {
+        "availability_status": "abstained",
+        "reason_code": "MISSING_SEX"
+      }
+    },
+    {
+      "name": "missing_waist_abstains",
+      "input": {
+        "height_cm": 174.0,
+        "waist_cm": null,
+        "sex_code": "M",
+        "age_years": 22
+      },
+      "expect": {
+        "availability_status": "abstained",
+        "reason_code": "MISSING_WAIST"
+      }
+    },
+    {
+      "name": "missing_height_abstains",
+      "input": {
+        "height_cm": null,
+        "waist_cm": 82.0,
+        "sex_code": "M",
+        "age_years": 22
+      },
+      "expect": {
+        "availability_status": "abstained",
+        "reason_code": "MISSING_HEIGHT"
+      }
+    },
+    {
+      "name": "age_17_abstains",
+      "input": {
+        "height_cm": 174.0,
+        "waist_cm": 82.0,
+        "sex_code": "M",
+        "age_years": 17
+      },
+      "expect": {
+        "availability_status": "abstained",
+        "reason_code": "AGE_OUT_OF_RANGE_18_59"
+      }
+    },
+    {
+      "name": "age_60_abstains",
+      "input": {
+        "height_cm": 174.0,
+        "waist_cm": 82.0,
+        "sex_code": "M",
+        "age_years": 60
+      },
+      "expect": {
+        "availability_status": "abstained",
+        "reason_code": "AGE_OUT_OF_RANGE_18_59"
+      }
+    },
+    {
+      "name": "artifact_sha_mismatch_unavailable",
+      "input": {
+        "artifact_sha256_matches": false
+      },
+      "expect": {
+        "availability_status": "unavailable",
+        "reason_code": "ARTIFACT_CHECKSUM_MISMATCH"
+      }
+    },
+    {
+      "name": "causal_height_172_before_174_after",
+      "input": {
+        "profile_versions": [
+          {
+            "effective_from": "2026-09-01",
+            "height_cm": 172.0
+          },
+          {
+            "effective_from": "2026-12-09",
+            "height_cm": 174.0
+          }
+        ],
+        "query_dates": [
+          "2026-11-17",
+          "2026-12-09"
+        ]
+      },
+      "expect": {
+        "selected_height_cm": [
+          172.0,
+          174.0
+        ]
+      }
+    },
+    {
+      "name": "height_stale_gt_365d",
+      "input": {
+        "height_age_days": 366.0,
+        "height_staleness_days": 365.0
+      },
+      "expect": {
+        "height_stale": true,
+        "reason_code": "HEIGHT_STALE"
+      }
+    },
+    {
+      "name": "legacy_navy_preserved_no_new_auto_navy",
+      "input": {
+        "historical_method": "navy"
+      },
+      "expect": {
+        "preserve_historical_row": true,
+        "pool_with_rfm_trend": false,
+        "generate_new_auto_navy": false,
+        "disclosure_id": "DIS_M4_LEGACY_BF"
+      }
+    }
+  ]
+}

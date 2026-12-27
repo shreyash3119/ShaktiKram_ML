@@ -1,0 +1,66 @@
+ShaktiKram_ML — 3-7RM preprocessing report
+======================================================================
+Script: scripts/preprocessing/preprocess_3_7rm.py v0.2.1   Specification: 3-7RM Preprocessing Specification v1.3
+Processed at (UTC): 2026-12-12T23:30:46+00:00
+Run ID: 43cddb99-6b04-4213-97d6-560f98130aa2
+Mode: WRITE to F:\Projects\ShaktiKram_ML\datasets\progress_tracking\processed\3-7RM_Strength_Test
+
+INPUTS (read-only)
+  F:\Projects\ShaktiKram_ML\datasets\progress_tracking\raw\3-7RM_Strength_Test\Data.xlsx
+    SHA-256 before: acd7b7dd17a759b77ab17253f4588e1001e4da29821b9880a08f0a84f35f8e54
+    SHA-256 after : acd7b7dd17a759b77ab17253f4588e1001e4da29821b9880a08f0a84f35f8e54
+  F:\Projects\ShaktiKram_ML\datasets\progress_tracking\raw\3-7RM_Strength_Test\ScalingData_all_measure_variables.xlsx
+    SHA-256 before: 934ac6a6f58e5fbd29991d9117b84160e0b16320221ad9b6a640d1b7e7776cd2
+    SHA-256 after : 934ac6a6f58e5fbd29991d9117b84160e0b16320221ad9b6a640d1b7e7776cd2
+  Sheets read: '3-7RM', 'General descriptives' (Data.xlsx); 'Scal_dat' (ScalingData)
+  Formula cells in 'General descriptives' participant rows (values read as cached results), by column: {'H': 28, 'I': 28, 'J': 28}
+  Workbook note cells in 'General descriptives': [('N1', 'Fat %'), ('N2', 'Men:  -0.09 + 0.0149 * BMI - 0.00009 * BMI^2'), ('N3', 'Women:  -0.08 + 0.0203 * BMI - 0.000156 * BMI^2')]
+
+COUNTS
+  Participants: performance 28, profile 28, anthropometric 28
+  Exercises: 15
+  Performance: 420 source pairs -> 420 output rows; 0 excluded
+  Profile rows: 28 x 8 columns
+  Anthropometric rows: 28 x 40 columns
+
+EXCLUSIONS BY REASON
+  none
+
+QA FLAGS (rows retained)
+  REPS_OUTSIDE_3_7: 9
+
+MISSINGNESS
+  Anthropometric measurement fields with missing values: none
+  Profile warnings: none
+  Anthropometric warnings: none
+
+ID MATCHING
+  Exact-string comparison of 3-7RM col A, General descriptives col C and Scal_dat SUBJECT_NUMBER: all 28 unique IDs match
+  Sex counts in General descriptives rows 3-30: {1: 21, 2: 7}
+  Column J equals column I × 100 in 28 of 28 rows
+
+VALIDATION
+  [PASS] V01: unique subject ID sets match across the three sources: 28 participants
+  [PASS] V02: raw workbooks unchanged (SHA-256 before == after)
+  [PASS] V03: 15 exercise pairs, all sub-headers = 'Weight (kg)'/'Reps'
+  [PASS] V04: pair accounting: 420 retained + 0 excluded = 420 (expected 420)
+  [PASS] V05: profile rows 28, anthropometric rows 28
+  [PASS] V06: performance and profile rows match the specified column counts
+  [PASS] V07: anthropometric_profile: 40 columns; roles 1 key / 1 attribute / 1 demographic attribute / 37 measurements
+  [PASS] V08: qa_flag values within the allowed set
+  [PASS] V09: reps stored as integers
+  [PASS] V10: load_kg serialisation round-trips exactly (no rounding)
+  [PASS] V11: no negative load retained
+  [PASS] V12: column J = column I × 100 in 28 of 28 rows
+  [PASS] V13: profile warnings: 0
+  [PASS] V14: anthropometric warnings: 0
+
+KNOWN LIMITATIONS AND UNRESOLVED ISSUES
+  - Load unit is kg per source header and README (decision M1-011); implementation conformity is shown by validation V10-V11 only.
+  - body_fat_pct comes from workbook formula cells (see formula count and note cells above); it is a calculated field of the source workbook, not a separately measured value. Do not treat it as a measured target.
+  - training_experience_years follows the README: 0-5 years of experience over the past five years.
+  - Units of the 37 anthropometric measurements are not documented in the README or protocol (M1-005); values are preserved unchanged.
+  - Training sessions per week (column L) was converted to dates by Excel and is excluded, not reconstructed (M1-018).
+  - Source, DOI and licence are not stated in README.txt or TestProtocol.txt (M1-016); do not redistribute outputs until verified.
+  - NON_NUMERIC_LOAD_POLICY (exclude_and_log) is not stated in the specification and awaits owner confirmation.
+  - Passing these checks is not a claim that the dataset is validated for modelling.

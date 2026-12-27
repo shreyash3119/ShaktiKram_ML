@@ -1,0 +1,6432 @@
+{
+  "version": "0.1.0",
+  "specification": "NHANES v1.2 / Model 4 handoff v1.2; owner-approved Phase C staging only",
+  "role": "Primary",
+  "native_schema": "Staged XPT schema and labels are identical to source. Units unchanged; full scientific codebook review deferred.",
+  "provenance_index": [
+    "dataset",
+    "role",
+    "cycle",
+    "module",
+    "source_file",
+    "staged_table",
+    "source_record",
+    "SEQN"
+  ],
+  "modules": {
+    "NHANES_2011_2012/BMX_G.xpt": {
+      "rows": 9338,
+      "source_columns": [
+        "SEQN",
+        "BMDSTATS",
+        "BMXWT",
+        "BMIWT",
+        "BMXRECUM",
+        "BMIRECUM",
+        "BMXHEAD",
+        "BMIHEAD",
+        "BMXHT",
+        "BMIHT",
+        "BMXBMI",
+        "BMDBMIC",
+        "BMXLEG",
+        "BMILEG",
+        "BMXARML",
+        "BMIARML",
+        "BMXARMC",
+        "BMIARMC",
+        "BMXWAIST",
+        "BMIWAIST",
+        "BMXSAD1",
+        "BMXSAD2",
+        "BMXSAD3",
+        "BMXSAD4",
+        "BMDAVSAD",
+        "BMDSADCM"
+      ],
+      "variable_metadata": [
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "SEQN",
+          "label": "Respondent sequence number",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMDSTATS",
+          "label": "Body Measures Component Status Code",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMXWT",
+          "label": "Weight (kg)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMIWT",
+          "label": "Weight Comment",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMXRECUM",
+          "label": "Recumbent Length (cm)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMIRECUM",
+          "label": "Recumbent Length Comment",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMXHEAD",
+          "label": "Head Circumference (cm)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMIHEAD",
+          "label": "Head Circumference Comment",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMXHT",
+          "label": "Standing Height (cm)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMIHT",
+          "label": "Standing Height Comment",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMXBMI",
+          "label": "Body Mass Index (kg/m**2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMDBMIC",
+          "label": "BMI Category - Children/Adolescents",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMXLEG",
+          "label": "Upper Leg Length (cm)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMILEG",
+          "label": "Upper Leg Length Comment",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMXARML",
+          "label": "Upper Arm Length (cm)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMIARML",
+          "label": "Upper Arm Length Comment",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMXARMC",
+          "label": "Arm Circumference (cm)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMIARMC",
+          "label": "Arm Circumference Comment",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMXWAIST",
+          "label": "Waist Circumference (cm)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMIWAIST",
+          "label": "Waist Circumference Comment",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMXSAD1",
+          "label": "Sagittal Abdominal Diameter 1st (cm)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMXSAD2",
+          "label": "Sagittal Abdominal Diameter 2nd (cm)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMXSAD3",
+          "label": "Sagittal Abdominal Diameter 3rd (cm)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMXSAD4",
+          "label": "Sagittal Abdominal Diameter 4th (cm)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMDAVSAD",
+          "label": "Average Sagittal Abdominal Diameter (cm)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMDSADCM",
+          "label": "Sagittal Abdominal Diameter Comment",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        }
+      ],
+      "source_missing_counts": {
+        "SEQN": 0,
+        "BMDSTATS": 0,
+        "BMXWT": 95,
+        "BMIWT": 8959,
+        "BMXRECUM": 8259,
+        "BMIRECUM": 9307,
+        "BMXHEAD": 9102,
+        "BMIHEAD": 9338,
+        "BMXHT": 723,
+        "BMIHT": 9070,
+        "BMXBMI": 736,
+        "BMDBMIC": 5983,
+        "BMXLEG": 2383,
+        "BMILEG": 8984,
+        "BMXARML": 512,
+        "BMIARML": 8969,
+        "BMXARMC": 512,
+        "BMIARMC": 8965,
+        "BMXWAIST": 1134,
+        "BMIWAIST": 8882,
+        "BMXSAD1": 2543,
+        "BMXSAD2": 2543,
+        "BMXSAD3": 8940,
+        "BMXSAD4": 8940,
+        "BMDAVSAD": 2543,
+        "BMDSADCM": 8853
+      },
+      "seqn_unique": 9338,
+      "seqn_missing": 0,
+      "native_sha256": "4814bfc3047ed400b9d43d285f8c3ea7c940ac6489404a9b699579715d158ec3",
+      "source_value_reconciliation": "PASS",
+      "cycle": "2011-2012",
+      "module": "BMX",
+      "table": "staging/2011-2012/BMX/BMX_G.xpt"
+    },
+    "NHANES_2011_2012/DEMO_G.xpt": {
+      "rows": 9756,
+      "source_columns": [
+        "SEQN",
+        "SDDSRVYR",
+        "RIDSTATR",
+        "RIAGENDR",
+        "RIDAGEYR",
+        "RIDAGEMN",
+        "RIDRETH1",
+        "RIDRETH3",
+        "RIDEXMON",
+        "RIDEXAGY",
+        "RIDEXAGM",
+        "DMQMILIZ",
+        "DMQADFC",
+        "DMDBORN4",
+        "DMDCITZN",
+        "DMDYRSUS",
+        "DMDEDUC3",
+        "DMDEDUC2",
+        "DMDMARTL",
+        "RIDEXPRG",
+        "SIALANG",
+        "SIAPROXY",
+        "SIAINTRP",
+        "FIALANG",
+        "FIAPROXY",
+        "FIAINTRP",
+        "MIALANG",
+        "MIAPROXY",
+        "MIAINTRP",
+        "AIALANGA",
+        "WTINT2YR",
+        "WTMEC2YR",
+        "SDMVPSU",
+        "SDMVSTRA",
+        "INDHHIN2",
+        "INDFMIN2",
+        "INDFMPIR",
+        "DMDHHSIZ",
+        "DMDFMSIZ",
+        "DMDHHSZA",
+        "DMDHHSZB",
+        "DMDHHSZE",
+        "DMDHRGND",
+        "DMDHRAGE",
+        "DMDHRBR4",
+        "DMDHREDU",
+        "DMDHRMAR",
+        "DMDHSEDU"
+      ],
+      "variable_metadata": [
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "SEQN",
+          "label": "Respondent sequence number",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "SDDSRVYR",
+          "label": "Data release cycle",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "RIDSTATR",
+          "label": "Interview/Examination status",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "RIAGENDR",
+          "label": "Gender",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "RIDAGEYR",
+          "label": "Age in years at screening",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "RIDAGEMN",
+          "label": "Age in months at screening - 0 to 24 mos",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "RIDRETH1",
+          "label": "Race/Hispanic origin",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "RIDRETH3",
+          "label": "Race/Hispanic origin w/ NH Asian",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "RIDEXMON",
+          "label": "Six month time period",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "RIDEXAGY",
+          "label": "Age in years at exam - 2 to 19 years",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "RIDEXAGM",
+          "label": "Age in months at exam - 0 to 19 years",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMQMILIZ",
+          "label": "Served active duty in US Armed Forces",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMQADFC",
+          "label": "Served in a foreign country",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDBORN4",
+          "label": "Country of birth",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDCITZN",
+          "label": "Citizenship status",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDYRSUS",
+          "label": "Length of time in US",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDEDUC3",
+          "label": "Education level - Children/Youth 6-19",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDEDUC2",
+          "label": "Education level - Adults 20+",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDMARTL",
+          "label": "Marital status",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "RIDEXPRG",
+          "label": "Pregnancy status at exam",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "SIALANG",
+          "label": "Language of SP Interview",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "SIAPROXY",
+          "label": "Proxy used in SP Interview?",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "SIAINTRP",
+          "label": "Interpreter used in SP Interview?",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "FIALANG",
+          "label": "Language of Family Interview",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "FIAPROXY",
+          "label": "Proxy used in Family Interview?",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "FIAINTRP",
+          "label": "Interpreter used in Family Interview?",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "MIALANG",
+          "label": "Language of MEC Interview",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "MIAPROXY",
+          "label": "Proxy used in MEC Interview?",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "MIAINTRP",
+          "label": "Interpreter used in MEC Interview?",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "AIALANGA",
+          "label": "Language of ACASI Interview",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "WTINT2YR",
+          "label": "Full sample 2 year interview weight",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "WTMEC2YR",
+          "label": "Full sample 2 year MEC exam weight",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "SDMVPSU",
+          "label": "Masked variance pseudo-PSU",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "SDMVSTRA",
+          "label": "Masked variance pseudo-stratum",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "INDHHIN2",
+          "label": "Annual household income",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "INDFMIN2",
+          "label": "Annual family income",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "INDFMPIR",
+          "label": "Ratio of family income to poverty",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDHHSIZ",
+          "label": "Total number of people in the Household",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDFMSIZ",
+          "label": "Total number of people in the Family",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDHHSZA",
+          "label": "# of children 5 years or younger in HH",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDHHSZB",
+          "label": "# of children 6-17 years old in HH",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDHHSZE",
+          "label": "# of adults 60 years or older in HH",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDHRGND",
+          "label": "HH ref person's gender",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDHRAGE",
+          "label": "HH ref person's age in years",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDHRBR4",
+          "label": "HH ref person's country of birth",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDHREDU",
+          "label": "HH ref person's education level",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDHRMAR",
+          "label": "HH ref person's marital status",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDHSEDU",
+          "label": "HH ref person's spouse's education level",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        }
+      ],
+      "source_missing_counts": {
+        "SEQN": 0,
+        "SDDSRVYR": 0,
+        "RIDSTATR": 0,
+        "RIAGENDR": 0,
+        "RIDAGEYR": 0,
+        "RIDAGEMN": 9130,
+        "RIDRETH1": 0,
+        "RIDRETH3": 0,
+        "RIDEXMON": 418,
+        "RIDEXAGY": 6338,
+        "RIDEXAGM": 5747,
+        "DMQMILIZ": 3749,
+        "DMQADFC": 9205,
+        "DMDBORN4": 0,
+        "DMDCITZN": 5,
+        "DMDYRSUS": 7683,
+        "DMDEDUC3": 7157,
+        "DMDEDUC2": 4196,
+        "DMDMARTL": 4196,
+        "RIDEXPRG": 8548,
+        "SIALANG": 0,
+        "SIAPROXY": 6,
+        "SIAINTRP": 0,
+        "FIALANG": 105,
+        "FIAPROXY": 105,
+        "FIAINTRP": 105,
+        "MIALANG": 3043,
+        "MIAPROXY": 3043,
+        "MIAINTRP": 3043,
+        "AIALANGA": 4002,
+        "WTINT2YR": 0,
+        "WTMEC2YR": 0,
+        "SDMVPSU": 0,
+        "SDMVSTRA": 0,
+        "INDHHIN2": 81,
+        "INDFMIN2": 51,
+        "INDFMPIR": 840,
+        "DMDHHSIZ": 0,
+        "DMDFMSIZ": 0,
+        "DMDHHSZA": 0,
+        "DMDHHSZB": 0,
+        "DMDHHSZE": 0,
+        "DMDHRGND": 0,
+        "DMDHRAGE": 0,
+        "DMDHRBR4": 365,
+        "DMDHREDU": 362,
+        "DMDHRMAR": 136,
+        "DMDHSEDU": 4881
+      },
+      "seqn_unique": 9756,
+      "seqn_missing": 0,
+      "native_sha256": "eaf0525d1952626885af3e935415a1f66ad62c18698080e7354789c125af252d",
+      "source_value_reconciliation": "PASS",
+      "cycle": "2011-2012",
+      "module": "DEMO",
+      "table": "staging/2011-2012/DEMO/DEMO_G.xpt"
+    },
+    "NHANES_2011_2012/DXX_G.xpt": {
+      "rows": 5692,
+      "source_columns": [
+        "SEQN",
+        "DXAEXSTS",
+        "DXAHEBV",
+        "DXXHEA",
+        "DXXHEBMC",
+        "DXXHEBMD",
+        "DXAHETV",
+        "DXXHEFAT",
+        "DXDHELE",
+        "DXXHELI",
+        "DXDHETOT",
+        "DXDHEPF",
+        "DXALABV",
+        "DXXLAA",
+        "DXXLABMC",
+        "DXXLABMD",
+        "DXALATV",
+        "DXXLAFAT",
+        "DXDLALE",
+        "DXXLALI",
+        "DXDLATOT",
+        "DXDLAPF",
+        "DXALLBV",
+        "DXXLLA",
+        "DXXLLBMC",
+        "DXXLLBMD",
+        "DXALLTV",
+        "DXXLLFAT",
+        "DXDLLLE",
+        "DXXLLLI",
+        "DXDLLTOT",
+        "DXDLLPF",
+        "DXARABV",
+        "DXXRAA",
+        "DXXRABMC",
+        "DXXRABMD",
+        "DXARATV",
+        "DXXRAFAT",
+        "DXDRALE",
+        "DXXRALI",
+        "DXDRATOT",
+        "DXDRAPF",
+        "DXARLBV",
+        "DXXRLA",
+        "DXXRLBMC",
+        "DXXRLBMD",
+        "DXARLTV",
+        "DXXRLFAT",
+        "DXDRLLE",
+        "DXXRLLI",
+        "DXDRLTOT",
+        "DXDRLPF",
+        "DXXLRA",
+        "DXXLRBMC",
+        "DXXLRBMD",
+        "DXXRRA",
+        "DXXRRBMC",
+        "DXXRRBMD",
+        "DXXTSA",
+        "DXXTSBMC",
+        "DXXTSBMD",
+        "DXXLSA",
+        "DXXLSBMC",
+        "DXXLSBMD",
+        "DXXPEA",
+        "DXXPEBMC",
+        "DXXPEBMD",
+        "DXATRBV",
+        "DXDTRA",
+        "DXDTRBMC",
+        "DXDTRBMD",
+        "DXATRTV",
+        "DXXTRFAT",
+        "DXDTRLE",
+        "DXXTRLI",
+        "DXDTRTOT",
+        "DXDTRPF",
+        "DXDSTA",
+        "DXDSTBMC",
+        "DXDSTBMD",
+        "DXDSTFAT",
+        "DXDSTLE",
+        "DXDSTLI",
+        "DXDSTTOT",
+        "DXDSTPF",
+        "DXDTOA",
+        "DXDTOBMC",
+        "DXDTOBMD",
+        "DXDTOFAT",
+        "DXDTOLE",
+        "DXDTOLI",
+        "DXDTOTOT",
+        "DXDTOPF"
+      ],
+      "variable_metadata": [
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "SEQN",
+          "label": "Respondent sequence number",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXAEXSTS",
+          "label": "Exam Status",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXAHEBV",
+          "label": "Head Bone Invalidity Code",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXHEA",
+          "label": "Head Area (cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXHEBMC",
+          "label": "Head Bone Mineral Content (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXHEBMD",
+          "label": "Head Bone Mineral Density (g/cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXAHETV",
+          "label": "Head Tissue Invalidity Code",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXHEFAT",
+          "label": "Head Fat (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDHELE",
+          "label": "Head Lean excl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXHELI",
+          "label": "Head Lean incl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDHETOT",
+          "label": "Head Total (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDHEPF",
+          "label": "Head Percent Fat",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXALABV",
+          "label": "Left Arm Bone Invalidity Code",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLAA",
+          "label": "Left Arm Area (cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLABMC",
+          "label": "Left Arm BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLABMD",
+          "label": "Left Arm BMD (g/cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXALATV",
+          "label": "Left Arm Tissue Invalidity Code",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLAFAT",
+          "label": "Left Arm Fat (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDLALE",
+          "label": "Left Arm Lean excl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLALI",
+          "label": "Left Arm Lean incl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDLATOT",
+          "label": "Left Arm Total (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDLAPF",
+          "label": "Left Arm Percent Fat",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXALLBV",
+          "label": "Left Leg Bone Invalidity Code",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLLA",
+          "label": "Left Leg Area (cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLLBMC",
+          "label": "Left Leg BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLLBMD",
+          "label": "Left Leg BMD (g/cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXALLTV",
+          "label": "Left Leg Tissue Invalidity Code",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLLFAT",
+          "label": "Left Leg Fat (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDLLLE",
+          "label": "Left Leg Lean excl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLLLI",
+          "label": "Left Leg Lean incl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDLLTOT",
+          "label": "Left Leg Total (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDLLPF",
+          "label": "Left Leg Percent Fat",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXARABV",
+          "label": "Right Arm Bone Invalidity Code",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXRAA",
+          "label": "Right Arm Area (cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXRABMC",
+          "label": "Right Arm BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXRABMD",
+          "label": "Right Arm BMD (g/cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXARATV",
+          "label": "Right Arm Tissue Invalidity Code",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXRAFAT",
+          "label": "Right Arm Fat (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDRALE",
+          "label": "Right Arm Lean excl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXRALI",
+          "label": "Right Arm Lean incl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDRATOT",
+          "label": "Right Arm Total (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDRAPF",
+          "label": "Right Arm Percent Fat",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXARLBV",
+          "label": "Right Leg Bone Invalidity Code",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXRLA",
+          "label": "Right Leg Area (cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXRLBMC",
+          "label": "Right Leg BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXRLBMD",
+          "label": "Right Leg BMD(g/cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXARLTV",
+          "label": "Right Leg Tissue Invalidity Code",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXRLFAT",
+          "label": "Right Leg Fat (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDRLLE",
+          "label": "Right Leg Lean excl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXRLLI",
+          "label": "Right Leg Lean incl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDRLTOT",
+          "label": "Right Leg Total (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDRLPF",
+          "label": "Right Leg Percent Fat",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLRA",
+          "label": "Left Ribs Area (cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLRBMC",
+          "label": "Left Ribs BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLRBMD",
+          "label": "Left Ribs BMD (g/cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXRRA",
+          "label": "Right Ribs Area (cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXRRBMC",
+          "label": "Right Ribs BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXRRBMD",
+          "label": "Right Ribs BMD (g/cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXTSA",
+          "label": "Thoracic Spine Area (cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXTSBMC",
+          "label": "Thoracic Spine BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXTSBMD",
+          "label": "Thoracic Spine BMD (g/cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLSA",
+          "label": "Lumbar Spine Area (cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLSBMC",
+          "label": "Lumbar Spine BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLSBMD",
+          "label": "Lumbar Spine BMD (g/cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXPEA",
+          "label": "Pelvis Area (cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXPEBMC",
+          "label": "Pelvis BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXPEBMD",
+          "label": "Pelvis BMD (g/cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXATRBV",
+          "label": "Trunk Bone Invalidity Code",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDTRA",
+          "label": "Trunk Bone area (cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDTRBMC",
+          "label": "Trunk BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDTRBMD",
+          "label": "Trunk Bone BMD (g/cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXATRTV",
+          "label": "Trunk Tissue Invalidity Code",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXTRFAT",
+          "label": "Trunk Fat (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDTRLE",
+          "label": "Trunk Lean excl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXTRLI",
+          "label": "Trunk Lean incl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDTRTOT",
+          "label": "Trunk Total (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDTRPF",
+          "label": "Trunk Percent Fat",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDSTA",
+          "label": "Subtotal Area (cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDSTBMC",
+          "label": "Subtotal BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDSTBMD",
+          "label": "Subtotal BMD (g/cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDSTFAT",
+          "label": "Subtotal Fat (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDSTLE",
+          "label": "Subtotal Lean excl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDSTLI",
+          "label": "Subtotal Lean incl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDSTTOT",
+          "label": "Subtotal (Total excl Head) (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDSTPF",
+          "label": "Subtotal Percent Fat",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDTOA",
+          "label": "Total Area (cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDTOBMC",
+          "label": "Total Bone Mineral Content (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDTOBMD",
+          "label": "Total Bone Mineral Density (g/cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDTOFAT",
+          "label": "Total Fat (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDTOLE",
+          "label": "Total Lean excl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDTOLI",
+          "label": "Total Lean incl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDTOTOT",
+          "label": "Total Lean+Fat (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDTOPF",
+          "label": "Total Percent Fat",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        }
+      ],
+      "source_missing_counts": {
+        "SEQN": 0,
+        "DXAEXSTS": 0,
+        "DXAHEBV": 943,
+        "DXXHEA": 967,
+        "DXXHEBMC": 967,
+        "DXXHEBMD": 967,
+        "DXAHETV": 943,
+        "DXXHEFAT": 967,
+        "DXDHELE": 967,
+        "DXXHELI": 967,
+        "DXDHETOT": 967,
+        "DXDHEPF": 967,
+        "DXALABV": 943,
+        "DXXLAA": 1010,
+        "DXXLABMC": 1010,
+        "DXXLABMD": 1010,
+        "DXALATV": 943,
+        "DXXLAFAT": 1021,
+        "DXDLALE": 1021,
+        "DXXLALI": 1010,
+        "DXDLATOT": 1023,
+        "DXDLAPF": 1021,
+        "DXALLBV": 943,
+        "DXXLLA": 1034,
+        "DXXLLBMC": 1034,
+        "DXXLLBMD": 1034,
+        "DXALLTV": 943,
+        "DXXLLFAT": 1041,
+        "DXDLLLE": 1041,
+        "DXXLLLI": 1034,
+        "DXDLLTOT": 1043,
+        "DXDLLPF": 1041,
+        "DXARABV": 943,
+        "DXXRAA": 1008,
+        "DXXRABMC": 1008,
+        "DXXRABMD": 1008,
+        "DXARATV": 943,
+        "DXXRAFAT": 1023,
+        "DXDRALE": 1023,
+        "DXXRALI": 1008,
+        "DXDRATOT": 1024,
+        "DXDRAPF": 1023,
+        "DXARLBV": 943,
+        "DXXRLA": 1032,
+        "DXXRLBMC": 1032,
+        "DXXRLBMD": 1032,
+        "DXARLTV": 943,
+        "DXXRLFAT": 1046,
+        "DXDRLLE": 1046,
+        "DXXRLLI": 1032,
+        "DXDRLTOT": 1046,
+        "DXDRLPF": 1046,
+        "DXXLRA": 1072,
+        "DXXLRBMC": 1072,
+        "DXXLRBMD": 1072,
+        "DXXRRA": 1072,
+        "DXXRRBMC": 1072,
+        "DXXRRBMD": 1072,
+        "DXXTSA": 1072,
+        "DXXTSBMC": 1072,
+        "DXXTSBMD": 1072,
+        "DXXLSA": 1072,
+        "DXXLSBMC": 1072,
+        "DXXLSBMD": 1072,
+        "DXXPEA": 1072,
+        "DXXPEBMC": 1072,
+        "DXXPEBMD": 1072,
+        "DXATRBV": 943,
+        "DXDTRA": 1072,
+        "DXDTRBMC": 1072,
+        "DXDTRBMD": 1072,
+        "DXATRTV": 943,
+        "DXXTRFAT": 1071,
+        "DXDTRLE": 1071,
+        "DXXTRLI": 1072,
+        "DXDTRTOT": 1074,
+        "DXDTRPF": 1071,
+        "DXDSTA": 1247,
+        "DXDSTBMC": 1247,
+        "DXDSTBMD": 1247,
+        "DXDSTFAT": 1148,
+        "DXDSTLE": 1148,
+        "DXDSTLI": 1251,
+        "DXDSTTOT": 1148,
+        "DXDSTPF": 1148,
+        "DXDTOA": 1168,
+        "DXDTOBMC": 1168,
+        "DXDTOBMD": 1168,
+        "DXDTOFAT": 1171,
+        "DXDTOLE": 1148,
+        "DXDTOLI": 1171,
+        "DXDTOTOT": 1171,
+        "DXDTOPF": 1171
+      },
+      "seqn_unique": 5692,
+      "seqn_missing": 0,
+      "native_sha256": "df4a9741ef55866ca039b0a01f55ab4d3dd55f83f4ee845ca03e8bfca9a65099",
+      "source_value_reconciliation": "PASS",
+      "cycle": "2011-2012",
+      "module": "DXX",
+      "table": "staging/2011-2012/DXX/DXX_G.xpt"
+    },
+    "NHANES_2013_2014/BMX_H.xpt": {
+      "rows": 9813,
+      "source_columns": [
+        "SEQN",
+        "BMDSTATS",
+        "BMXWT",
+        "BMIWT",
+        "BMXRECUM",
+        "BMIRECUM",
+        "BMXHEAD",
+        "BMIHEAD",
+        "BMXHT",
+        "BMIHT",
+        "BMXBMI",
+        "BMDBMIC",
+        "BMXLEG",
+        "BMILEG",
+        "BMXARML",
+        "BMIARML",
+        "BMXARMC",
+        "BMIARMC",
+        "BMXWAIST",
+        "BMIWAIST",
+        "BMXSAD1",
+        "BMXSAD2",
+        "BMXSAD3",
+        "BMXSAD4",
+        "BMDAVSAD",
+        "BMDSADCM"
+      ],
+      "variable_metadata": [
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "SEQN",
+          "label": "Respondent sequence number",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMDSTATS",
+          "label": "Body Measures Component Status Code",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMXWT",
+          "label": "Weight (kg)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMIWT",
+          "label": "Weight Comment",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMXRECUM",
+          "label": "Recumbent Length (cm)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMIRECUM",
+          "label": "Recumbent Length Comment",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMXHEAD",
+          "label": "Head Circumference (cm)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMIHEAD",
+          "label": "Head Circumference Comment",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMXHT",
+          "label": "Standing Height (cm)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMIHT",
+          "label": "Standing Height Comment",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMXBMI",
+          "label": "Body Mass Index (kg/m**2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMDBMIC",
+          "label": "BMI Category - Children/Youth",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMXLEG",
+          "label": "Upper Leg Length (cm)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMILEG",
+          "label": "Upper Leg Length Comment",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMXARML",
+          "label": "Upper Arm Length (cm)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMIARML",
+          "label": "Upper Arm Length Comment",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMXARMC",
+          "label": "Arm Circumference (cm)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMIARMC",
+          "label": "Arm Circumference Comment",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMXWAIST",
+          "label": "Waist Circumference (cm)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMIWAIST",
+          "label": "Waist Circumference Comment",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMXSAD1",
+          "label": "Sagittal Abdominal Diameter 1st (cm)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMXSAD2",
+          "label": "Sagittal Abdominal Diameter 2nd (cm)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMXSAD3",
+          "label": "Sagittal Abdominal Diameter 3rd (cm)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMXSAD4",
+          "label": "Sagittal Abdominal Diameter 4th (cm)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMDAVSAD",
+          "label": "Average Sagittal Abdominal Diameter (cm)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMDSADCM",
+          "label": "Sagittal Abdominal Diameter Comment",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        }
+      ],
+      "source_missing_counts": {
+        "SEQN": 0,
+        "BMDSTATS": 0,
+        "BMXWT": 90,
+        "BMIWT": 9429,
+        "BMXRECUM": 8748,
+        "BMIRECUM": 9782,
+        "BMXHEAD": 9584,
+        "BMIHEAD": 9813,
+        "BMXHT": 746,
+        "BMIHT": 9592,
+        "BMXBMI": 758,
+        "BMDBMIC": 6290,
+        "BMXLEG": 2411,
+        "BMILEG": 9463,
+        "BMXARML": 512,
+        "BMIARML": 9445,
+        "BMXARMC": 512,
+        "BMIARMC": 9441,
+        "BMXWAIST": 1152,
+        "BMIWAIST": 9374,
+        "BMXSAD1": 2595,
+        "BMXSAD2": 2595,
+        "BMXSAD3": 9455,
+        "BMXSAD4": 9455,
+        "BMDAVSAD": 2595,
+        "BMDSADCM": 9329
+      },
+      "seqn_unique": 9813,
+      "seqn_missing": 0,
+      "native_sha256": "fd5e9fc6e6aab0a4aee6e699f51497bbc9b62101f7f43aee924c473e38fd9442",
+      "source_value_reconciliation": "PASS",
+      "cycle": "2013-2014",
+      "module": "BMX",
+      "table": "staging/2013-2014/BMX/BMX_H.xpt"
+    },
+    "NHANES_2013_2014/DEMO_H.xpt": {
+      "rows": 10175,
+      "source_columns": [
+        "SEQN",
+        "SDDSRVYR",
+        "RIDSTATR",
+        "RIAGENDR",
+        "RIDAGEYR",
+        "RIDAGEMN",
+        "RIDRETH1",
+        "RIDRETH3",
+        "RIDEXMON",
+        "RIDEXAGM",
+        "DMQMILIZ",
+        "DMQADFC",
+        "DMDBORN4",
+        "DMDCITZN",
+        "DMDYRSUS",
+        "DMDEDUC3",
+        "DMDEDUC2",
+        "DMDMARTL",
+        "RIDEXPRG",
+        "SIALANG",
+        "SIAPROXY",
+        "SIAINTRP",
+        "FIALANG",
+        "FIAPROXY",
+        "FIAINTRP",
+        "MIALANG",
+        "MIAPROXY",
+        "MIAINTRP",
+        "AIALANGA",
+        "DMDHHSIZ",
+        "DMDFMSIZ",
+        "DMDHHSZA",
+        "DMDHHSZB",
+        "DMDHHSZE",
+        "DMDHRGND",
+        "DMDHRAGE",
+        "DMDHRBR4",
+        "DMDHREDU",
+        "DMDHRMAR",
+        "DMDHSEDU",
+        "WTINT2YR",
+        "WTMEC2YR",
+        "SDMVPSU",
+        "SDMVSTRA",
+        "INDHHIN2",
+        "INDFMIN2",
+        "INDFMPIR"
+      ],
+      "variable_metadata": [
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "SEQN",
+          "label": "Respondent sequence number",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "SDDSRVYR",
+          "label": "Data release cycle",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "RIDSTATR",
+          "label": "Interview/Examination status",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "RIAGENDR",
+          "label": "Gender",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "RIDAGEYR",
+          "label": "Age in years at screening",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "RIDAGEMN",
+          "label": "Age in months at screening - 0 to 24 mos",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "RIDRETH1",
+          "label": "Race/Hispanic origin",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "RIDRETH3",
+          "label": "Race/Hispanic origin w/ NH Asian",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "RIDEXMON",
+          "label": "Six month time period",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "RIDEXAGM",
+          "label": "Age in months at exam - 0 to 19 years",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMQMILIZ",
+          "label": "Served active duty in US Armed Forces",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMQADFC",
+          "label": "Served in a foreign country",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDBORN4",
+          "label": "Country of birth",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDCITZN",
+          "label": "Citizenship status",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDYRSUS",
+          "label": "Length of time in US",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDEDUC3",
+          "label": "Education level - Children/Youth 6-19",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDEDUC2",
+          "label": "Education level - Adults 20+",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDMARTL",
+          "label": "Marital status",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "RIDEXPRG",
+          "label": "Pregnancy status at exam",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "SIALANG",
+          "label": "Language of SP Interview",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "SIAPROXY",
+          "label": "Proxy used in SP Interview?",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "SIAINTRP",
+          "label": "Interpreter used in SP Interview?",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "FIALANG",
+          "label": "Language of Family Interview",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "FIAPROXY",
+          "label": "Proxy used in Family Interview?",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "FIAINTRP",
+          "label": "Interpreter used in Family Interview?",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "MIALANG",
+          "label": "Language of MEC Interview",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "MIAPROXY",
+          "label": "Proxy used in MEC Interview?",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "MIAINTRP",
+          "label": "Interpreter used in MEC Interview?",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "AIALANGA",
+          "label": "Language of ACASI Interview",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDHHSIZ",
+          "label": "Total number of people in the Household",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDFMSIZ",
+          "label": "Total number of people in the Family",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDHHSZA",
+          "label": "# of children 5 years or younger in HH",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDHHSZB",
+          "label": "# of children 6-17 years old in HH",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDHHSZE",
+          "label": "# of adults 60 years or older in HH",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDHRGND",
+          "label": "HH ref person's gender",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDHRAGE",
+          "label": "HH ref person's age in years",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDHRBR4",
+          "label": "HH ref person's country of birth",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDHREDU",
+          "label": "HH ref person's education level",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDHRMAR",
+          "label": "HH ref person's marital status",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDHSEDU",
+          "label": "HH ref person's spouse's education level",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "WTINT2YR",
+          "label": "Full sample 2 year interview weight",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "WTMEC2YR",
+          "label": "Full sample 2 year MEC exam weight",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "SDMVPSU",
+          "label": "Masked variance pseudo-PSU",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "SDMVSTRA",
+          "label": "Masked variance pseudo-stratum",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "INDHHIN2",
+          "label": "Annual household income",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "INDFMIN2",
+          "label": "Annual family income",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "INDFMPIR",
+          "label": "Ratio of family income to poverty",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        }
+      ],
+      "source_missing_counts": {
+        "SEQN": 0,
+        "SDDSRVYR": 0,
+        "RIDSTATR": 0,
+        "RIAGENDR": 0,
+        "RIDAGEYR": 0,
+        "RIDAGEMN": 9502,
+        "RIDRETH1": 0,
+        "RIDRETH3": 0,
+        "RIDEXMON": 362,
+        "RIDEXAGM": 5962,
+        "DMQMILIZ": 3914,
+        "DMQADFC": 9632,
+        "DMDBORN4": 0,
+        "DMDCITZN": 4,
+        "DMDYRSUS": 8267,
+        "DMDEDUC3": 7372,
+        "DMDEDUC2": 4406,
+        "DMDMARTL": 4406,
+        "RIDEXPRG": 8866,
+        "SIALANG": 0,
+        "SIAPROXY": 1,
+        "SIAINTRP": 0,
+        "FIALANG": 121,
+        "FIAPROXY": 121,
+        "FIAINTRP": 121,
+        "MIALANG": 2864,
+        "MIAPROXY": 2863,
+        "MIAINTRP": 2862,
+        "AIALANGA": 3858,
+        "DMDHHSIZ": 0,
+        "DMDFMSIZ": 0,
+        "DMDHHSZA": 0,
+        "DMDHHSZB": 0,
+        "DMDHHSZE": 0,
+        "DMDHRGND": 0,
+        "DMDHRAGE": 0,
+        "DMDHRBR4": 297,
+        "DMDHREDU": 294,
+        "DMDHRMAR": 123,
+        "DMDHSEDU": 4833,
+        "WTINT2YR": 0,
+        "WTMEC2YR": 0,
+        "SDMVPSU": 0,
+        "SDMVSTRA": 0,
+        "INDHHIN2": 133,
+        "INDFMIN2": 123,
+        "INDFMPIR": 785
+      },
+      "seqn_unique": 10175,
+      "seqn_missing": 0,
+      "native_sha256": "f8f0cbb3085a323d4cde22349b164878fea1e64dbc404e65b5815c7816b547d7",
+      "source_value_reconciliation": "PASS",
+      "cycle": "2013-2014",
+      "module": "DEMO",
+      "table": "staging/2013-2014/DEMO/DEMO_H.xpt"
+    },
+    "NHANES_2013_2014/DXX_H.xpt": {
+      "rows": 6033,
+      "source_columns": [
+        "SEQN",
+        "DXAEXSTS",
+        "DXAHEBV",
+        "DXXHEA",
+        "DXXHEBMC",
+        "DXXHEBMD",
+        "DXAHETV",
+        "DXXHEFAT",
+        "DXDHELE",
+        "DXXHELI",
+        "DXDHETOT",
+        "DXDHEPF",
+        "DXALABV",
+        "DXXLAA",
+        "DXXLABMC",
+        "DXXLABMD",
+        "DXALATV",
+        "DXXLAFAT",
+        "DXDLALE",
+        "DXXLALI",
+        "DXDLATOT",
+        "DXDLAPF",
+        "DXALLBV",
+        "DXXLLA",
+        "DXXLLBMC",
+        "DXXLLBMD",
+        "DXALLTV",
+        "DXXLLFAT",
+        "DXDLLLE",
+        "DXXLLLI",
+        "DXDLLTOT",
+        "DXDLLPF",
+        "DXARABV",
+        "DXXRAA",
+        "DXXRABMC",
+        "DXXRABMD",
+        "DXARATV",
+        "DXXRAFAT",
+        "DXDRALE",
+        "DXXRALI",
+        "DXDRATOT",
+        "DXDRAPF",
+        "DXARLBV",
+        "DXXRLA",
+        "DXXRLBMC",
+        "DXXRLBMD",
+        "DXARLTV",
+        "DXXRLFAT",
+        "DXDRLLE",
+        "DXXRLLI",
+        "DXDRLTOT",
+        "DXDRLPF",
+        "DXXLRA",
+        "DXXLRBMC",
+        "DXXLRBMD",
+        "DXXRRA",
+        "DXXRRBMC",
+        "DXXRRBMD",
+        "DXXTSA",
+        "DXXTSBMC",
+        "DXXTSBMD",
+        "DXXLSA",
+        "DXXLSBMC",
+        "DXXLSBMD",
+        "DXXPEA",
+        "DXXPEBMC",
+        "DXXPEBMD",
+        "DXATRBV",
+        "DXDTRA",
+        "DXDTRBMC",
+        "DXDTRBMD",
+        "DXATRTV",
+        "DXXTRFAT",
+        "DXDTRLE",
+        "DXXTRLI",
+        "DXDTRTOT",
+        "DXDTRPF",
+        "DXDSTA",
+        "DXDSTBMC",
+        "DXDSTBMD",
+        "DXDSTFAT",
+        "DXDSTLE",
+        "DXDSTLI",
+        "DXDSTTOT",
+        "DXDSTPF",
+        "DXDTOA",
+        "DXDTOBMC",
+        "DXDTOBMD",
+        "DXDTOFAT",
+        "DXDTOLE",
+        "DXDTOLI",
+        "DXDTOTOT",
+        "DXDTOPF"
+      ],
+      "variable_metadata": [
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "SEQN",
+          "label": "Respondent sequence number",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXAEXSTS",
+          "label": "Exam Status",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXAHEBV",
+          "label": "Head Bone Invalidity Code",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXHEA",
+          "label": "Head Area (cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXHEBMC",
+          "label": "Head Bone Mineral Content (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXHEBMD",
+          "label": "Head Bone Mineral Density (g/cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXAHETV",
+          "label": "Head Tissue Invalidity Code",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXHEFAT",
+          "label": "Head Fat (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDHELE",
+          "label": "Head Lean excl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXHELI",
+          "label": "Head Lean incl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDHETOT",
+          "label": "Head Total (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDHEPF",
+          "label": "Head Percent Fat",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXALABV",
+          "label": "Left Arm Bone Invalidity Code",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLAA",
+          "label": "Left Arm Area (cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLABMC",
+          "label": "Left Arm BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLABMD",
+          "label": "Left Arm BMD (g/cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXALATV",
+          "label": "Left Arm Tissue Invalidity Code",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLAFAT",
+          "label": "Left Arm Fat (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDLALE",
+          "label": "Left Arm Lean excl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLALI",
+          "label": "Left Arm Lean incl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDLATOT",
+          "label": "Left Arm Total (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDLAPF",
+          "label": "Left Arm Percent Fat",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXALLBV",
+          "label": "Left Leg Bone Invalidity Code",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLLA",
+          "label": "Left Leg Area (cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLLBMC",
+          "label": "Left Leg BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLLBMD",
+          "label": "Left Leg BMD (g/cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXALLTV",
+          "label": "Left Leg Tissue Invalidity Code",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLLFAT",
+          "label": "Left Leg Fat (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDLLLE",
+          "label": "Left Leg Lean excl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLLLI",
+          "label": "Left Leg Lean incl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDLLTOT",
+          "label": "Left Leg Total (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDLLPF",
+          "label": "Left Leg Percent Fat",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXARABV",
+          "label": "Right Arm Bone Invalidity Code",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXRAA",
+          "label": "Right Arm Area (cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXRABMC",
+          "label": "Right Arm BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXRABMD",
+          "label": "Right Arm BMD (g/cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXARATV",
+          "label": "Right Arm Tissue Invalidity Code",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXRAFAT",
+          "label": "Right Arm Fat (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDRALE",
+          "label": "Right Arm Lean excl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXRALI",
+          "label": "Right Arm Lean incl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDRATOT",
+          "label": "Right Arm Total (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDRAPF",
+          "label": "Right Arm Percent Fat",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXARLBV",
+          "label": "Right Leg Bone Invalidity Code",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXRLA",
+          "label": "Right Leg Area (cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXRLBMC",
+          "label": "Right Leg BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXRLBMD",
+          "label": "Right Leg BMD(g/cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXARLTV",
+          "label": "Right Leg Tissue Invalidity Code",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXRLFAT",
+          "label": "Right Leg Fat (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDRLLE",
+          "label": "Right Leg Lean excl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXRLLI",
+          "label": "Right Leg Lean incl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDRLTOT",
+          "label": "Right Leg Total (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDRLPF",
+          "label": "Right Leg Percent Fat",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLRA",
+          "label": "Left Ribs Area (cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLRBMC",
+          "label": "Left Ribs BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLRBMD",
+          "label": "Left Ribs BMD (g/cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXRRA",
+          "label": "Right Ribs Area (cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXRRBMC",
+          "label": "Right Ribs BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXRRBMD",
+          "label": "Right Ribs BMD (g/cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXTSA",
+          "label": "Thoracic Spine Area (cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXTSBMC",
+          "label": "Thoracic Spine BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXTSBMD",
+          "label": "Thoracic Spine BMD (g/cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLSA",
+          "label": "Lumbar Spine Area (cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLSBMC",
+          "label": "Lumbar Spine BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLSBMD",
+          "label": "Lumbar Spine BMD (g/cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXPEA",
+          "label": "Pelvis Area (cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXPEBMC",
+          "label": "Pelvis BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXPEBMD",
+          "label": "Pelvis BMD (g/cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXATRBV",
+          "label": "Trunk Bone Invalidity Code",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDTRA",
+          "label": "Trunk Bone area (cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDTRBMC",
+          "label": "Trunk BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDTRBMD",
+          "label": "Trunk Bone BMD (g/cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXATRTV",
+          "label": "Trunk Tissue Invalidity Code",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXTRFAT",
+          "label": "Trunk Fat (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDTRLE",
+          "label": "Trunk Lean excl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXTRLI",
+          "label": "Trunk Lean incl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDTRTOT",
+          "label": "Trunk Total (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDTRPF",
+          "label": "Trunk Percent Fat",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDSTA",
+          "label": "Subtotal Area (cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDSTBMC",
+          "label": "Subtotal BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDSTBMD",
+          "label": "Subtotal BMD (g/cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDSTFAT",
+          "label": "Subtotal Fat (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDSTLE",
+          "label": "Subtotal Lean excl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDSTLI",
+          "label": "Subtotal Lean incl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDSTTOT",
+          "label": "Subtotal (Total excl Head) (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDSTPF",
+          "label": "Subtotal Percent Fat",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDTOA",
+          "label": "Total Area (cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDTOBMC",
+          "label": "Total Bone Mineral Content (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDTOBMD",
+          "label": "Total Bone Mineral Density (g/cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDTOFAT",
+          "label": "Total Fat (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDTOLE",
+          "label": "Total Lean excl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDTOLI",
+          "label": "Total Lean incl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDTOTOT",
+          "label": "Total Lean+Fat (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDTOPF",
+          "label": "Total Percent Fat",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        }
+      ],
+      "source_missing_counts": {
+        "SEQN": 0,
+        "DXAEXSTS": 0,
+        "DXAHEBV": 587,
+        "DXXHEA": 654,
+        "DXXHEBMC": 654,
+        "DXXHEBMD": 654,
+        "DXAHETV": 586,
+        "DXXHEFAT": 654,
+        "DXDHELE": 654,
+        "DXXHELI": 654,
+        "DXDHETOT": 654,
+        "DXDHEPF": 654,
+        "DXALABV": 587,
+        "DXXLAA": 686,
+        "DXXLABMC": 686,
+        "DXXLABMD": 686,
+        "DXALATV": 587,
+        "DXXLAFAT": 685,
+        "DXDLALE": 685,
+        "DXXLALI": 686,
+        "DXDLATOT": 686,
+        "DXDLAPF": 685,
+        "DXALLBV": 587,
+        "DXXLLA": 734,
+        "DXXLLBMC": 734,
+        "DXXLLBMD": 734,
+        "DXALLTV": 587,
+        "DXXLLFAT": 743,
+        "DXDLLLE": 743,
+        "DXXLLLI": 734,
+        "DXDLLTOT": 744,
+        "DXDLLPF": 743,
+        "DXARABV": 587,
+        "DXXRAA": 686,
+        "DXXRABMC": 686,
+        "DXXRABMD": 686,
+        "DXARATV": 587,
+        "DXXRAFAT": 685,
+        "DXDRALE": 685,
+        "DXXRALI": 686,
+        "DXDRATOT": 686,
+        "DXDRAPF": 685,
+        "DXARLBV": 587,
+        "DXXRLA": 738,
+        "DXXRLBMC": 738,
+        "DXXRLBMD": 738,
+        "DXARLTV": 587,
+        "DXXRLFAT": 737,
+        "DXDRLLE": 737,
+        "DXXRLLI": 738,
+        "DXDRLTOT": 738,
+        "DXDRLPF": 737,
+        "DXXLRA": 739,
+        "DXXLRBMC": 739,
+        "DXXLRBMD": 739,
+        "DXXRRA": 739,
+        "DXXRRBMC": 739,
+        "DXXRRBMD": 739,
+        "DXXTSA": 739,
+        "DXXTSBMC": 739,
+        "DXXTSBMD": 739,
+        "DXXLSA": 739,
+        "DXXLSBMC": 739,
+        "DXXLSBMD": 739,
+        "DXXPEA": 739,
+        "DXXPEBMC": 739,
+        "DXXPEBMD": 739,
+        "DXATRBV": 587,
+        "DXDTRA": 736,
+        "DXDTRBMC": 739,
+        "DXDTRBMD": 736,
+        "DXATRTV": 587,
+        "DXXTRFAT": 745,
+        "DXDTRLE": 745,
+        "DXXTRLI": 739,
+        "DXDTRTOT": 745,
+        "DXDTRPF": 745,
+        "DXDSTA": 1041,
+        "DXDSTBMC": 1041,
+        "DXDSTBMD": 1041,
+        "DXDSTFAT": 923,
+        "DXDSTLE": 923,
+        "DXDSTLI": 1050,
+        "DXDSTTOT": 923,
+        "DXDSTPF": 923,
+        "DXDTOA": 965,
+        "DXDTOBMC": 965,
+        "DXDTOBMD": 965,
+        "DXDTOFAT": 977,
+        "DXDTOLE": 923,
+        "DXDTOLI": 977,
+        "DXDTOTOT": 977,
+        "DXDTOPF": 977
+      },
+      "seqn_unique": 6033,
+      "seqn_missing": 0,
+      "native_sha256": "792ebf3791156367832a01be0c96286ef8da1f540a1d674077f5af12951e99e5",
+      "source_value_reconciliation": "PASS",
+      "cycle": "2013-2014",
+      "module": "DXX",
+      "table": "staging/2013-2014/DXX/DXX_H.xpt"
+    },
+    "NHANES_2017_2018/BMX_J.xpt": {
+      "rows": 8704,
+      "source_columns": [
+        "SEQN",
+        "BMDSTATS",
+        "BMXWT",
+        "BMIWT",
+        "BMXRECUM",
+        "BMIRECUM",
+        "BMXHEAD",
+        "BMIHEAD",
+        "BMXHT",
+        "BMIHT",
+        "BMXBMI",
+        "BMXLEG",
+        "BMILEG",
+        "BMXARML",
+        "BMIARML",
+        "BMXARMC",
+        "BMIARMC",
+        "BMXWAIST",
+        "BMIWAIST",
+        "BMXHIP",
+        "BMIHIP"
+      ],
+      "variable_metadata": [
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "SEQN",
+          "label": "Respondent sequence number",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMDSTATS",
+          "label": "Body Measures Component Status Code",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMXWT",
+          "label": "Weight (kg)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMIWT",
+          "label": "Weight Comment",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMXRECUM",
+          "label": "Recumbent Length (cm)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMIRECUM",
+          "label": "Recumbent Length Comment",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMXHEAD",
+          "label": "Head Circumference (cm)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMIHEAD",
+          "label": "Head Circumference Comment",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMXHT",
+          "label": "Standing Height (cm)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMIHT",
+          "label": "Standing Height Comment",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMXBMI",
+          "label": "Body Mass Index (kg/m**2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMXLEG",
+          "label": "Upper Leg Length (cm)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMILEG",
+          "label": "Upper Leg Length Comment",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMXARML",
+          "label": "Upper Arm Length (cm)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMIARML",
+          "label": "Upper Arm Length Comment",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMXARMC",
+          "label": "Arm Circumference (cm)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMIARMC",
+          "label": "Arm Circumference Comment",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMXWAIST",
+          "label": "Waist Circumference (cm)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMIWAIST",
+          "label": "Waist Circumference Comment",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMXHIP",
+          "label": "Hip Circumference (cm)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "BMIHIP",
+          "label": "Hip Circumference Comment",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        }
+      ],
+      "source_missing_counts": {
+        "SEQN": 0,
+        "BMDSTATS": 0,
+        "BMXWT": 124,
+        "BMIWT": 8288,
+        "BMXRECUM": 7810,
+        "BMIRECUM": 8680,
+        "BMXHEAD": 8510,
+        "BMIHEAD": 8704,
+        "BMXHT": 688,
+        "BMIHT": 8605,
+        "BMXBMI": 699,
+        "BMXLEG": 2001,
+        "BMILEG": 8370,
+        "BMXARML": 527,
+        "BMIARML": 8357,
+        "BMXARMC": 531,
+        "BMIARMC": 8354,
+        "BMXWAIST": 1103,
+        "BMIWAIST": 8267,
+        "BMXHIP": 2665,
+        "BMIHIP": 8434
+      },
+      "seqn_unique": 8704,
+      "seqn_missing": 0,
+      "native_sha256": "8d675e42d8826ac98714b2c3dd4c5138a5e353fb4424f7eff5e6db4a01ce838a",
+      "source_value_reconciliation": "PASS",
+      "cycle": "2017-2018",
+      "module": "BMX",
+      "table": "staging/2017-2018/BMX/BMX_J.xpt"
+    },
+    "NHANES_2017_2018/DEMO_J.xpt": {
+      "rows": 9254,
+      "source_columns": [
+        "SEQN",
+        "SDDSRVYR",
+        "RIDSTATR",
+        "RIAGENDR",
+        "RIDAGEYR",
+        "RIDAGEMN",
+        "RIDRETH1",
+        "RIDRETH3",
+        "RIDEXMON",
+        "RIDEXAGM",
+        "DMQMILIZ",
+        "DMQADFC",
+        "DMDBORN4",
+        "DMDCITZN",
+        "DMDYRSUS",
+        "DMDEDUC3",
+        "DMDEDUC2",
+        "DMDMARTL",
+        "RIDEXPRG",
+        "SIALANG",
+        "SIAPROXY",
+        "SIAINTRP",
+        "FIALANG",
+        "FIAPROXY",
+        "FIAINTRP",
+        "MIALANG",
+        "MIAPROXY",
+        "MIAINTRP",
+        "AIALANGA",
+        "DMDHHSIZ",
+        "DMDFMSIZ",
+        "DMDHHSZA",
+        "DMDHHSZB",
+        "DMDHHSZE",
+        "DMDHRGND",
+        "DMDHRAGZ",
+        "DMDHREDZ",
+        "DMDHRMAZ",
+        "DMDHSEDZ",
+        "WTINT2YR",
+        "WTMEC2YR",
+        "SDMVPSU",
+        "SDMVSTRA",
+        "INDHHIN2",
+        "INDFMIN2",
+        "INDFMPIR"
+      ],
+      "variable_metadata": [
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "SEQN",
+          "label": "Respondent sequence number",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "SDDSRVYR",
+          "label": "Data release cycle",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "RIDSTATR",
+          "label": "Interview/Examination status",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "RIAGENDR",
+          "label": "Gender",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "RIDAGEYR",
+          "label": "Age in years at screening",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "RIDAGEMN",
+          "label": "Age in months at screening - 0 to 24 mos",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "RIDRETH1",
+          "label": "Race/Hispanic origin",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "RIDRETH3",
+          "label": "Race/Hispanic origin w/ NH Asian",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "RIDEXMON",
+          "label": "Six month time period",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "RIDEXAGM",
+          "label": "Age in months at exam - 0 to 19 years",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMQMILIZ",
+          "label": "Served active duty in US Armed Forces",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMQADFC",
+          "label": "Served in a foreign country",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDBORN4",
+          "label": "Country of birth",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDCITZN",
+          "label": "Citizenship status",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDYRSUS",
+          "label": "Length of time in US",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDEDUC3",
+          "label": "Education level - Children/Youth 6-19",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDEDUC2",
+          "label": "Education level - Adults 20+",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDMARTL",
+          "label": "Marital status",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "RIDEXPRG",
+          "label": "Pregnancy status at exam",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "SIALANG",
+          "label": "Language of SP Interview",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "SIAPROXY",
+          "label": "Proxy used in SP Interview?",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "SIAINTRP",
+          "label": "Interpreter used in SP Interview?",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "FIALANG",
+          "label": "Language of Family Interview",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "FIAPROXY",
+          "label": "Proxy used in Family Interview?",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "FIAINTRP",
+          "label": "Interpreter used in Family Interview?",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "MIALANG",
+          "label": "Language of MEC Interview",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "MIAPROXY",
+          "label": "Proxy used in MEC Interview?",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "MIAINTRP",
+          "label": "Interpreter used in MEC Interview?",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "AIALANGA",
+          "label": "Language of ACASI Interview",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDHHSIZ",
+          "label": "Total number of people in the Household",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDFMSIZ",
+          "label": "Total number of people in the Family",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDHHSZA",
+          "label": "# of children 5 years or younger in HH",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDHHSZB",
+          "label": "# of children 6-17 years old in HH",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDHHSZE",
+          "label": "# of adults 60 years or older in HH",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDHRGND",
+          "label": "HH ref person's gender",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDHRAGZ",
+          "label": "HH ref person's age in years",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDHREDZ",
+          "label": "HH ref person's education level",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDHRMAZ",
+          "label": "HH ref person's marital status",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DMDHSEDZ",
+          "label": "HH ref person's spouse's education level",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "WTINT2YR",
+          "label": "Full sample 2 year interview weight",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "WTMEC2YR",
+          "label": "Full sample 2 year MEC exam weight",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "SDMVPSU",
+          "label": "Masked variance pseudo-PSU",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "SDMVSTRA",
+          "label": "Masked variance pseudo-stratum",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "INDHHIN2",
+          "label": "Annual household income",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "INDFMIN2",
+          "label": "Annual family income",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "INDFMPIR",
+          "label": "Ratio of family income to poverty",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        }
+      ],
+      "source_missing_counts": {
+        "SEQN": 0,
+        "SDDSRVYR": 0,
+        "RIDSTATR": 0,
+        "RIAGENDR": 0,
+        "RIDAGEYR": 0,
+        "RIDAGEMN": 8657,
+        "RIDRETH1": 0,
+        "RIDRETH3": 0,
+        "RIDEXMON": 550,
+        "RIDEXAGM": 5821,
+        "DMQMILIZ": 3250,
+        "DMQADFC": 8693,
+        "DMDBORN4": 0,
+        "DMDCITZN": 3,
+        "DMDYRSUS": 7306,
+        "DMDEDUC3": 6948,
+        "DMDEDUC2": 3685,
+        "DMDMARTL": 3685,
+        "RIDEXPRG": 8144,
+        "SIALANG": 0,
+        "SIAPROXY": 0,
+        "SIAINTRP": 0,
+        "FIALANG": 474,
+        "FIAPROXY": 474,
+        "FIAINTRP": 474,
+        "MIALANG": 2570,
+        "MIAPROXY": 2570,
+        "MIAINTRP": 2570,
+        "AIALANGA": 4277,
+        "DMDHHSIZ": 0,
+        "DMDFMSIZ": 0,
+        "DMDHHSZA": 0,
+        "DMDHHSZB": 0,
+        "DMDHHSZE": 0,
+        "DMDHRGND": 0,
+        "DMDHRAGZ": 0,
+        "DMDHREDZ": 490,
+        "DMDHRMAZ": 191,
+        "DMDHSEDZ": 4503,
+        "WTINT2YR": 0,
+        "WTMEC2YR": 0,
+        "SDMVPSU": 0,
+        "SDMVSTRA": 0,
+        "INDHHIN2": 491,
+        "INDFMIN2": 474,
+        "INDFMPIR": 1231
+      },
+      "seqn_unique": 9254,
+      "seqn_missing": 0,
+      "native_sha256": "c0b46e0345ea19404928656277c8b0d10b0cca348a9b2fe4fc3c67e8b7ee73ec",
+      "source_value_reconciliation": "PASS",
+      "cycle": "2017-2018",
+      "module": "DEMO",
+      "table": "staging/2017-2018/DEMO/DEMO_J.xpt"
+    },
+    "NHANES_2017_2018/DXX_J.xpt": {
+      "rows": 5114,
+      "source_columns": [
+        "SEQN",
+        "DXAEXSTS",
+        "DXAHEBV",
+        "DXXHEA",
+        "DXXHEBMC",
+        "DXXHEBMD",
+        "DXAHETV",
+        "DXXHEFAT",
+        "DXDHELE",
+        "DXXHELI",
+        "DXDHETOT",
+        "DXDHEPF",
+        "DXALABV",
+        "DXXLAA",
+        "DXXLABMC",
+        "DXXLABMD",
+        "DXALATV",
+        "DXXLAFAT",
+        "DXDLALE",
+        "DXXLALI",
+        "DXDLATOT",
+        "DXDLAPF",
+        "DXALLBV",
+        "DXXLLA",
+        "DXXLLBMC",
+        "DXXLLBMD",
+        "DXALLTV",
+        "DXXLLFAT",
+        "DXDLLLE",
+        "DXXLLLI",
+        "DXDLLTOT",
+        "DXDLLPF",
+        "DXARABV",
+        "DXXRAA",
+        "DXXRABMC",
+        "DXXRABMD",
+        "DXARATV",
+        "DXXRAFAT",
+        "DXDRALE",
+        "DXXRALI",
+        "DXDRATOT",
+        "DXDRAPF",
+        "DXARLBV",
+        "DXXRLA",
+        "DXXRLBMC",
+        "DXXRLBMD",
+        "DXARLTV",
+        "DXXRLFAT",
+        "DXDRLLE",
+        "DXXRLLI",
+        "DXDRLTOT",
+        "DXDRLPF",
+        "DXXLRA",
+        "DXXLRBMC",
+        "DXXLRBMD",
+        "DXXRRA",
+        "DXXRRBMC",
+        "DXXRRBMD",
+        "DXXTSA",
+        "DXXTSBMC",
+        "DXXTSBMD",
+        "DXXLSA",
+        "DXXLSBMC",
+        "DXXLSBMD",
+        "DXXPEA",
+        "DXXPEBMC",
+        "DXXPEBMD",
+        "DXATRBV",
+        "DXDTRA",
+        "DXDTRBMC",
+        "DXDTRBMD",
+        "DXATRTV",
+        "DXXTRFAT",
+        "DXDTRLE",
+        "DXXTRLI",
+        "DXDTRTOT",
+        "DXDTRPF",
+        "DXDSTA",
+        "DXDSTBMC",
+        "DXDSTBMD",
+        "DXDSTFAT",
+        "DXDSTLE",
+        "DXDSTLI",
+        "DXDSTTOT",
+        "DXDSTPF",
+        "DXDTOA",
+        "DXDTOBMC",
+        "DXDTOBMD",
+        "DXDTOFAT",
+        "DXDTOLE",
+        "DXDTOLI",
+        "DXDTOTOT",
+        "DXDTOPF"
+      ],
+      "variable_metadata": [
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "SEQN",
+          "label": "Respondent sequence number",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXAEXSTS",
+          "label": "Exam Status",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXAHEBV",
+          "label": "Head Bone Invalidity Code",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXHEA",
+          "label": "Head Area (cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXHEBMC",
+          "label": "Head Bone Mineral Content (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXHEBMD",
+          "label": "Head Bone Mineral Density (g/cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXAHETV",
+          "label": "Head Tissue Invalidity Code",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXHEFAT",
+          "label": "Head Fat (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDHELE",
+          "label": "Head Lean excl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXHELI",
+          "label": "Head Lean incl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDHETOT",
+          "label": "Head Total (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDHEPF",
+          "label": "Head Percent Fat",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXALABV",
+          "label": "Left Arm Bone Invalidity Code",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLAA",
+          "label": "Left Arm Area (cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLABMC",
+          "label": "Left Arm BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLABMD",
+          "label": "Left Arm BMD (g/cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXALATV",
+          "label": "Left Arm Tissue Invalidity Code",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLAFAT",
+          "label": "Left Arm Fat (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDLALE",
+          "label": "Left Arm Lean excl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLALI",
+          "label": "Left Arm Lean incl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDLATOT",
+          "label": "Left Arm Total (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDLAPF",
+          "label": "Left Arm Percent Fat",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXALLBV",
+          "label": "Left Leg Bone Invalidity Code",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLLA",
+          "label": "Left Leg Area (cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLLBMC",
+          "label": "Left Leg BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLLBMD",
+          "label": "Left Leg BMD (g/cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXALLTV",
+          "label": "Left Leg Tissue Invalidity Code",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLLFAT",
+          "label": "Left Leg Fat (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDLLLE",
+          "label": "Left Leg Lean excl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLLLI",
+          "label": "Left Leg Lean incl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDLLTOT",
+          "label": "Left Leg Total (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDLLPF",
+          "label": "Left Leg Percent Fat",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXARABV",
+          "label": "Right Arm Bone Invalidity Code",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXRAA",
+          "label": "Right Arm Area (cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXRABMC",
+          "label": "Right Arm BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXRABMD",
+          "label": "Right Arm BMD (g/cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXARATV",
+          "label": "Right Arm Tissue Invalidity Code",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXRAFAT",
+          "label": "Right Arm Fat (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDRALE",
+          "label": "Right Arm Lean excl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXRALI",
+          "label": "Right Arm Lean incl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDRATOT",
+          "label": "Right Arm Total (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDRAPF",
+          "label": "Right Arm Percent Fat",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXARLBV",
+          "label": "Right Leg Bone Invalidity Code",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXRLA",
+          "label": "Right Leg Area (cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXRLBMC",
+          "label": "Right Leg BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXRLBMD",
+          "label": "Right Leg BMD(g/cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXARLTV",
+          "label": "Right Leg Tissue Invalidity Code",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXRLFAT",
+          "label": "Right Leg Fat (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDRLLE",
+          "label": "Right Leg Lean excl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXRLLI",
+          "label": "Right Leg Lean incl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDRLTOT",
+          "label": "Right Leg Total (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDRLPF",
+          "label": "Right Leg Percent Fat",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLRA",
+          "label": "Left Ribs Area (cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLRBMC",
+          "label": "Left Ribs BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLRBMD",
+          "label": "Left Ribs BMD (g/cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXRRA",
+          "label": "Right Ribs Area (cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXRRBMC",
+          "label": "Right Ribs BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXRRBMD",
+          "label": "Right Ribs BMD (g/cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXTSA",
+          "label": "Thoracic Spine Area (cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXTSBMC",
+          "label": "Thoracic Spine BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXTSBMD",
+          "label": "Thoracic Spine BMD (g/cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLSA",
+          "label": "Lumbar Spine Area (cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLSBMC",
+          "label": "Lumbar Spine BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXLSBMD",
+          "label": "Lumbar Spine BMD (g/cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXPEA",
+          "label": "Pelvis Area (cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXPEBMC",
+          "label": "Pelvis BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXPEBMD",
+          "label": "Pelvis BMD (g/cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXATRBV",
+          "label": "Trunk Bone Invalidity Code",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDTRA",
+          "label": "Trunk Bone area (cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDTRBMC",
+          "label": "Trunk BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDTRBMD",
+          "label": "Trunk Bone BMD (g/cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXATRTV",
+          "label": "Trunk Tissue Invalidity Code",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXTRFAT",
+          "label": "Trunk Fat (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDTRLE",
+          "label": "Trunk Lean excl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXXTRLI",
+          "label": "Trunk Lean incl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDTRTOT",
+          "label": "Trunk Total (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDTRPF",
+          "label": "Trunk Percent Fat",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDSTA",
+          "label": "Subtotal Area (cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDSTBMC",
+          "label": "Subtotal BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDSTBMD",
+          "label": "Subtotal BMD (g/cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDSTFAT",
+          "label": "Subtotal Fat (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDSTLE",
+          "label": "Subtotal Lean excl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDSTLI",
+          "label": "Subtotal Lean incl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDSTTOT",
+          "label": "Subtotal (Total excl Head) (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDSTPF",
+          "label": "Subtotal Percent Fat",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDTOA",
+          "label": "Total Area (cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDTOBMC",
+          "label": "Total Bone Mineral Content (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDTOBMD",
+          "label": "Total Bone Mineral Density (g/cm^2)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDTOFAT",
+          "label": "Total Fat (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDTOLE",
+          "label": "Total Lean excl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDTOLI",
+          "label": "Total Lean incl BMC (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDTOTOT",
+          "label": "Total Lean+Fat (g)",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        },
+        {
+          "ntype": "numeric",
+          "field_length": 8,
+          "name": "DXDTOPF",
+          "label": "Total Percent Fat",
+          "nform": "",
+          "num_decimals": 0,
+          "niform": ""
+        }
+      ],
+      "source_missing_counts": {
+        "SEQN": 0,
+        "DXAEXSTS": 0,
+        "DXAHEBV": 778,
+        "DXXHEA": 1042,
+        "DXXHEBMC": 1042,
+        "DXXHEBMD": 1042,
+        "DXAHETV": 778,
+        "DXXHEFAT": 1042,
+        "DXDHELE": 1042,
+        "DXXHELI": 1042,
+        "DXDHETOT": 1042,
+        "DXDHEPF": 1042,
+        "DXALABV": 778,
+        "DXXLAA": 1019,
+        "DXXLABMC": 1019,
+        "DXXLABMD": 1019,
+        "DXALATV": 778,
+        "DXXLAFAT": 1033,
+        "DXDLALE": 1033,
+        "DXXLALI": 1019,
+        "DXDLATOT": 1059,
+        "DXDLAPF": 1033,
+        "DXALLBV": 778,
+        "DXXLLA": 1095,
+        "DXXLLBMC": 1095,
+        "DXXLLBMD": 1095,
+        "DXALLTV": 778,
+        "DXXLLFAT": 1110,
+        "DXDLLLE": 1110,
+        "DXXLLLI": 1095,
+        "DXDLLTOT": 1133,
+        "DXDLLPF": 1110,
+        "DXARABV": 778,
+        "DXXRAA": 1083,
+        "DXXRABMC": 1083,
+        "DXXRABMD": 1083,
+        "DXARATV": 778,
+        "DXXRAFAT": 1106,
+        "DXDRALE": 1106,
+        "DXXRALI": 1083,
+        "DXDRATOT": 1133,
+        "DXDRAPF": 1106,
+        "DXARLBV": 778,
+        "DXXRLA": 1126,
+        "DXXRLBMC": 1126,
+        "DXXRLBMD": 1126,
+        "DXARLTV": 778,
+        "DXXRLFAT": 1148,
+        "DXDRLLE": 1148,
+        "DXXRLLI": 1126,
+        "DXDRLTOT": 1172,
+        "DXDRLPF": 1148,
+        "DXXLRA": 1202,
+        "DXXLRBMC": 1202,
+        "DXXLRBMD": 1202,
+        "DXXRRA": 1202,
+        "DXXRRBMC": 1202,
+        "DXXRRBMD": 1202,
+        "DXXTSA": 1202,
+        "DXXTSBMC": 1202,
+        "DXXTSBMD": 1202,
+        "DXXLSA": 1202,
+        "DXXLSBMC": 1202,
+        "DXXLSBMD": 1202,
+        "DXXPEA": 1202,
+        "DXXPEBMC": 1202,
+        "DXXPEBMD": 1202,
+        "DXATRBV": 778,
+        "DXDTRA": 1196,
+        "DXDTRBMC": 1202,
+        "DXDTRBMD": 1196,
+        "DXATRTV": 778,
+        "DXXTRFAT": 1202,
+        "DXDTRLE": 1202,
+        "DXXTRLI": 1202,
+        "DXDTRTOT": 1211,
+        "DXDTRPF": 1202,
+        "DXDSTA": 1545,
+        "DXDSTBMC": 1545,
+        "DXDSTBMD": 1545,
+        "DXDSTFAT": 1294,
+        "DXDSTLE": 1294,
+        "DXDSTLI": 1551,
+        "DXDSTTOT": 1294,
+        "DXDSTPF": 1294,
+        "DXDTOA": 1445,
+        "DXDTOBMC": 1445,
+        "DXDTOBMD": 1445,
+        "DXDTOFAT": 1456,
+        "DXDTOLE": 1294,
+        "DXDTOLI": 1456,
+        "DXDTOTOT": 1456,
+        "DXDTOPF": 1456
+      },
+      "seqn_unique": 5114,
+      "seqn_missing": 0,
+      "native_sha256": "de16420ff3f978f72dbcc6a83c64de041440f29ad1f516f5e1cc5476af994ff1",
+      "source_value_reconciliation": "PASS",
+      "cycle": "2017-2018",
+      "module": "DXX",
+      "table": "staging/2017-2018/DXX/DXX_J.xpt"
+    }
+  },
+  "observed_cycles_by_module_and_variable": {
+    "BMX": {
+      "SEQN": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "BMDSTATS": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "BMXWT": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "BMIWT": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "BMXRECUM": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "BMIRECUM": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "BMXHEAD": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "BMIHEAD": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "BMXHT": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "BMIHT": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "BMXBMI": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "BMDBMIC": [
+        "2011-2012",
+        "2013-2014"
+      ],
+      "BMXLEG": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "BMILEG": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "BMXARML": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "BMIARML": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "BMXARMC": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "BMIARMC": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "BMXWAIST": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "BMIWAIST": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "BMXSAD1": [
+        "2011-2012",
+        "2013-2014"
+      ],
+      "BMXSAD2": [
+        "2011-2012",
+        "2013-2014"
+      ],
+      "BMXSAD3": [
+        "2011-2012",
+        "2013-2014"
+      ],
+      "BMXSAD4": [
+        "2011-2012",
+        "2013-2014"
+      ],
+      "BMDAVSAD": [
+        "2011-2012",
+        "2013-2014"
+      ],
+      "BMDSADCM": [
+        "2011-2012",
+        "2013-2014"
+      ],
+      "BMXHIP": [
+        "2017-2018"
+      ],
+      "BMIHIP": [
+        "2017-2018"
+      ]
+    },
+    "DEMO": {
+      "SEQN": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "SDDSRVYR": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "RIDSTATR": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "RIAGENDR": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "RIDAGEYR": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "RIDAGEMN": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "RIDRETH1": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "RIDRETH3": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "RIDEXMON": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "RIDEXAGY": [
+        "2011-2012"
+      ],
+      "RIDEXAGM": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DMQMILIZ": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DMQADFC": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DMDBORN4": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DMDCITZN": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DMDYRSUS": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DMDEDUC3": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DMDEDUC2": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DMDMARTL": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "RIDEXPRG": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "SIALANG": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "SIAPROXY": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "SIAINTRP": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "FIALANG": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "FIAPROXY": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "FIAINTRP": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "MIALANG": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "MIAPROXY": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "MIAINTRP": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "AIALANGA": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "WTINT2YR": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "WTMEC2YR": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "SDMVPSU": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "SDMVSTRA": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "INDHHIN2": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "INDFMIN2": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "INDFMPIR": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DMDHHSIZ": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DMDFMSIZ": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DMDHHSZA": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DMDHHSZB": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DMDHHSZE": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DMDHRGND": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DMDHRAGE": [
+        "2011-2012",
+        "2013-2014"
+      ],
+      "DMDHRBR4": [
+        "2011-2012",
+        "2013-2014"
+      ],
+      "DMDHREDU": [
+        "2011-2012",
+        "2013-2014"
+      ],
+      "DMDHRMAR": [
+        "2011-2012",
+        "2013-2014"
+      ],
+      "DMDHSEDU": [
+        "2011-2012",
+        "2013-2014"
+      ],
+      "DMDHRAGZ": [
+        "2017-2018"
+      ],
+      "DMDHREDZ": [
+        "2017-2018"
+      ],
+      "DMDHRMAZ": [
+        "2017-2018"
+      ],
+      "DMDHSEDZ": [
+        "2017-2018"
+      ]
+    },
+    "DXX": {
+      "SEQN": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXAEXSTS": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXAHEBV": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXXHEA": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXXHEBMC": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXXHEBMD": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXAHETV": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXXHEFAT": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXDHELE": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXXHELI": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXDHETOT": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXDHEPF": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXALABV": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXXLAA": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXXLABMC": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXXLABMD": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXALATV": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXXLAFAT": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXDLALE": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXXLALI": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXDLATOT": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXDLAPF": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXALLBV": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXXLLA": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXXLLBMC": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXXLLBMD": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXALLTV": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXXLLFAT": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXDLLLE": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXXLLLI": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXDLLTOT": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXDLLPF": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXARABV": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXXRAA": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXXRABMC": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXXRABMD": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXARATV": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXXRAFAT": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXDRALE": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXXRALI": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXDRATOT": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXDRAPF": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXARLBV": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXXRLA": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXXRLBMC": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXXRLBMD": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXARLTV": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXXRLFAT": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXDRLLE": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXXRLLI": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXDRLTOT": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXDRLPF": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXXLRA": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXXLRBMC": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXXLRBMD": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXXRRA": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXXRRBMC": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXXRRBMD": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXXTSA": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXXTSBMC": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXXTSBMD": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXXLSA": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXXLSBMC": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXXLSBMD": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXXPEA": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXXPEBMC": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXXPEBMD": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXATRBV": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXDTRA": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXDTRBMC": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXDTRBMD": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXATRTV": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXXTRFAT": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXDTRLE": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXXTRLI": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXDTRTOT": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXDTRPF": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXDSTA": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXDSTBMC": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXDSTBMD": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXDSTFAT": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXDSTLE": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXDSTLI": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXDSTTOT": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXDSTPF": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXDTOA": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXDTOBMC": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXDTOBMD": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXDTOFAT": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXDTOLE": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXDTOLI": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXDTOTOT": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ],
+      "DXDTOPF": [
+        "2011-2012",
+        "2013-2014",
+        "2017-2018"
+      ]
+    }
+  }
+}

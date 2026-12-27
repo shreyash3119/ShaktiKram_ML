@@ -1,0 +1,61 @@
+{
+  "schema_version": "skx_ml_parity_v1.0",
+  "model_id": "m1",
+  "generated_by": "python_reference",
+  "generated_at_utc": "2026-12-23T10:32:02.058673+00:00",
+  "source_scripts": {
+    "model1_common.py": "6a348d5e4c2a9e9fd4be8f1318412be337dc7504bb90123cae1638346b38a305",
+    "engineer_model1_app.py": "ef3bb238f80bbd20213bbd5a1395dd43a0db8c92d70894696ba7197099575eef"
+  },
+  "files": {
+    "e1rm_formulas.json": {
+      "sha256": "a863e3128d9a78cb3fe8193f95f20b13846e92407c5e7d8eba667513216c4a38",
+      "function": "compute_e1rm_and_eligibility",
+      "case_count": 21,
+      "tolerance": {
+        "kind": "max_abs_rel",
+        "abs_tol": 1e-06,
+        "rel_tol": 1e-06
+      }
+    },
+    "pr_volume_intensity_frequency.json": {
+      "sha256": "a56c95f8efc33e208279dd2f96d85c6b8722c44dfb4f03750812a939b94c2766",
+      "function": "compute_pr_volume_intensity_frequency",
+      "case_count": 3,
+      "tolerance": {
+        "kind": "max_abs_rel",
+        "abs_tol": 1e-06,
+        "rel_tol": 1e-06
+      }
+    },
+    "relative_strength.json": {
+      "sha256": "033a3e6f4af4f5ef29a2d202f6c4db5e7af77535c32de31feaba07959c269110",
+      "function": "compute_relative_strength",
+      "case_count": 3,
+      "tolerance": {
+        "kind": "max_abs_rel",
+        "abs_tol": 1e-06,
+        "rel_tol": 1e-06
+      }
+    },
+    "session_and_contract_cases.json": {
+      "sha256": "b8b15010eb572f5a80cfa27dbfb525e6efb32d0659889faedddb3aa11f17259f",
+      "function": "compute_app_analytics_contracts",
+      "case_count": 7,
+      "tolerance": {
+        "kind": "exact"
+      }
+    },
+    "theil_sen_trend.json": {
+      "sha256": "7ba7e4c88f03870903146738b1c82082902bf0b5e10d97a583ad75943a3c0725",
+      "function": "theil_sen_pct_per_month",
+      "case_count": 7,
+      "tolerance": {
+        "kind": "abs",
+        "abs_tol": 0.0001,
+        "unit": "pct_per_month"
+      }
+    }
+  },
+  "total_cases": 41
+}

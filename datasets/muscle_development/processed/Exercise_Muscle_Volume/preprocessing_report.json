@@ -1,0 +1,128 @@
+{
+  "dataset": "Exercise_Muscle_Volume",
+  "role": "Reference-only",
+  "run_id": "14f63d17-5b9c-448a-b1d5-7d447444b324",
+  "utc": "2026-12-12T04:12:52.061854+00:00",
+  "status": "WARN",
+  "validation": {
+    "run_id": "14f63d17-5b9c-448a-b1d5-7d447444b324",
+    "source": "data/exercises.json",
+    "schema": "data/exercises.schema.json",
+    "status": "PASS",
+    "counts": {
+      "records": 1324,
+      "profiles": 37,
+      "taxonomy": 22,
+      "primary_muscle": 1295,
+      "secondary_muscle": 1245,
+      "volume": 1115,
+      "body_region": 1115,
+      "movement_group": 1115,
+      "volume_profile": 1115
+    },
+    "records_schema_validated": 1324,
+    "invalid_records": 0,
+    "duplicate_ids": 0,
+    "format_checks": [
+      "date-time"
+    ],
+    "categories": {
+      "strength": 1201,
+      "stretch": 69,
+      "cardio": 34,
+      "olympic": 20
+    },
+    "missing_by_field": {
+      "id": 0,
+      "name": 0,
+      "equipment": 0,
+      "category": 0,
+      "instructions": 0,
+      "instruction_steps": 0,
+      "primary_muscle": 29,
+      "secondary_muscle": 79,
+      "body_region": 209,
+      "movement_group": 209,
+      "volume_profile": 209,
+      "volume": 209,
+      "created_at": 0
+    },
+    "staged_outputs_reconciled": [
+      "exercise_master.csv",
+      "exercise_muscle_mapping.csv",
+      "exercise_volume_mapping.csv",
+      "exercise_classification.csv",
+      "volume_profile_registry.csv",
+      "muscle_taxonomy.csv",
+      "exercise_instructions.json",
+      "exercises_canonical.json"
+    ],
+    "raw_integrity": "PASS"
+  },
+  "open_issues": [
+    {
+      "issue_id": "M3-011",
+      "model": "Model 3",
+      "dataset": "Exercise Muscle Volume",
+      "role": "Reference-only",
+      "topic": "Full schema validation",
+      "issue": "Full schema validation: Prior inspection sampled five records only",
+      "evidence_or_gap": "Prior inspection sampled five records only README reports 1,324 exercises, 1,115 with volume data and 37 volume profiles; added as validation checks.",
+      "open_question": "Do all 1,324 records conform to the schema (prior inspection sampled five)?",
+      "safe_handling": "Run complete validation before acceptance",
+      "resolution_gate": "Review full local schema validation and reconciliation reports from preprocess_exercise_muscle_volume.py v0.1.0; execution pending",
+      "status": "open",
+      "resolution": "",
+      "evidence_reference": "doc_dump_Exercise_Muscle_Volume.txt"
+    },
+    {
+      "issue_id": "M3-012",
+      "model": "Model 3",
+      "dataset": "Exercise Muscle Volume",
+      "role": "Reference-only",
+      "topic": "Source version/licence provenance",
+      "issue": "Source version/licence provenance: Registry needs pinned provenance",
+      "evidence_or_gap": "Registry needs pinned provenance Local LICENSE is MIT (copyright smyrdev; original dataset by Hasan Emir Yildirim). Version/commit still not pinned.",
+      "open_question": "Which source version/commit of the dataset was used?",
+      "safe_handling": "Record source URL/version/licence",
+      "resolution_gate": "Pin upstream version or commit against the local source; retain MIT notices in copies or substantial portions",
+      "status": "open",
+      "resolution": "Partial: licence evidenced (MIT); version/commit not pinned.",
+      "evidence_reference": "doc_dump_Exercise_Muscle_Volume.txt (LICENSE, README)"
+    }
+  ],
+  "usage": "Source exercise taxonomy and fractional mapping weights only. No participant measurements, growth estimates, effective-set calculations or prescriptions.",
+  "source_url": "https://github.com/smyrdev/exercises-dataset",
+  "upstream_commit": null,
+  "licence": "MIT. Include the copyright and permission notices in copies or substantial portions. Both original copyright notices are preserved in LICENSE.",
+  "raw_dir": "F:\\Projects\\ShaktiKram_ML\\datasets\\muscle_development\\raw\\Exercise_Muscle_Volume",
+  "inventory": "input_inventory.csv",
+  "script_version": "0.1.0",
+  "script_sha256": "d43940de8865dcc73f90f25eb6be975a43445de0e0b62a03dc84cc76496e4db8",
+  "shared_sha256": "8cdb0fc301e7b2ecfb242c3847c6d166ea83366220a681a0d397b3f6c27159bd",
+  "git": "1b1c30f66db43cf75e8cad86795e3efab6f524b0",
+  "specification": "Exercise Muscle Volume v1.0 / Model 3 handoff v1.1",
+  "python": "3.12.5",
+  "dependencies": {
+    "jsonschema": "4.26.0",
+    "rfc3339-validator": "0.1.4",
+    "referencing": "0.37.0"
+  },
+  "artifacts": {
+    "exercise_classification.csv": "9d8d175eaab071a83ce219de9c2bbadb97a02abaab5c60804e8ea174150063c4",
+    "exercise_instructions.json": "d7dab6302728928c2e1fa6e59b9e3d7e2fb9698239bff268fcd0d3e4955e245a",
+    "exercise_master.csv": "0aab3352e61500e77093d84a8fb8c76a29bd6f579df2ea352cc09baeebef2945",
+    "exercise_muscle_mapping.csv": "e47314e12a5c768806a481e054f2e49c93a627e3840cc6280259b2a4c7c96038",
+    "exercise_validation_report.json": "24062d2841b193575c1fff916b1bb74a9ab1b741bc9c885d711b67fed9557801",
+    "exercise_volume_mapping.csv": "d19e9f8dfad937f594477a10a665d64596f0ea7edcb6a2dbae761dee1133e36d",
+    "exercises.schema.json": "5f5f5aed7529b1c5997f0e01f1df9ad90b986393c9de6f556ec5da22b49e5433",
+    "exercises_canonical.json": "cc4d3c1564b01f7cae390c5d0e3a5a4792c68a924719a7c87972efa9c83595ca",
+    "input_inventory.csv": "d5d4316446a17b269f27f73c280b2a38bebf2ba73714eef2ec70a5f25838310b",
+    "LICENSE": "306eeb6a3b1c1aedb94ea628eb0c4b4d4f312cddfab134df33debbe61cd833f2",
+    "muscle_taxonomy.csv": "418d1384b14f765ddfac6693ed59af628d9b7b5661ea702cf68cae46327a2b77",
+    "schema_manifest.json": "b469c31eb429f97711e6c8e9d07b43b213f828fe6b4bd28cd2f9698b560c04d4",
+    "transformation_log.csv": "22a5937e792d9123a87102e0f40811b4ac23c3354250215fc06c92cc8877a52d",
+    "validation_issues.csv": "803cd90ab581c267ebdb7c49b7ff86b47dee7a9163692c123c1f57cede0738e6",
+    "volume_profile_registry.csv": "fd1b89d90e7b0ba2daa800b0909b293a36aa163988bc6e7ab1c14bb809a7e1ab"
+  }
+}

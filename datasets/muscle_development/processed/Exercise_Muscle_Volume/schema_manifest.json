@@ -1,0 +1,144 @@
+{
+  "output_version": "0.1.0",
+  "source_schema": "exercises.schema.json",
+  "source_schema_sha256": "5f5f5aed7529b1c5997f0e01f1df9ad90b986393c9de6f556ec5da22b49e5433",
+  "source": "data/exercises.json",
+  "index_convention": "Zero-based index in the source JSON array",
+  "units": "volume weights are dimensionless source mappings",
+  "outputs": {
+    "exercise_master.csv": {
+      "columns": [
+        "source_index",
+        "id",
+        "name",
+        "equipment",
+        "category",
+        "created_at"
+      ],
+      "source": "data/exercises.json",
+      "mapping": "Copy named scalars from each exercise",
+      "rows": 1324,
+      "nullable": [],
+      "types": {
+        "source_index": "integer",
+        "id": "string",
+        "name": "string",
+        "equipment": "string",
+        "category": "string",
+        "created_at": "string"
+      }
+    },
+    "exercise_muscle_mapping.csv": {
+      "columns": [
+        "source_index",
+        "id",
+        "role",
+        "position",
+        "muscle"
+      ],
+      "source": "data/exercises.json",
+      "mapping": "role names the source field; position is zero for primary or the secondary array index",
+      "rows": 4048,
+      "nullable": [],
+      "types": {
+        "source_index": "integer",
+        "id": "string",
+        "role": "string",
+        "position": "integer",
+        "muscle": "string"
+      }
+    },
+    "exercise_volume_mapping.csv": {
+      "columns": [
+        "source_index",
+        "id",
+        "volume_profile",
+        "muscle",
+        "weight"
+      ],
+      "source": "data/exercises.json",
+      "mapping": "One row per volume object entry: muscle = key, weight = unchanged value",
+      "rows": 3247,
+      "nullable": [],
+      "types": {
+        "source_index": "integer",
+        "id": "string",
+        "volume_profile": "string",
+        "muscle": "string",
+        "weight": "number"
+      }
+    },
+    "exercise_classification.csv": {
+      "columns": [
+        "source_index",
+        "id",
+        "body_region",
+        "movement_group",
+        "volume_profile"
+      ],
+      "source": "data/exercises.json",
+      "mapping": "Copy hierarchy fields for each exercise declaring volume",
+      "rows": 1115,
+      "nullable": [],
+      "types": {
+        "source_index": "integer",
+        "id": "string",
+        "body_region": "string",
+        "movement_group": "string",
+        "volume_profile": "string"
+      }
+    },
+    "volume_profile_registry.csv": {
+      "columns": [
+        "source_index",
+        "id",
+        "body_region",
+        "movement_group",
+        "volume_profile",
+        "volume_json"
+      ],
+      "source": "data/exercises.json",
+      "mapping": "First source occurrence per profile; copy its verified hierarchy and volume object",
+      "rows": 37,
+      "nullable": [],
+      "types": {
+        "source_index": "integer",
+        "id": "string",
+        "body_region": "string",
+        "movement_group": "string",
+        "volume_profile": "string",
+        "volume_json": "JSON object"
+      }
+    },
+    "muscle_taxonomy.csv": {
+      "columns": [
+        "source_index",
+        "muscle"
+      ],
+      "source": "data/exercises.schema.json",
+      "mapping": "Index and value in #/$defs/muscleGroup/enum",
+      "rows": 22,
+      "nullable": [],
+      "types": {
+        "source_index": "integer",
+        "muscle": "string"
+      }
+    },
+    "exercise_instructions.json": {
+      "rows": 1324,
+      "source_index": "array index",
+      "source_fields": [
+        "id",
+        "instructions",
+        "instruction_steps"
+      ],
+      "types_from": "exercises.schema.json"
+    },
+    "exercises_canonical.json": {
+      "rows": 1324,
+      "source": "data/exercises.json",
+      "schema": "exercises.schema.json",
+      "mapping": "identity, including optional field absence"
+    }
+  }
+}

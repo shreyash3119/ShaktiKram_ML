@@ -1,0 +1,166 @@
+{
+  "dataset": "Exercise_Muscle_Volume",
+  "run_id": "aa93938d-ad2c-413d-a66b-6bc5732f28a2",
+  "source_run_id": "14f63d17-5b9c-448a-b1d5-7d447444b324",
+  "version": "0.1.1",
+  "specification": "Model3_Exercise_Catalogue_Phase_D_v1.0.md",
+  "specification_version": "1.0",
+  "utc": "2026-12-15T17:23:45.624327+00:00",
+  "processed_dir": "F:\\Projects\\ShaktiKram_ML\\datasets\\muscle_development\\processed\\Exercise_Muscle_Volume",
+  "licence": "MIT (copyright smyrdev; original dataset by Hasan Emir Yildirim)",
+  "inputs_sha256_before_and_after": {
+    "F:\\Projects\\ShaktiKram_ML\\datasets\\muscle_development\\processed\\Exercise_Muscle_Volume\\exercise_master.csv": "0aab3352e61500e77093d84a8fb8c76a29bd6f579df2ea352cc09baeebef2945",
+    "F:\\Projects\\ShaktiKram_ML\\datasets\\muscle_development\\processed\\Exercise_Muscle_Volume\\exercise_classification.csv": "9d8d175eaab071a83ce219de9c2bbadb97a02abaab5c60804e8ea174150063c4",
+    "F:\\Projects\\ShaktiKram_ML\\datasets\\muscle_development\\processed\\Exercise_Muscle_Volume\\exercise_volume_mapping.csv": "d19e9f8dfad937f594477a10a665d64596f0ea7edcb6a2dbae761dee1133e36d",
+    "F:\\Projects\\ShaktiKram_ML\\datasets\\muscle_development\\processed\\Exercise_Muscle_Volume\\volume_profile_registry.csv": "fd1b89d90e7b0ba2daa800b0909b293a36aa163988bc6e7ab1c14bb809a7e1ab",
+    "F:\\Projects\\ShaktiKram_ML\\datasets\\muscle_development\\processed\\Exercise_Muscle_Volume\\muscle_taxonomy.csv": "418d1384b14f765ddfac6693ed59af628d9b7b5661ea702cf68cae46327a2b77",
+    "F:\\Projects\\ShaktiKram_ML\\datasets\\muscle_development\\processed\\Exercise_Muscle_Volume\\LICENSE": "306eeb6a3b1c1aedb94ea628eb0c4b4d4f312cddfab134df33debbe61cd833f2",
+    "F:\\Projects\\ShaktiKram_ML\\docs\\feature_engineering_specifications\\Model_3_Muscle_Development\\Model3_Exercise_Catalogue_Phase_D_v1.0.md": "f4ec0647665c67480cb0e101d42492f9365668ee007387320b26d3cf9b310bfa",
+    "F:\\Projects\\ShaktiKram_ML\\docs\\preprocessing_specifications\\Model_3_Muscle_Development\\model3_open_issues_v1.1.csv": "74539e4ada9aade5fe77f6a1c0d4f1bc0c793a1796d250fe4d7411940bc837ec",
+    "F:\\Projects\\ShaktiKram_ML\\scripts\\feature_engineering\\model3_common.py": "742569f9ce737485d967704054a244955cab69e86590a3ddd51a252b7ee312c4",
+    "F:\\Projects\\ShaktiKram_ML\\scripts\\feature_engineering\\engineer_exercise_catalogue.py": "13c973444c9463f41d2b30a12601df0e59f5ce36607ff5bdf06262e029e3e354"
+  },
+  "counts": {
+    "total_exercises": 1324,
+    "mapped_exercises": 1115,
+    "unmapped_exercises": 209,
+    "volume_profiles": 37,
+    "source_muscles": 22,
+    "involvement_links": 3247
+  },
+  "outputs": {
+    "catalogue_exercises.csv": {
+      "columns": [
+        "catalogue_exercise_id",
+        "source_index",
+        "name",
+        "equipment",
+        "category",
+        "body_region",
+        "movement_group",
+        "volume_profile",
+        "has_volume_mapping",
+        "direct_muscle_count",
+        "indirect_muscle_count",
+        "unmapped_volume_reason"
+      ],
+      "rows": 1324,
+      "sha256": "4fb987f782b8c0ab8929a7a5994fbe5265c77c114d4474efec3fb00e10b3c3ef"
+    },
+    "catalogue_muscle_involvement.csv": {
+      "columns": [
+        "catalogue_exercise_id",
+        "source_index",
+        "source_muscle_id",
+        "source_muscle",
+        "involvement_role",
+        "source_weight",
+        "weight_provenance",
+        "volume_profile"
+      ],
+      "rows": 3247,
+      "sha256": "a9c3575913e34979f786b24248ca90dd70d5966e8b740699c670203cb9735345"
+    },
+    "provisional_region_taxonomy.csv": {
+      "columns": [
+        "source_muscle_id",
+        "source_muscle",
+        "provisional_app_region_id",
+        "used_in_volume_profiles",
+        "contract_status"
+      ],
+      "rows": 22,
+      "sha256": "ab5b0f039ced4d89db783e585609fb8300de5db3c17157f649647a063275aa67"
+    },
+    "mapping_override_schema.csv": {
+      "columns": [
+        "override_id",
+        "mapping_version",
+        "app_exercise_id",
+        "catalogue_exercise_id",
+        "app_region_id",
+        "involvement_role",
+        "override_source",
+        "author",
+        "effective_from_utc",
+        "reason"
+      ],
+      "rows": 0,
+      "sha256": "f5a28c135d4086d19b493cda1f5aad729fb759b5f435e2b5a25ed8daad49623e"
+    },
+    "coverage_eligibility.csv": {
+      "columns": [
+        "metric",
+        "count",
+        "scope_note"
+      ],
+      "rows": 6,
+      "sha256": "0bb74efc51d923d3172ad8628d2c77960acdad584e34b06322b5b49b3a8122e2"
+    },
+    "lineage.csv": {
+      "columns": [
+        "catalogue_exercise_id",
+        "source_run_id",
+        "master_file",
+        "master_row",
+        "volume_link_count",
+        "disposition"
+      ],
+      "rows": 1324,
+      "sha256": "b22b3893620d5374a221b2528a8aae3a619aac1d11e585bd2b58f14c02d78f35"
+    },
+    "feature_definitions.csv": {
+      "columns": [
+        "feature_id",
+        "group",
+        "grain",
+        "unit",
+        "formula_or_rule",
+        "status",
+        "restriction_note"
+      ],
+      "rows": 4,
+      "sha256": "f1bfdaf871530203d15c98abb60b5fb616be1c7dff9fe3a639e29146b7abbd98"
+    },
+    "validation_results.csv": {
+      "columns": [
+        "run_id",
+        "check_id",
+        "description",
+        "expected",
+        "actual",
+        "status"
+      ],
+      "rows": 16,
+      "sha256": "4bb0c8475efe8c5e6cd59d2cfbcb4683d28bf532c14aaa69bec3577c6e07c36f"
+    },
+    "unresolved_issues.csv": {
+      "columns": [
+        "issue_id",
+        "status",
+        "disposition",
+        "evidence_reference"
+      ],
+      "rows": 5,
+      "sha256": "bd3fbe256ad6d909a8cf5450d01dbcda9521d416767f54fe40ebf3db22a8ab0d"
+    },
+    "transformation_log.csv": {
+      "columns": [
+        "run_id",
+        "output_table",
+        "operation",
+        "rows_out"
+      ],
+      "rows": 9,
+      "sha256": "e7a5dcd90adebeb8534298a8ea12758ce77ec39a416217834355c7ad1630b519"
+    }
+  },
+  "validation_passed": 16,
+  "status": "PASS with documented restrictions (provisional region contract; M3-012/013 retained)",
+  "restrictions": [
+    "Source weights 1.0 (direct) and 0.5 (indirect) are metadata only, not fractional-set or hypertrophy coefficients.",
+    "provisional_region_taxonomy.csv is an unverified contract pending Flutter/Supabase taxonomy inspection.",
+    "M3-012 upstream commit unpinned; MIT notice preserved.",
+    "M3-013 Pelland absent; M03 disabled and M16 blocked."
+  ]
+}

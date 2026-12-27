@@ -1,0 +1,1070 @@
+{
+  "schema_version": "skx_method_registry_v1.1",
+  "generated_at_utc": "2026-12-23T10:32:02.058673+00:00",
+  "contract_authority": "ShaktiKram_Phase_F_Architecture_Reconciliation_v1.0.md#Section-12",
+  "supersedes_version": "1.0 (additive outputs only; zero breaking changes to v1.0 IDs/enums/schema)",
+  "unified_envelope_axes": {
+    "availability_status": [
+      "available",
+      "limited",
+      "insufficient",
+      "abstained",
+      "disabled",
+      "unavailable"
+    ],
+    "output_class": [
+      "measured",
+      "deterministic_calc",
+      "statistical_baseline",
+      "formula_estimate",
+      "rule_observation",
+      "research_prediction"
+    ],
+    "scientific_eligibility": [
+      "personal_deterministic",
+      "personal_provisional_restricted",
+      "personal_baseline",
+      "descriptive_only",
+      "research_only"
+    ],
+    "deployment_flags": [
+      "implemented",
+      "eligible",
+      "licence_ok",
+      "active"
+    ]
+  },
+  "outputs": [
+    {
+      "model_id": "m1",
+      "output_id": "f01_e1rm_kg",
+      "method_id": "explicit_e1rm_formula",
+      "method_version": "1.0.0",
+      "config_id": "m1_f01_e1rm_kg_cfg",
+      "config_version": "1.0.0",
+      "output_class": "deterministic_calc",
+      "scientific_eligibility": "personal_deterministic",
+      "allowed_availability_states": [
+        "available",
+        "limited",
+        "abstained",
+        "unavailable"
+      ],
+      "inputs": {
+        "required": [
+          "weight_kg>0",
+          "reps>=1",
+          "formula_id in {epley,brzycki,lombardi,mayhew}",
+          "exercise_type confirmed"
+        ],
+        "optional": [
+          "is_warmup"
+        ],
+        "units": {
+          "weight_kg": "kg",
+          "reps": "count"
+        },
+        "display_default": "epley (display only)"
+      },
+      "sufficiency_and_freshness": "Per working set; warm-ups excluded; sequential set_order (warmup before working)",
+      "formula_validity": "brzycki undefined for reps >= 37; reps > 10 retained with f01_low_conf=True; NO 12-rep cap",
+      "reason_codes": [
+        "REPS_EXCEED_PROVISIONAL_CAP",
+        "BRZYCKI_UNDEFINED_GE_37",
+        "WARMUP_EXCLUDED",
+        "UNKNOWN_EXERCISE_TYPE",
+        "INVALID_WEIGHT_OR_REPS"
+      ],
+      "evidence_tier": null,
+      "recommendation_eligible": false,
+      "restriction_codes": [
+        "NO_AUTHORITATIVE_DEFAULT_FORMULA",
+        "NO_12_REP_CAP",
+        "LEGACY_TYPE_UNVERIFIED"
+      ],
+      "disclosure_ids": [
+        "DIS_M1_DISPLAY_DEFAULT",
+        "DIS_M1_LOW_CONF_GT10",
+        "DIS_M1_FORMULA_SPREAD"
+      ],
+      "uncertainty": {
+        "type": "formula_spread",
+        "validated_uncertainty": false
+      },
+      "deployment_flags": {
+        "implemented": false,
+        "eligible": true,
+        "licence_ok": true,
+        "active": false
+      },
+      "gate_ids": [
+        "D-F07_TYPE_CONFIRM"
+      ]
+    },
+    {
+      "model_id": "m1",
+      "output_id": "f02_session_best_e1rm_kg",
+      "method_id": "session_max_e1rm",
+      "method_version": "1.0.0",
+      "config_id": "m1_f02_session_best_e1rm_kg_cfg",
+      "config_version": "1.0.0",
+      "output_class": "deterministic_calc",
+      "scientific_eligibility": "personal_deterministic",
+      "allowed_availability_states": [
+        "available",
+        "limited",
+        "abstained"
+      ],
+      "inputs": {
+        "required": [
+          "f01_e1rm_kg over working sets"
+        ],
+        "units": {
+          "output": "kg"
+        }
+      },
+      "sufficiency_and_freshness": "max(F01) per (session_id, exercise_id, equipment_type); warm-ups excluded",
+      "formula_validity": "Propagates f02_low_conf when session best comes from reps > 10",
+      "reason_codes": [
+        "WARMUP_EXCLUDED",
+        "NO_WORKING_SETS",
+        "REPS_EXCEED_PROVISIONAL_CAP"
+      ],
+      "evidence_tier": null,
+      "recommendation_eligible": false,
+      "restriction_codes": [
+        "EQUIPMENT_ISOLATED",
+        "NO_CROSS_SESSION_MERGE_SAME_DATE"
+      ],
+      "disclosure_ids": [
+        "DIS_M1_LOW_CONF_GT10"
+      ],
+      "uncertainty": {
+        "type": "formula_spread",
+        "validated_uncertainty": false
+      },
+      "deployment_flags": {
+        "implemented": false,
+        "eligible": true,
+        "licence_ok": true,
+        "active": false
+      },
+      "gate_ids": [
+        "D-F07_TYPE_CONFIRM"
+      ]
+    },
+    {
+      "model_id": "m1",
+      "output_id": "f03_f05_f06_f10_personal_records",
+      "method_id": "causal_pr_and_rolling_best",
+      "method_version": "1.0.0",
+      "config_id": "m1_f03_f05_f06_f10_personal_records_cfg",
+      "config_version": "1.0.0",
+      "output_class": "deterministic_calc",
+      "scientific_eligibility": "personal_deterministic",
+      "allowed_availability_states": [
+        "available",
+        "abstained"
+      ],
+      "inputs": {
+        "required": [
+          "ordered f02_session_best_e1rm_kg",
+          "working sets"
+        ],
+        "units": {
+          "kg_outputs": "kg",
+          "pct_gain": "pct",
+          "days": "days"
+        }
+      },
+      "sufficiency_and_freshness": "Strictly causal prior best (<t); F03 cumulative/28d/90d max; F05=f03_rolling_90d_kg; F06 rep_pr_flag & max_reps_ge_80pct; F10 e1rm PR flags/8w/12w counts",
+      "formula_validity": "Cold start has prior_best_kg=null and pr_flag=false; stored server PR rows remain unchanged",
+      "reason_codes": [
+        "COLD_START_NO_PRIOR_BEST"
+      ],
+      "evidence_tier": null,
+      "recommendation_eligible": false,
+      "restriction_codes": [
+        "EQUIPMENT_ISOLATED",
+        "DO_NOT_MUTATE_STORED_PRS"
+      ],
+      "disclosure_ids": [],
+      "uncertainty": {
+        "type": "none"
+      },
+      "deployment_flags": {
+        "implemented": false,
+        "eligible": true,
+        "licence_ok": true,
+        "active": false
+      },
+      "gate_ids": [
+        "D-F07_TYPE_CONFIRM"
+      ]
+    },
+    {
+      "model_id": "m1",
+      "output_id": "f04_rel_strength",
+      "method_id": "strength_to_body_mass",
+      "method_version": "1.0.0",
+      "config_id": "m1_f04_rel_strength_cfg",
+      "config_version": "1.0.0",
+      "output_class": "deterministic_calc",
+      "scientific_eligibility": "personal_deterministic",
+      "allowed_availability_states": [
+        "available",
+        "abstained"
+      ],
+      "inputs": {
+        "required": [
+          "f02_session_best_e1rm_kg>0",
+          "body_mass_kg>0"
+        ],
+        "units": {
+          "body_mass_kg": "kg",
+          "output": "kg/kg"
+        }
+      },
+      "sufficiency_and_freshness": "Latest causal body_mass_kg <= session_date; scale weight only",
+      "formula_validity": "Strictly positive finite denominator",
+      "reason_codes": [
+        "MISSING_BODY_MASS",
+        "INVALID_DENOMINATOR"
+      ],
+      "evidence_tier": null,
+      "recommendation_eligible": false,
+      "restriction_codes": [
+        "SCALE_WEIGHT_ONLY"
+      ],
+      "disclosure_ids": [],
+      "uncertainty": {
+        "type": "none"
+      },
+      "deployment_flags": {
+        "implemented": false,
+        "eligible": true,
+        "licence_ok": true,
+        "active": false
+      },
+      "gate_ids": [
+        "D-F07_TYPE_CONFIRM"
+      ]
+    },
+    {
+      "model_id": "m1",
+      "output_id": "f07_session_volume_load_kg",
+      "method_id": "sum_working_weight_x_reps",
+      "method_version": "1.0.0",
+      "config_id": "m1_f07_session_volume_load_kg_cfg",
+      "config_version": "1.0.0",
+      "output_class": "deterministic_calc",
+      "scientific_eligibility": "personal_deterministic",
+      "allowed_availability_states": [
+        "available",
+        "limited",
+        "abstained"
+      ],
+      "inputs": {
+        "required": [
+          "working sets with weight_kg>0, reps>=1"
+        ],
+        "units": {
+          "output": "kg*reps"
+        }
+      },
+      "sufficiency_and_freshness": "Per (session_id, exercise_id, equipment_type); warm-ups & zero-weight BW excluded",
+      "formula_validity": "External load only; no assumed body mass",
+      "reason_codes": [
+        "WARMUP_EXCLUDED",
+        "ZERO_WEIGHT_BODYWEIGHT"
+      ],
+      "evidence_tier": null,
+      "recommendation_eligible": false,
+      "restriction_codes": [
+        "NO_HARD_SETS"
+      ],
+      "disclosure_ids": [],
+      "uncertainty": {
+        "type": "none"
+      },
+      "deployment_flags": {
+        "implemented": false,
+        "eligible": true,
+        "licence_ok": true,
+        "active": false
+      },
+      "gate_ids": [
+        "D-F07_TYPE_CONFIRM"
+      ]
+    },
+    {
+      "model_id": "m1",
+      "output_id": "f08_relative_intensity",
+      "method_id": "weight_over_prior_best",
+      "method_version": "1.0.0",
+      "config_id": "m1_f08_relative_intensity_cfg",
+      "config_version": "1.0.0",
+      "output_class": "deterministic_calc",
+      "scientific_eligibility": "personal_deterministic",
+      "allowed_availability_states": [
+        "available",
+        "abstained"
+      ],
+      "inputs": {
+        "required": [
+          "weight_kg>0",
+          "f03_prior_best_kg>0 (<t)"
+        ],
+        "units": {
+          "ratio": "kg/kg",
+          "shares": "fraction_0_1"
+        }
+      },
+      "sufficiency_and_freshness": "f08_rel_intensity, mean/max, and shares (<60, 60-75, 75-85, >=85%)",
+      "formula_validity": "Null on cold start (no prior_best_kg < t)",
+      "reason_codes": [
+        "COLD_START_NO_PRIOR_BEST"
+      ],
+      "evidence_tier": null,
+      "recommendation_eligible": false,
+      "restriction_codes": [
+        "NO_RIR_ADJUSTED_E1RM"
+      ],
+      "disclosure_ids": [],
+      "uncertainty": {
+        "type": "none"
+      },
+      "deployment_flags": {
+        "implemented": false,
+        "eligible": true,
+        "licence_ok": true,
+        "active": false
+      },
+      "gate_ids": [
+        "D-F07_TYPE_CONFIRM"
+      ]
+    },
+    {
+      "model_id": "m1",
+      "output_id": "f09_exposure_frequency",
+      "method_id": "session_exposure_counts",
+      "method_version": "1.0.0",
+      "config_id": "m1_f09_exposure_frequency_cfg",
+      "config_version": "1.0.0",
+      "output_class": "deterministic_calc",
+      "scientific_eligibility": "personal_deterministic",
+      "allowed_availability_states": [
+        "available",
+        "insufficient"
+      ],
+      "inputs": {
+        "required": [
+          "session_id",
+          "session_date",
+          "exercise_id",
+          "equipment_type"
+        ],
+        "units": {
+          "counts": "sessions",
+          "days": "days"
+        }
+      },
+      "sufficiency_and_freshness": "f09_exposures_7d, f09_exposures_28d, f09_days_since_last_exposure (keyed by session_id)",
+      "formula_validity": "Gaps are not inferred as confirmed rest",
+      "reason_codes": [
+        "COLD_START_NO_PRIOR_EXPOSURE"
+      ],
+      "evidence_tier": null,
+      "recommendation_eligible": false,
+      "restriction_codes": [
+        "EQUIPMENT_ISOLATED",
+        "GAP_NOT_CONFIRMED_REST"
+      ],
+      "disclosure_ids": [],
+      "uncertainty": {
+        "type": "none"
+      },
+      "deployment_flags": {
+        "implemented": false,
+        "eligible": true,
+        "licence_ok": true,
+        "active": false
+      },
+      "gate_ids": [
+        "D-F07_TYPE_CONFIRM"
+      ]
+    },
+    {
+      "model_id": "m1",
+      "output_id": "f07_volume_f08_intensity_f09_freq",
+      "method_id": "deterministic_session_aggregates",
+      "method_version": "1.0.0",
+      "config_id": "m1_f07_volume_f08_intensity_f09_freq_cfg",
+      "config_version": "1.0.0",
+      "output_class": "deterministic_calc",
+      "scientific_eligibility": "personal_deterministic",
+      "allowed_availability_states": [
+        "available",
+        "limited",
+        "abstained"
+      ],
+      "inputs": {
+        "required": [
+          "session_id",
+          "exercise_id",
+          "equipment_type",
+          "session_date",
+          "set_order",
+          "is_warmup",
+          "weight_kg",
+          "reps"
+        ],
+        "grouped_alias_for": [
+          "f07_session_volume_load_kg",
+          "f08_relative_intensity",
+          "f09_exposure_frequency"
+        ]
+      },
+      "sufficiency_and_freshness": "Grouped v1.0 alias retained for backward compatibility; prefer explicit f07/f08/f09 IDs",
+      "formula_validity": "Warm-ups excluded; bodyweight zero-weight excluded from kg volume",
+      "reason_codes": [
+        "WARMUP_EXCLUDED",
+        "ZERO_WEIGHT_BODYWEIGHT",
+        "UNKNOWN_EXERCISE_TYPE"
+      ],
+      "evidence_tier": null,
+      "recommendation_eligible": false,
+      "restriction_codes": [
+        "NO_HARD_SETS",
+        "NO_RIR_ADJUSTED_E1RM"
+      ],
+      "disclosure_ids": [],
+      "uncertainty": {
+        "type": "none"
+      },
+      "deployment_flags": {
+        "implemented": false,
+        "eligible": true,
+        "licence_ok": true,
+        "active": false
+      },
+      "gate_ids": [
+        "D-F07_TYPE_CONFIRM"
+      ]
+    },
+    {
+      "model_id": "m1",
+      "output_id": "f11_theil_sen_trend",
+      "method_id": "theil_sen_pct_per_month",
+      "method_version": "1.0.0",
+      "config_id": "m1_f11_theil_sen_trend_cfg",
+      "config_version": "1.0.0",
+      "output_class": "deterministic_calc",
+      "scientific_eligibility": "personal_deterministic",
+      "allowed_availability_states": [
+        "available",
+        "limited",
+        "insufficient"
+      ],
+      "inputs": {
+        "required": [
+          "ordered (session_date, session_best_e1rm_kg)"
+        ]
+      },
+      "sufficiency_and_freshness": "min_sessions=4, min_span_days=21, window_days=90",
+      "formula_validity": "Median value > 0; pairwise dt_days > 0",
+      "reason_codes": [
+        "INSUFFICIENT_SESSIONS",
+        "INSUFFICIENT_SPAN_DAYS"
+      ],
+      "evidence_tier": null,
+      "recommendation_eligible": false,
+      "restriction_codes": [
+        "NO_PLATEAU_LABEL",
+        "NO_GYM_FORECAST"
+      ],
+      "disclosure_ids": [],
+      "uncertainty": {
+        "type": "none"
+      },
+      "deployment_flags": {
+        "implemented": false,
+        "eligible": true,
+        "licence_ok": true,
+        "active": false
+      },
+      "gate_ids": [
+        "D-F07_TYPE_CONFIRM"
+      ]
+    },
+    {
+      "model_id": "m1",
+      "output_id": "f14_plateau_and_o3_hgbt",
+      "method_id": "disabled_and_research_only",
+      "method_version": "1.0.0",
+      "config_id": "m1_f14_plateau_and_o3_hgbt_cfg",
+      "config_version": "1.0.0",
+      "output_class": "research_prediction",
+      "scientific_eligibility": "research_only",
+      "allowed_availability_states": [
+        "disabled"
+      ],
+      "inputs": {
+        "required": []
+      },
+      "sufficiency_and_freshness": "N/A",
+      "formula_validity": "Excluded from personal app",
+      "reason_codes": [
+        "DISABLED_FEATURE",
+        "RESEARCH_ONLY_NOT_APP_ELIGIBLE"
+      ],
+      "evidence_tier": null,
+      "recommendation_eligible": false,
+      "restriction_codes": [
+        "COMPETITION_ONLY_NO_GYM_FORECAST",
+        "NO_PLATEAU_DETECTION"
+      ],
+      "disclosure_ids": [],
+      "uncertainty": {
+        "type": "none"
+      },
+      "deployment_flags": {
+        "implemented": false,
+        "eligible": false,
+        "licence_ok": false,
+        "active": false
+      },
+      "gate_ids": [
+        "DM1-12",
+        "M1-014",
+        "M1-002"
+      ]
+    },
+    {
+      "model_id": "m2",
+      "output_id": "checkin_descriptive_summary",
+      "method_id": "native_1_5_log_summary",
+      "method_version": "1.0.0",
+      "config_id": "m2_checkin_descriptive_summary_cfg",
+      "config_version": "1.0.0",
+      "output_class": "measured",
+      "scientific_eligibility": "descriptive_only",
+      "allowed_availability_states": [
+        "available",
+        "limited",
+        "insufficient"
+      ],
+      "inputs": {
+        "required": [
+          "local_date"
+        ],
+        "optional": [
+          "energy",
+          "sleep_quality",
+          "soreness",
+          "fatigue",
+          "motivation",
+          "stress",
+          "pain_flag",
+          "occurred_at",
+          "tz_offset_minutes"
+        ],
+        "units": {
+          "scores": "1..5_int"
+        }
+      },
+      "sufficiency_and_freshness": "No minimum history for single-day log summary; historical rows keep occurred_at=null",
+      "formula_validity": "energy/sleep_quality/motivation higher=better; soreness/fatigue/stress higher=worse",
+      "reason_codes": [
+        "HISTORICAL_DAY_RESOLUTION_ONLY",
+        "MISSING_CHECKIN"
+      ],
+      "evidence_tier": null,
+      "recommendation_eligible": false,
+      "restriction_codes": [
+        "NO_READINESS_SCORE",
+        "NO_DELOAD_SIGNAL",
+        "NO_CROSSWALK_TO_EXTERNAL_SCALES"
+      ],
+      "disclosure_ids": [
+        "DIS_M2_DESCRIPTIVE_ONLY"
+      ],
+      "uncertainty": {
+        "type": "none"
+      },
+      "deployment_flags": {
+        "implemented": false,
+        "eligible": true,
+        "licence_ok": true,
+        "active": false
+      },
+      "gate_ids": []
+    },
+    {
+      "model_id": "m2",
+      "output_id": "b1_b2_recovery_baselines",
+      "method_id": "s0_abstain_stub",
+      "method_version": "1.0.0",
+      "config_id": "m2_b1_b2_recovery_baselines_cfg",
+      "config_version": "1.0.0",
+      "output_class": "statistical_baseline",
+      "scientific_eligibility": "personal_baseline",
+      "allowed_availability_states": [
+        "disabled",
+        "abstained"
+      ],
+      "inputs": {
+        "required": [
+          "compatible_external_scale_history"
+        ],
+        "optional": []
+      },
+      "sufficiency_and_freshness": "Frozen ref: b2_min_logged_outcomes=3, window_grid=[7,14,28], staleness=7d",
+      "formula_validity": "No current app check-in field is eligible; S1/S2 inactive; S3 disabled",
+      "reason_codes": [
+        "NO_ELIGIBLE_APP_CHECKIN_FIELD",
+        "S0_INSUFFICIENT_HISTORY",
+        "QUESTIONNAIRE_INCOMPATIBLE"
+      ],
+      "evidence_tier": null,
+      "recommendation_eligible": false,
+      "restriction_codes": [
+        "NO_CROSSWALK",
+        "S1_INACTIVE",
+        "S2_INACTIVE",
+        "S3_DISABLED"
+      ],
+      "disclosure_ids": [
+        "DIS_M2_DESCRIPTIVE_ONLY"
+      ],
+      "uncertainty": {
+        "type": "conformal_outward_rounded_int_ref_only",
+        "guarantee": false
+      },
+      "deployment_flags": {
+        "implemented": false,
+        "eligible": false,
+        "licence_ok": false,
+        "active": false
+      },
+      "gate_ids": [
+        "D-E14",
+        "M2-PMD-003",
+        "D-F09_FUTURE_REDESIGN"
+      ]
+    },
+    {
+      "model_id": "m3",
+      "output_id": "m01_direct_m02_indirect_exposure",
+      "method_id": "separate_role_working_set_counts",
+      "method_version": "0.1.0",
+      "config_id": "m3_m01_direct_m02_indirect_exposure_cfg",
+      "config_version": "1.0.0",
+      "output_class": "deterministic_calc",
+      "scientific_eligibility": "personal_deterministic",
+      "allowed_availability_states": [
+        "available",
+        "limited",
+        "insufficient",
+        "abstained"
+      ],
+      "inputs": {
+        "required": [
+          "set_id",
+          "session_id",
+          "session_date",
+          "exercise_id",
+          "is_warmup",
+          "mapping"
+        ],
+        "optional": [
+          "recorded_at_utc"
+        ]
+      },
+      "sufficiency_and_freshness": "Separate direct (M01) & indirect (M02); reg_mapped/(reg_mapped+glob_unmapped); min_cls=0.95, min_map=0.90 [ENG]",
+      "formula_validity": "Warm-ups excluded; partial known exposure retained; adductors exposure_only (no map shape); groupSets quarantined",
+      "reason_codes": [
+        "PARTIAL_MAPPING",
+        "UNMAPPED_EXERCISE",
+        "CLASSIFICATION_BELOW_95PCT",
+        "MAPPING_BELOW_90PCT",
+        "NO_BODY_MAP_SHAPE"
+      ],
+      "evidence_tier": null,
+      "recommendation_eligible": false,
+      "restriction_codes": [
+        "NO_DIRECT_INDIRECT_BLEND",
+        "GROUPSETS_QUARANTINED",
+        "M03_DISABLED"
+      ],
+      "disclosure_ids": [
+        "DIS_M3_ADDUCTORS_NO_SHAPE"
+      ],
+      "uncertainty": {
+        "type": "none"
+      },
+      "deployment_flags": {
+        "implemented": false,
+        "eligible": false,
+        "licence_ok": true,
+        "active": false
+      },
+      "gate_ids": [
+        "D-F06_SEMANTIC_AUDIT",
+        "M3-012"
+      ]
+    },
+    {
+      "model_id": "m3",
+      "output_id": "m05_m06_frequency_diversity",
+      "method_id": "weekly_frequency_and_diversity",
+      "method_version": "0.1.0",
+      "config_id": "m3_m05_m06_frequency_diversity_cfg",
+      "config_version": "1.0.0",
+      "output_class": "deterministic_calc",
+      "scientific_eligibility": "personal_deterministic",
+      "allowed_availability_states": [
+        "available",
+        "limited",
+        "insufficient",
+        "abstained"
+      ],
+      "inputs": {
+        "required": [
+          "m01_m02_working_set_history"
+        ]
+      },
+      "sufficiency_and_freshness": "m05_direct_frequency, m05_any_frequency, m06_distinct_direct_exercises, m06_distinct_indirect_exercises",
+      "formula_validity": "Warm-ups excluded; respects adductors exposure_only",
+      "reason_codes": [
+        "PARTIAL_MAPPING",
+        "UNMAPPED_EXERCISE"
+      ],
+      "evidence_tier": null,
+      "recommendation_eligible": false,
+      "restriction_codes": [
+        "NO_DIRECT_INDIRECT_BLEND",
+        "GROUPSETS_QUARANTINED"
+      ],
+      "disclosure_ids": [
+        "DIS_M3_ADDUCTORS_NO_SHAPE"
+      ],
+      "uncertainty": {
+        "type": "none"
+      },
+      "deployment_flags": {
+        "implemented": false,
+        "eligible": false,
+        "licence_ok": true,
+        "active": false
+      },
+      "gate_ids": [
+        "D-F06_SEMANTIC_AUDIT",
+        "M3-012"
+      ]
+    },
+    {
+      "model_id": "m3",
+      "output_id": "m07_m08_delta_consistency",
+      "method_id": "volume_delta_and_consistency",
+      "method_version": "0.1.0",
+      "config_id": "m3_m07_m08_delta_consistency_cfg",
+      "config_version": "1.0.0",
+      "output_class": "deterministic_calc",
+      "scientific_eligibility": "personal_deterministic",
+      "allowed_availability_states": [
+        "available",
+        "limited",
+        "insufficient",
+        "abstained"
+      ],
+      "inputs": {
+        "required": [
+          "m01_direct_weekly_history"
+        ],
+        "optional": [
+          "targets_4w_div_4"
+        ]
+      },
+      "sufficiency_and_freshness": "M07 requires 8w history (recent 4w vs prev 4w); M08 requires >=2w + weekly target (4w / 4.0)",
+      "formula_validity": "Missing target disables M08 only (M07 unaffected)",
+      "reason_codes": [
+        "INSUFFICIENT_HISTORY_8W",
+        "INSUFFICIENT_HISTORY_2W",
+        "MISSING_USER_TARGET"
+      ],
+      "evidence_tier": null,
+      "recommendation_eligible": false,
+      "restriction_codes": [
+        "NO_AUTO_PRESCRIPTION",
+        "NO_HYPERTROPHY_PREDICTION"
+      ],
+      "disclosure_ids": [],
+      "uncertainty": {
+        "type": "none"
+      },
+      "deployment_flags": {
+        "implemented": false,
+        "eligible": false,
+        "licence_ok": true,
+        "active": false
+      },
+      "gate_ids": [
+        "D-F06_SEMANTIC_AUDIT",
+        "M3-012"
+      ]
+    },
+    {
+      "model_id": "m3",
+      "output_id": "m13_m14_context_sufficiency",
+      "method_id": "interruption_and_sufficiency_gates",
+      "method_version": "0.1.0",
+      "config_id": "m3_m13_m14_context_sufficiency_cfg",
+      "config_version": "1.0.0",
+      "output_class": "deterministic_calc",
+      "scientific_eligibility": "descriptive_only",
+      "allowed_availability_states": [
+        "available",
+        "limited",
+        "insufficient",
+        "abstained"
+      ],
+      "inputs": {
+        "required": [
+          "workout_sets"
+        ],
+        "optional": [
+          "injuries",
+          "breaks_empty_region_global",
+          "schedule_entries"
+        ]
+      },
+      "sufficiency_and_freshness": "M13: active_injury_flag, break_weeks_8w, unlogged_gap_days, return_ramp_ratio; M14: min_cls=0.95, min_map=0.90 [ENG]",
+      "formula_validity": "Global break affected_app_region_id==''; unlogged != confirmed rest; unknown injury stays unknown",
+      "reason_codes": [
+        "INJURY_STATUS_UNKNOWN",
+        "BREAK_CONTEXT_ACTIVE",
+        "UNLOGGED_GAP_OBSERVED",
+        "LOW_CLASSIFICATION_COVERAGE",
+        "UNCERTAIN_OR_LOW_MAPPING_COVERAGE"
+      ],
+      "evidence_tier": null,
+      "recommendation_eligible": false,
+      "restriction_codes": [
+        "UNLOGGED_NOT_REST",
+        "UNKNOWN_INJURY_NOT_CLEAR"
+      ],
+      "disclosure_ids": [
+        "DIS_M3_R2_SUPPRESSED"
+      ],
+      "uncertainty": {
+        "type": "none"
+      },
+      "deployment_flags": {
+        "implemented": false,
+        "eligible": false,
+        "licence_ok": true,
+        "active": false
+      },
+      "gate_ids": [
+        "D-F06_SEMANTIC_AUDIT",
+        "M3-012"
+      ]
+    },
+    {
+      "model_id": "m3",
+      "output_id": "r1_r6_muscle_rules",
+      "method_id": "precedence_rules_engine",
+      "method_version": "0.1.0",
+      "config_id": "m3_r1_r6_muscle_rules_cfg",
+      "config_version": "1.0.0",
+      "output_class": "rule_observation",
+      "scientific_eligibility": "descriptive_only",
+      "allowed_availability_states": [
+        "available",
+        "limited",
+        "insufficient",
+        "abstained"
+      ],
+      "inputs": {
+        "required": [
+          "m01_m02_history"
+        ],
+        "optional": [
+          "ratings_1_5_crosswalk",
+          "targets_4w_div_4",
+          "injuries",
+          "breaks_empty_region_global"
+        ]
+      },
+      "sufficiency_and_freshness": "R1>R2>R3>R4>R5>R6; 2w consistency, 4w rec, 8w delta; rating 0-14 current / 15-28 aging / >28 stale [ENG]",
+      "formula_validity": "Global break affected_app_region_id==''; unlogged != confirmed rest; unknown injury stays unknown",
+      "reason_codes": [
+        "R1_INJURY_GUARD",
+        "R2_DATA_SUFFICIENCY",
+        "R3_INTERRUPTION_CONTEXT",
+        "R4_CONFIG_PREREQUISITE",
+        "R5_WEAK_MUSCLE_PRIORITY",
+        "R6_CONSISTENCY_AND_DESCRIPTIVE_FALLBACK"
+      ],
+      "evidence_tier": "OBSERVED",
+      "recommendation_eligible": false,
+      "restriction_codes": [
+        "NO_AUTO_PRESCRIPTION",
+        "NO_HYPERTROPHY_PREDICTION",
+        "M04_DEFERRED",
+        "M12_DEFERRED",
+        "M16_BLOCKED"
+      ],
+      "disclosure_ids": [
+        "DIS_M3_R2_SUPPRESSED"
+      ],
+      "uncertainty": {
+        "type": "evidence_tier",
+        "probabilistic": false
+      },
+      "deployment_flags": {
+        "implemented": false,
+        "eligible": false,
+        "licence_ok": true,
+        "active": false
+      },
+      "gate_ids": [
+        "D-F06_SEMANTIC_AUDIT",
+        "M3-012",
+        "M3-013"
+      ]
+    },
+    {
+      "model_id": "m4",
+      "output_id": "bmi_whtr_weight_trends",
+      "method_id": "deterministic_anthropometrics",
+      "method_version": "0.1.0",
+      "config_id": "m4_bmi_whtr_weight_trends_cfg",
+      "config_version": "1.0.0",
+      "output_class": "deterministic_calc",
+      "scientific_eligibility": "personal_deterministic",
+      "allowed_availability_states": [
+        "available",
+        "limited",
+        "insufficient",
+        "abstained"
+      ],
+      "inputs": {
+        "required": [
+          "measurement_id",
+          "observed_at_utc",
+          "unit_provenance=='metric_kg_cm'"
+        ],
+        "optional": [
+          "weight_kg",
+          "height_cm",
+          "waist_cm"
+        ]
+      },
+      "sufficiency_and_freshness": "height_staleness=365d; min_trend_obs=4, min_trend_span=21d [ENG]; causal profile lookup (172cm -> 174cm)",
+      "formula_validity": "weight_kg>0, height_cm in [50,260], waist_cm in [20,250]",
+      "reason_codes": [
+        "MISSING_HEIGHT",
+        "MISSING_WAIST",
+        "HEIGHT_STALE",
+        "INSUFFICIENT_TREND_OBS",
+        "INVALID_UNIT_PROVENANCE"
+      ],
+      "evidence_tier": null,
+      "recommendation_eligible": false,
+      "restriction_codes": [
+        "SCALE_WEIGHT_NOT_DXA",
+        "NO_BODY_COMP_FORECASTING",
+        "NO_METHOD_MIXED_TRENDS"
+      ],
+      "disclosure_ids": [
+        "DIS_M4_SCALE_VS_DXA"
+      ],
+      "uncertainty": {
+        "type": "none"
+      },
+      "deployment_flags": {
+        "implemented": false,
+        "eligible": true,
+        "licence_ok": true,
+        "active": false
+      },
+      "gate_ids": [
+        "OD-08_HEIGHT_CONFIRMED_174CM"
+      ]
+    },
+    {
+      "model_id": "m4",
+      "output_id": "rfm_recal_bf_fm_ffm",
+      "method_id": "RFM_recal",
+      "method_version": "1.0.0",
+      "config_id": "m4_rfm_recal_bf_fm_ffm_cfg",
+      "config_version": "1.0.0",
+      "output_class": "formula_estimate",
+      "scientific_eligibility": "personal_provisional_restricted",
+      "allowed_availability_states": [
+        "available",
+        "limited",
+        "abstained",
+        "unavailable"
+      ],
+      "inputs": {
+        "required": [
+          "sex_code in {M,F}",
+          "waist_cm>0",
+          "height_cm>0",
+          "age_years in [18,59]"
+        ],
+        "optional": [
+          "weight_kg>0 (required for FM/FFM)"
+        ],
+        "artifact": "assets/intelligence/rfm_recal_inference_params_v1.0.json",
+        "artifact_sha256": "f8520f924b88b6a39afd9b5124ac61de8ab9e8def4444b568d4425356ba0c9e3"
+      },
+      "sufficiency_and_freshness": "Artifact SHA-256 MUST match before computing; FM=wt*BF/100, FFM=wt-FM (tol 1e-9)",
+      "formula_validity": "Sole new automatic BF% estimator when eligible; NO South Asian correction; historical Navy/manual preserved separately",
+      "reason_codes": [
+        "MISSING_SEX",
+        "MISSING_WAIST",
+        "MISSING_HEIGHT",
+        "AGE_OUT_OF_RANGE_18_59",
+        "ARTIFACT_CHECKSUM_MISMATCH",
+        "IMPLAUSIBLE_BF_PCT",
+        "FM_FFM_UNAVAILABLE_NO_BF"
+      ],
+      "evidence_tier": null,
+      "recommendation_eligible": false,
+      "restriction_codes": [
+        "US_ADULT_DXA_ONLY",
+        "NO_SOUTH_ASIAN_VALIDATION",
+        "FFM_NOT_SKELETAL_MUSCLE",
+        "NO_AUTO_NAVY"
+      ],
+      "disclosure_ids": [
+        "DIS_M4_ESTIMATED",
+        "DIS_M4_RFM",
+        "DIS_M4_RANGE",
+        "DIS_M4_FFM",
+        "DIS_M4_SCALE_VS_DXA",
+        "DIS_M4_LEGACY_BF"
+      ],
+      "uncertainty": {
+        "type": "conformal_90_nominal",
+        "half_width_pp": 5.66511082102776,
+        "guarantee": false
+      },
+      "deployment_flags": {
+        "implemented": false,
+        "eligible": true,
+        "licence_ok": true,
+        "active": false
+      },
+      "gate_ids": [
+        "M4-032",
+        "M4-033",
+        "D-F08_REAL_SEX_WAIST"
+      ]
+    }
+  ]
+}

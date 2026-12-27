@@ -1,0 +1,200 @@
+{
+  "function": "m2_envelope_and_eligibility",
+  "cases": [
+    {
+      "name": "checkin_1_5_polarity_metadata",
+      "input": {
+        "fields": [
+          "energy",
+          "sleep_quality",
+          "motivation",
+          "soreness",
+          "fatigue",
+          "stress"
+        ]
+      },
+      "expect": {
+        "scale": [
+          1,
+          5
+        ],
+        "higher_is_better": [
+          "energy",
+          "sleep_quality",
+          "motivation"
+        ],
+        "higher_is_worse": [
+          "soreness",
+          "fatigue",
+          "stress"
+        ],
+        "scientific_eligibility": "descriptive_only",
+        "crosswalk_to_soccermon_or_pmdata": false
+      }
+    },
+    {
+      "name": "historical_day_resolution_no_invented_timestamp",
+      "input": {
+        "local_date": "2026-11-19",
+        "occurred_at": null,
+        "tz_offset_minutes": null,
+        "created_at": "2026-11-20T08:00:00+00:00"
+      },
+      "expect": {
+        "observation_date": "2026-11-19",
+        "occurred_at_backfilled": null,
+        "use_created_at_as_observation_time": false,
+        "reason_code": "HISTORICAL_DAY_RESOLUTION_ONLY"
+      }
+    },
+    {
+      "name": "new_checkin_canonical_occurred_at",
+      "input": {
+        "local_date": "2026-12-23",
+        "occurred_at": "2026-12-23T07:30:00+05:30",
+        "tz_offset_minutes": 330
+      },
+      "expect": {
+        "canonical_field": "occurred_at",
+        "tz_offset_minutes": 330,
+        "duplicate_observed_at_field": false,
+        "questionnaire_version_deferred": true
+      }
+    },
+    {
+      "name": "missing_checkin_never_good_recovery",
+      "input": {
+        "checkin_present": false
+      },
+      "expect": {
+        "availability_status": "abstained",
+        "reason_code": "MISSING_CHECKIN",
+        "impute_good_recovery": false
+      }
+    },
+    {
+      "name": "b1_b2_disabled_no_eligible_app_field",
+      "input": {
+        "requested_output": "b1_b2_recovery_baselines"
+      },
+      "expect": {
+        "availability_status": "disabled",
+        "output_class": "statistical_baseline",
+        "s0_abstention": true,
+        "s1_active": false,
+        "s2_active": false,
+        "s3_disabled": true,
+        "reason_code": "NO_ELIGIBLE_APP_CHECKIN_FIELD"
+      }
+    },
+    {
+      "name": "s0_below_history_abstains",
+      "input": {
+        "distinct_observation_days": 2,
+        "b2_min_logged_outcomes": 3
+      },
+      "expect": {
+        "availability_status": "abstained",
+        "fallback": "S0_INSUFFICIENT_HISTORY",
+        "b3_descriptive_only": true
+      }
+    },
+    {
+      "name": "readiness_dial_replaced_descriptive_only",
+      "input": {
+        "legacy_outputs": [
+          "readiness_percent",
+          "readiness_level",
+          "auto_deload_signal"
+        ]
+      },
+      "expect": {
+        "show_in_intelligence": false,
+        "manual_planning_preserved": true,
+        "disclosure_id": "DIS_M2_DESCRIPTIVE_ONLY"
+      }
+    },
+    {
+      "name": "day_res_same_local_day_excluded",
+      "input": {
+        "local_date": "2026-12-09",
+        "occurred_at": null,
+        "as_of_utc": "2026-12-09T18:00:00+00:00",
+        "as_of_tz_offset_minutes": 330,
+        "as_of_local_date": "2026-12-09"
+      },
+      "expect": {
+        "eligible": false,
+        "reason_code": "SAME_DAY_DAY_RESOLUTION_EXCLUDED",
+        "rule": "as_of_local_date > record.local_date"
+      }
+    },
+    {
+      "name": "day_res_later_local_day_eligible",
+      "input": {
+        "local_date": "2026-12-08",
+        "occurred_at": null,
+        "as_of_utc": "2026-12-09T00:01:00+05:30",
+        "as_of_tz_offset_minutes": 330,
+        "as_of_local_date": "2026-12-09"
+      },
+      "expect": {
+        "eligible": true,
+        "reason_code": "HISTORICAL_DAY_RESOLUTION_ONLY"
+      }
+    },
+    {
+      "name": "day_res_future_date_excluded",
+      "input": {
+        "local_date": "2026-12-10",
+        "occurred_at": null,
+        "as_of_utc": "2026-12-09T23:59:59+05:30",
+        "as_of_tz_offset_minutes": 330,
+        "as_of_local_date": "2026-12-09"
+      },
+      "expect": {
+        "eligible": false,
+        "reason_code": "FUTURE_OBSERVATION_EXCLUDED"
+      }
+    },
+    {
+      "name": "timestamped_before_as_of_eligible",
+      "input": {
+        "local_date": "2026-12-09",
+        "occurred_at": "2026-12-09T07:00:00+05:30",
+        "tz_offset_minutes": 330,
+        "as_of_utc": "2026-12-09T02:00:00+00:00"
+      },
+      "expect": {
+        "eligible": true,
+        "comparison": "occurred_at <= as_of_utc"
+      }
+    },
+    {
+      "name": "timestamped_equal_to_as_of_eligible",
+      "input": {
+        "local_date": "2026-12-09",
+        "occurred_at": "2026-12-09T07:30:00+05:30",
+        "tz_offset_minutes": 330,
+        "as_of_utc": "2026-12-09T02:00:00+00:00"
+      },
+      "expect": {
+        "eligible": true,
+        "comparison": "occurred_at <= as_of_utc"
+      }
+    },
+    {
+      "name": "timestamped_after_as_of_excluded",
+      "input": {
+        "local_date": "2026-12-09",
+        "occurred_at": "2026-12-09T07:31:00+05:30",
+        "tz_offset_minutes": 330,
+        "as_of_utc": "2026-12-09T02:00:00+00:00"
+      },
+      "expect": {
+        "eligible": false,
+        "reason_code": "FUTURE_OBSERVATION_EXCLUDED"
+      }
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "schema_version": "model2_experiment_manifest_v1.0",
+  "experiment_id": "model2_e2_baselines_SoccerMon_day_fatigue",
+  "created_at_utc": "2026-12-19T05:12:58.703395+00:00",
+  "protocol": {
+    "protocol_id": "model2_phase_e_protocol_v1.0",
+    "protocol_version": "1.0.0",
+    "protocol_path": "F:\\Projects\\ShaktiKram_ML\\scripts\\model_development\\configs\\model2_phase_e_protocol_v1.0.yaml",
+    "protocol_sha256": "204aff3903b9ae57853d64c5869b891c578e11e014a90f2088ffc683fe35ff2a",
+    "pending_pre_e3_parameters": [
+      "analysis_script_hashes_frozen_for_e3",
+      "b2_min_logged_outcomes",
+      "b2_window_grid_days",
+      "interval_score_definition_final",
+      "min_train_anchors_per_participant_v2",
+      "n_min_comparable_participant_labels_pmdata",
+      "n_min_comparable_participant_labels_soccermon",
+      "permutation_exact_pmdata",
+      "permutation_resamples_soccermon",
+      "pmdata_bvb_ci_half_width_result",
+      "pmdata_resolvability_disposition",
+      "pmdata_zero_value_semantics_resolution",
+      "s1_history_trigger",
+      "s2_history_trigger",
+      "staleness_limit_days",
+      "stratum_coverage_shortfall_limit_pp",
+      "uncertainty_method_primary",
+      "v3_history_length_grid",
+      "v3_min_eval_anchors_per_stratum"
+    ]
+  },
+  "dataset_release": {
+    "track": "SoccerMon",
+    "release_dir": "F:\\Projects\\ShaktiKram_ML\\datasets\\recovery_performance\\features\\SoccerMon\\v1.0",
+    "run_id": "b639e958-9325-4bdc-9889-f2409755e868",
+    "source_run_id": "c652a23f-bc69-4bad-bc28-08742604e095",
+    "execution_report_sha256": "1e955e6f8bd9cc8fb6206d50778a59c6807484eb92918dffb42dd4d3b117ff52",
+    "verified_files_sha256": {
+      "participant_day_features.csv": "06a7527ea563752a390d2ddf15140c77d8febaa2d09f32a5e69cc613c5d76b16",
+      "target_day_fatigue.csv": "040753ac623f32375ae8fd9770b848047952a3eab8fd06a94aee515fa7a6eafc",
+      "coverage_eligibility.csv": "01bf14105b0598fe2514b0e3063c5cea80e501f5e8a090ffa895fe675a901e90"
+    },
+    "status": "PASS with documented limitations"
+  },
+  "task": {
+    "target_id": "day_fatigue",
+    "regime": "V1_V2_V3",
+    "availability": "D_minus_1_and_D_minus_2",
+    "fold_count": 18,
+    "fold_ids": [
+      "V1_SoccerMon_day_fatigue_gkf5_r0_f0",
+      "V1_SoccerMon_day_fatigue_gkf5_r0_f1",
+      "V1_SoccerMon_day_fatigue_gkf5_r0_f2",
+      "V1_SoccerMon_day_fatigue_gkf5_r0_f3",
+      "V1_SoccerMon_day_fatigue_gkf5_r0_f4",
+      "V1_SoccerMon_day_fatigue_leave_TeamA_out",
+      "V1_SoccerMon_day_fatigue_leave_TeamB_out",
+      "V2_SoccerMon_day_fatigue_holdout_primary_D_minus_1_f0",
+      "V2_SoccerMon_day_fatigue_holdout_minimal_gap_D_minus_1_f0",
+      "V1_SoccerMon_day_fatigue_gkf5_r0_f0",
+      "V1_SoccerMon_day_fatigue_gkf5_r0_f1",
+      "V1_SoccerMon_day_fatigue_gkf5_r0_f2",
+      "V1_SoccerMon_day_fatigue_gkf5_r0_f3",
+      "V1_SoccerMon_day_fatigue_gkf5_r0_f4",
+      "V1_SoccerMon_day_fatigue_leave_TeamA_out",
+      "V1_SoccerMon_day_fatigue_leave_TeamB_out",
+      "V2_SoccerMon_day_fatigue_holdout_primary_D_minus_2_f0",
+      "V2_SoccerMon_day_fatigue_holdout_minimal_gap_D_minus_2_f0"
+    ]
+  },
+  "seeds": {
+    "master_seed": 20261219,
+    "bootstrap_seed": 20261219,
+    "permutation_seed": 20261220
+  },
+  "script_hashes_sha256": {
+    "F:\\Projects\\ShaktiKram_ML\\scripts\\model_development\\configs\\model2_phase_e_protocol_v1.0.yaml": "204aff3903b9ae57853d64c5869b891c578e11e014a90f2088ffc683fe35ff2a",
+    "F:\\Projects\\ShaktiKram_ML\\scripts\\model_development\\model2\\baselines.py": "290432e9f075f2184f430d046cceadb39c0807288c0cbf828a70e414768b68b0",
+    "F:\\Projects\\ShaktiKram_ML\\scripts\\model_development\\model2\\e2_experiment.py": "b989347e7db6d912227928da1ff182d73ce161010359591fb10801c8c774de69",
+    "F:\\Projects\\ShaktiKram_ML\\scripts\\model_development\\model2\\metrics.py": "e2819de7a923ec5da9883dfdd46de8c4eefd36fc4eb3e91199507d2bfcdfdcbf"
+  },
+  "environment": {
+    "python_version": "3.12.5",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "packages": {
+      "numpy": "1.26.4",
+      "pandas": "2.2.3",
+      "scipy": "1.15.2",
+      "sklearn": "1.4.1.post1",
+      "yaml": "6.0.2",
+      "openpyxl": "3.1.5"
+    }
+  },
+  "support_summary": {},
+  "e2_2_required_contract": {
+    "baselines": [
+      "B0_persistence (lag-aware: 1-day under D-1, 2-day under D-2)",
+      "B1_expanding_median_primary_mean_secondary (ties: unrounded midpoint)",
+      "B2_calendar_window_median (grid chosen in inner training folds only)",
+      "B3_training_population_median (cold-start descriptive reference)"
+    ],
+    "primary_metric": "participant_level_macro_mae",
+    "companion_metrics": [
+      "record_level_micro_mae",
+      "relative_macro_mae_skill = 1 - MAE_model / MAE_comparator",
+      "rmse",
+      "spearman_correlation",
+      "change_day_mae",
+      "low_readiness_and_high_fatigue_tail_mae"
+    ],
+    "statistical_inference": {
+      "bootstrap": "participant_cluster_bca_bootstrap (>=10000 resamples, fixed seed)",
+      "permutation": "one_sided_sign_flip (alpha <= 0.025, agreement with bootstrap required)",
+      "sensitivity_margins": [
+        0.0,
+        0.05,
+        0.1
+      ],
+      "soccermon_team_consistency": "both TeamA and TeamB point estimates favour model; leave-team-out keeps sign",
+      "majority_participant_improvement": "consistency check only (>50% of comparable participants; ties = not improved)"
+    },
+    "calibration_and_intervals": {
+      "nominal_coverage": 0.9,
+      "min_macro_coverage": 0.85,
+      "min_micro_coverage": 0.85,
+      "interval_quality": "mean Winkler/interval score not worse than comparator",
+      "outward_rounding": "integer-valued conformal sets rounded outward",
+      "non_exchangeability_disclosure": "report participant-cluster intervals; no exchangeability guarantee"
+    },
+    "pmdata_resolvability": "Report 95% CI half-width of baseline-vs-baseline contrasts in E2; if half-width >= delta (0.05), PMData candidate tests are exploratory and the baseline is the predetermined product method.",
+    "leakage_audits": [
+      "within_participant_target_shuffle",
+      "one_day_feature_shift_probe",
+      "top_feature_ablation",
+      "participant_identity_probe"
+    ]
+  },
+  "notes": [
+    "B2 window grid and V3 history grid are diagnostic defaults pending pre-E3 freeze.",
+    "O3, REST, and WEEE are excluded from confirmatory/secondary E2 execution."
+  ]
+}

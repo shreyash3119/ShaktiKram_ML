@@ -1,0 +1,85 @@
+{
+  "schema_version": "skx_it02_package_manifest_v1.0",
+  "generated_at_utc": "2026-12-23T10:32:02.058673+00:00",
+  "rfm_artifact_sha256_verified": "f8520f924b88b6a39afd9b5124ac61de8ab9e8def4444b568d4425356ba0c9e3",
+  "fixture_summary": {
+    "m1": {
+      "model_id": "m1",
+      "manifest_sha256": "022bf49787b41b589d0d3f968e62745a5cfa197ce2c058aba85785686b4c1647",
+      "files": 5,
+      "total_cases": 41
+    },
+    "m2": {
+      "model_id": "m2",
+      "manifest_sha256": "c2d284f3ebdd24ed51f4b32ebefa9da0231424f951d0c66f041135e104b94da8",
+      "files": 1,
+      "total_cases": 13
+    },
+    "m3": {
+      "model_id": "m3",
+      "manifest_sha256": "e0129db0b8079afcf147431fff86ee3184afd48b94037df09bc7f0428c561b3c",
+      "files": 2,
+      "total_cases": 15
+    },
+    "m4": {
+      "model_id": "m4",
+      "manifest_sha256": "743bd8a072c5bd195415da2478c5110752bdb24a84dcb815f32810d2147481b6",
+      "files": 3,
+      "total_cases": 19
+    },
+    "real_data": {
+      "model_id": "real_data",
+      "manifest_sha256": "5439086cf9f836649d40010ce99a2072732d39bfeb1f4c581375ea6b2c66261b",
+      "files": 11
+    }
+  },
+  "d_f06_audit_status": "CONDITIONAL_STRUCTURAL_PASS_SEMANTIC_REVIEW_REQUIRED",
+  "research_only_binaries_excluded": true,
+  "file_count": 44,
+  "files": {
+    "assets/intelligence/disclosures_v1.0.json": "6a967fa2a7ceea0097074db23bcb6e5a2a61a62282192e04dda7920b5ae249b2",
+    "assets/intelligence/disclosures_v1.0.json.sha256": "5692d5237a41043917a2183f29ed048f26d3dc0f56d844baa402d8e2a7b8661b",
+    "assets/intelligence/method_registry_v1.0.json": "fdcae92e26ce4e71e39b627dfdb756c158152a4f5bdfe3cd59c823edbd528385",
+    "assets/intelligence/method_registry_v1.0.json.sha256": "5747e41a5c2ceffbfe5178e02d3d3ff1aaa3676da7d73adfe6908048928e8f94",
+    "assets/intelligence/restriction_config_v1.0.json": "592ccbf4a4f805d0b4a1d27f070f73e4e0508084c4f338edde9df39b993024a5",
+    "assets/intelligence/restriction_config_v1.0.json.sha256": "d99eb13ff11490602c3414996cba70fa2514f8b106babca5e51cdead9de41b24",
+    "assets/intelligence/rfm_recal_inference_params_v1.0.json": "f8520f924b88b6a39afd9b5124ac61de8ab9e8def4444b568d4425356ba0c9e3",
+    "assets/intelligence/rfm_recal_inference_params_v1.0.json.sha256": "b2b5e9f023d18c72a372f506a235e5547331092141d9238c43278813be2cca96",
+    "README.md": "ecc7750e4445369797f28603b75e9a6b6a6026770ac2609ffc2fd51c1652ffa9",
+    "reports/d_f06_native_muscle_mapping_audit_v1.0.json": "3a1190809d502de0725bfb98d347c213b98bec82ef18a5da503f79c288b136f7",
+    "reports/d_f06_native_muscle_mapping_audit_v1.0.json.sha256": "60e8d680fda971aacb6510de88274c051e2f5868ce2d14ba8eac766302abfe90",
+    "reports/d_f06_native_muscle_mapping_audit_v1.0.md": "879e1d531138a961bc7e4073ddbcbb19e36fb7ab09e43ad8ecc6ecaa115c96a6",
+    "shared/ml_parity/m1/e1rm_formulas.json": "a863e3128d9a78cb3fe8193f95f20b13846e92407c5e7d8eba667513216c4a38",
+    "shared/ml_parity/m1/manifest.json": "022bf49787b41b589d0d3f968e62745a5cfa197ce2c058aba85785686b4c1647",
+    "shared/ml_parity/m1/manifest.json.sha256": "a515729de099095b0a41b37ac14052bd6e3de9b8a012142a3648baadad266e3b",
+    "shared/ml_parity/m1/pr_volume_intensity_frequency.json": "a56c95f8efc33e208279dd2f96d85c6b8722c44dfb4f03750812a939b94c2766",
+    "shared/ml_parity/m1/relative_strength.json": "033a3e6f4af4f5ef29a2d202f6c4db5e7af77535c32de31feaba07959c269110",
+    "shared/ml_parity/m1/session_and_contract_cases.json": "b8b15010eb572f5a80cfa27dbfb525e6efb32d0659889faedddb3aa11f17259f",
+    "shared/ml_parity/m1/theil_sen_trend.json": "7ba7e4c88f03870903146738b1c82082902bf0b5e10d97a583ad75943a3c0725",
+    "shared/ml_parity/m2/m2_descriptive_and_stub_contracts.json": "d19328b135a6605ec60aed4f54a1ac6307e42f9caefbf04f440ed314c3f4c31a",
+    "shared/ml_parity/m2/manifest.json": "c2d284f3ebdd24ed51f4b32ebefa9da0231424f951d0c66f041135e104b94da8",
+    "shared/ml_parity/m2/manifest.json.sha256": "856ad0e1fd94be5fb16de0c78dd0ac09f07342535b817b0209f6b545e7d69b01",
+    "shared/ml_parity/m3/m3_rules_and_exposure_contracts.json": "3de4a4a591d1317df9d371f41111d4e05bc93d80d64648c2eb5aaa4b7809e7f5",
+    "shared/ml_parity/m3/m3_target_conversion.json": "107294b8c0e5554c72beb493611d3ce5d19ebc63034378dc13b3ddf8c1a531aa",
+    "shared/ml_parity/m3/manifest.json": "e0129db0b8079afcf147431fff86ee3184afd48b94037df09bc7f0428c561b3c",
+    "shared/ml_parity/m3/manifest.json.sha256": "ac2ed7d53bfbab1526a1faee703fdf8d797e63cf52b2bb33a39ca7c57fc31e9b",
+    "shared/ml_parity/m4/bmi_and_whtr.json": "3bdabfea46f9326b7842d0897dcc92003bcc4b001ff1b1f9dd2d5bc435645fb8",
+    "shared/ml_parity/m4/m4_abstentions_and_contracts.json": "6751672ce9280046932e76613488a6e66a027695c9bf9afbd981b97440dc6d74",
+    "shared/ml_parity/m4/manifest.json": "743bd8a072c5bd195415da2478c5110752bdb24a84dcb815f32810d2147481b6",
+    "shared/ml_parity/m4/manifest.json.sha256": "9ab6f930b7726bc2a84296238558a54bf06d4e279a776d90fcc0a4b53e361ee1",
+    "shared/ml_parity/m4/rfm_recal_and_fm_ffm.json": "d511731b00a44b136e5c048d6dd1363689813c01bc16c2f62dbc698b93158142",
+    "shared/ml_parity/real_data/expected_phase_d_app_validation_summary.json": "881d4c44fcdff04635b8052575b21dccdcbd2281583bac3bcfdc2bf01a50fcd3",
+    "shared/ml_parity/real_data/export_manifest.json": "e1de2e5f65917c4638f3362e8657afdfc9c1a0c8e22ddef3069c9705b4c3d32f",
+    "shared/ml_parity/real_data/manifest.json": "5439086cf9f836649d40010ce99a2072732d39bfeb1f4c581375ea6b2c66261b",
+    "shared/ml_parity/real_data/manifest.json.sha256": "e6e589e76a4a5f01172e1518937c4e45def6010494d74a4f7661eb0bd90b0b27",
+    "shared/ml_parity/real_data/real_body_measurements.csv": "17bbd4aca89370f424b34f0f471136e58c947e5181e8884234b4214c9507272c",
+    "shared/ml_parity/real_data/real_daily_checkins.csv": "b3a758be73f838a65e251143e9a8b18c0513a77ef1042b83b9b9b7f394d983a2",
+    "shared/ml_parity/real_data/real_exercise_muscles.csv": "ac3d75c9e3c39decc2455443f9e806c681231796f49b4aba46f9ae41b76dcb30",
+    "shared/ml_parity/real_data/real_exercises.csv": "94f9038e379348a772e2104c55e7f444efd387672a516841843f41a89d3f66df",
+    "shared/ml_parity/real_data/real_muscle_assessment_items.csv": "5da78c90a55c60a6a938e6007b95aafe1310f4e020a91902c8c368d983636e22",
+    "shared/ml_parity/real_data/real_pain_entries.csv": "35a3a831d9629a23bae78d409b00cf3afd93d12196590d0b9ff4cb6224d24adc",
+    "shared/ml_parity/real_data/real_profile_versions.csv": "3a4db344d1824512d0f576af473272259d184fcfd0d39e25e99bb54e7a2ba5a9",
+    "shared/ml_parity/real_data/real_schedule_entries.csv": "6e5f9fe315f8663594493a183f329a25259eb0c850370305cd35357059caf3f8",
+    "shared/ml_parity/real_data/real_workouts_sets.csv": "c899caee0899f74718cd7c9f6b5f8a7a7f1b52a03119ebe96b40735ade1536eb"
+  }
+}

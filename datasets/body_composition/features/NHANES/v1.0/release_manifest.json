@@ -1,0 +1,121 @@
+{
+  "dataset": "NHANES",
+  "release_version": "v1.0",
+  "spec_version": "1.0",
+  "script_name": "engineer_nhanes.py",
+  "script_version": "0.1.0",
+  "script_sha256": "fbe6af84e0238385a98db347660af116d97f9995534ee6bc33168ecb3085fdc3",
+  "common_sha256": "91c4b190a3a7b4c2deda83480a66f11ee7f191f2147fd95ae4cf34ea1dbe3f27",
+  "spec_sha256": "8118158f9be40f46f66648ad976bda72cc35fc9bee2dd1abe846a58cf063a21c",
+  "run_id": "c71bcdf3-dd03-487a-bf11-0ee90d1d1136",
+  "created_utc": "2026-12-15T18:52:46.665594+00:00",
+  "dry_run": false,
+  "source_run_id": "9c0108f3-0f33-437d-88ac-d65f00af810a",
+  "source_processed_dir": "F:\\Projects\\ShaktiKram_ML\\datasets\\body_composition\\processed\\NHANES",
+  "source_checksums": {
+    "F:\\Projects\\ShaktiKram_ML\\datasets\\body_composition\\processed\\NHANES\\input_inventory.csv": "52e290720c28d7f95184f65b3aaaa4c791b2ace2f0cbaa48fa827f0574b68c59",
+    "F:\\Projects\\ShaktiKram_ML\\datasets\\body_composition\\processed\\NHANES\\module_coverage.csv": "61586728960a12a1388821a76789ccfa0a738236782a116b71408834c455fa07",
+    "F:\\Projects\\ShaktiKram_ML\\datasets\\body_composition\\processed\\NHANES\\record_provenance.csv": "9364bd74dbd010dcd70d98cfd914d426d962d875ee5f185c40e41a9eb981e857",
+    "F:\\Projects\\ShaktiKram_ML\\datasets\\body_composition\\processed\\NHANES\\schema_manifest.json": "94d54c643b2784c6196f437d0a3935a947928a0e9e86713ea466f4dcf903d907",
+    "F:\\Projects\\ShaktiKram_ML\\datasets\\body_composition\\processed\\NHANES\\transformation_log.csv": "e152c610095b80c31fd649fed98a1d10fcedff2c8e9df202d54f9e80c36abd87",
+    "F:\\Projects\\ShaktiKram_ML\\datasets\\body_composition\\processed\\NHANES\\validation_issues.csv": "1a58506143adf8b462f288cfc47685b887cc297b6ef7ae2b937235628f876c30",
+    "F:\\Projects\\ShaktiKram_ML\\datasets\\body_composition\\processed\\NHANES\\staging\\2011-2012\\BMX\\BMX_G.xpt": "4814bfc3047ed400b9d43d285f8c3ea7c940ac6489404a9b699579715d158ec3",
+    "F:\\Projects\\ShaktiKram_ML\\datasets\\body_composition\\processed\\NHANES\\staging\\2011-2012\\DEMO\\DEMO_G.xpt": "eaf0525d1952626885af3e935415a1f66ad62c18698080e7354789c125af252d",
+    "F:\\Projects\\ShaktiKram_ML\\datasets\\body_composition\\processed\\NHANES\\staging\\2011-2012\\DXX\\DXX_G.xpt": "df4a9741ef55866ca039b0a01f55ab4d3dd55f83f4ee845ca03e8bfca9a65099",
+    "F:\\Projects\\ShaktiKram_ML\\datasets\\body_composition\\processed\\NHANES\\staging\\2013-2014\\BMX\\BMX_H.xpt": "fd5e9fc6e6aab0a4aee6e699f51497bbc9b62101f7f43aee924c473e38fd9442",
+    "F:\\Projects\\ShaktiKram_ML\\datasets\\body_composition\\processed\\NHANES\\staging\\2013-2014\\DEMO\\DEMO_H.xpt": "f8f0cbb3085a323d4cde22349b164878fea1e64dbc404e65b5815c7816b547d7",
+    "F:\\Projects\\ShaktiKram_ML\\datasets\\body_composition\\processed\\NHANES\\staging\\2013-2014\\DXX\\DXX_H.xpt": "792ebf3791156367832a01be0c96286ef8da1f540a1d674077f5af12951e99e5",
+    "F:\\Projects\\ShaktiKram_ML\\datasets\\body_composition\\processed\\NHANES\\staging\\2017-2018\\BMX\\BMX_J.xpt": "8d675e42d8826ac98714b2c3dd4c5138a5e353fb4424f7eff5e6db4a01ce838a",
+    "F:\\Projects\\ShaktiKram_ML\\datasets\\body_composition\\processed\\NHANES\\staging\\2017-2018\\DEMO\\DEMO_J.xpt": "c0b46e0345ea19404928656277c8b0d10b0cca348a9b2fe4fc3c67e8b7ee73ec",
+    "F:\\Projects\\ShaktiKram_ML\\datasets\\body_composition\\processed\\NHANES\\staging\\2017-2018\\DXX\\DXX_J.xpt": "de16420ff3f978f72dbcc6a83c64de041440f29ad1f516f5e1cc5476af994ff1"
+  },
+  "predictor_groups": {
+    "base_predictors": [
+      "sex_code",
+      "sex_binary",
+      "age_years",
+      "weight_kg",
+      "height_cm",
+      "waist_cm"
+    ],
+    "extended_predictors": [
+      "sex_code",
+      "sex_binary",
+      "age_years",
+      "weight_kg",
+      "height_cm",
+      "waist_cm",
+      "bmi",
+      "whtr"
+    ],
+    "primary_target": "t1_dxa_bf_pct"
+  },
+  "counts": {
+    "linked_demo_bmx_dxx": 16839,
+    "age_18_59": 11582,
+    "dxa_valid": 9870,
+    "eligible_primary_t1": 8717,
+    "dxa_ffm_available": 8707,
+    "dxa_ffm_missing": 10,
+    "bmi_comment_flagged": 58,
+    "medical_appliance_flagged": 5
+  },
+  "scientific_restrictions": [
+    "Do not apply additional +-5% BCA adjustment; APEX 4.0 NHANES BCA (+5% lean->fat) already included.",
+    "Do not treat WTMEC2YR / 3 across nonconsecutive G/H/J cycles as validated 6-year nationally representative estimates.",
+    "Do not equate DXA lean soft tissue (DXDTOLE) with FFM; use DXDTOLE + DXDTOBMC where BMC non-null.",
+    "Retain M4-032 South Asian out-of-distribution caveat and zero cross-dataset pooling (M4-031)."
+  ],
+  "validation": {
+    "status": "PASS",
+    "checks_passed": 14,
+    "checks_total": 14
+  },
+  "artifacts": {
+    "nhanes_body_comp_features.csv": {
+      "row_count": 8717,
+      "sha256": "f93306952ee798de2595181dd25396e7c4068627c3cd3c72eb8dc08cac1c211f",
+      "bytes": 1632740
+    },
+    "eligibility_coverage.csv": {
+      "row_count": 4,
+      "sha256": "b59584d3cc014d5a2b5e39297abfbdba2f548464d9b37623073f720a1b051674",
+      "bytes": 411
+    },
+    "flag_sensitivity_coverage.csv": {
+      "row_count": 4,
+      "sha256": "57c1bf4660b50c7d3d78b65f7339d59d0d855478223bf41da11621a355918f56",
+      "bytes": 286
+    },
+    "survey_cycle_coverage.csv": {
+      "row_count": 36,
+      "sha256": "39cc5058b26dd5b9bdf2402761cb0ccfe7937fd7690b4b82af2625b317cd86fa",
+      "bytes": 2396
+    },
+    "source_lineage.csv": {
+      "row_count": 16839,
+      "sha256": "6b79b0abd8737196e4a9a571fa88947c99a5074c61dbf2069593b0dd6ab02514",
+      "bytes": 1263919
+    },
+    "feature_definitions.csv": {
+      "row_count": 31,
+      "sha256": "51df6387ffb2d301532f8f8474b697f29f5893ab84106b62eea884328d8634f6",
+      "bytes": 3598
+    },
+    "validation_ledger.csv": {
+      "row_count": 14,
+      "sha256": "f796b1fd1c8f632aa1cb1ffdf384fde4b849f52a8dbd4773181d284cce450ef6",
+      "bytes": 2191
+    },
+    "unresolved_issues.csv": {
+      "row_count": 14,
+      "sha256": "6f59c81b966e8470277b3883108abf09a9c51828d71298086b7633f4611adbac",
+      "bytes": 4256
+    },
+    "transformation_log.csv": {
+      "row_count": 5,
+      "sha256": "124f92589dc33c05426af93a49dc491b41e8403dd4395e5ac8fe4ba9e25e2d1b",
+      "bytes": 663
+    }
+  }
+}

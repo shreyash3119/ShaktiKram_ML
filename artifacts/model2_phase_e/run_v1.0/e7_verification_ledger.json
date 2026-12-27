@@ -1,0 +1,75 @@
+{
+  "updated_at_utc": "2026-12-22T17:49:47.417370+00:00",
+  "closure_status": "FORMALLY_CLOSED_OWNER_APPROVED_BASELINE_ONLY",
+  "note": "Consolidated all 4 completed tracks including previously verified SoccerMon checkpoints. PMData V1 target-shuffle recorded as inconclusive (n=1 LOPO), not passed.",
+  "checks": [
+    {
+      "track": "SoccerMon_day_readiness",
+      "checkpoint": "artifacts/model2_phase_e/run_v1.0/checkpoints/E3_E7_SoccerMon_day_readiness.done.json",
+      "checkpoint_present": true,
+      "final_selection": {
+        "final_class": "baseline_retained",
+        "selected_method": "B2_median",
+        "retained_baseline_fallback": 1,
+        "pmdata_exploratory_only": 0
+      },
+      "tier2_escalated": false,
+      "serialization": {
+        "status": "BASELINE_ONLY_NO_LEARNED_MODEL_SERIALIZED"
+      },
+      "target_shuffle_v1_status": "passed",
+      "target_shuffle_v2_status": "passed"
+    },
+    {
+      "track": "SoccerMon_day_fatigue",
+      "checkpoint": "artifacts/model2_phase_e/run_v1.0/checkpoints/E3_E7_SoccerMon_day_fatigue.done.json",
+      "checkpoint_present": true,
+      "final_selection": {
+        "final_class": "baseline_retained",
+        "selected_method": "B1_median",
+        "retained_baseline_fallback": 1,
+        "pmdata_exploratory_only": 0
+      },
+      "tier2_escalated": false,
+      "serialization": {
+        "status": "BASELINE_ONLY_NO_LEARNED_MODEL_SERIALIZED"
+      },
+      "target_shuffle_v1_status": "passed",
+      "target_shuffle_v2_status": "passed"
+    },
+    {
+      "track": "PMData_day_readiness",
+      "checkpoint": "artifacts/model2_phase_e/run_v1.0/checkpoints/E3_E7_PMData_day_readiness.done.json",
+      "checkpoint_present": true,
+      "final_selection": {
+        "final_class": "baseline_retained",
+        "selected_method": "B1_median",
+        "retained_baseline_fallback": 1,
+        "pmdata_exploratory_only": 1
+      },
+      "tier2_escalated": false,
+      "serialization": {
+        "status": "BASELINE_ONLY_NO_LEARNED_MODEL_SERIALIZED"
+      },
+      "target_shuffle_v1_status": "inconclusive_insufficient_participants_LOPO_n1",
+      "target_shuffle_v2_status": "passed"
+    },
+    {
+      "track": "PMData_day_fatigue",
+      "checkpoint": "artifacts/model2_phase_e/run_v1.0/checkpoints/E3_E7_PMData_day_fatigue.done.json",
+      "checkpoint_present": true,
+      "final_selection": {
+        "final_class": "baseline_retained",
+        "selected_method": "B1_median",
+        "retained_baseline_fallback": 1,
+        "pmdata_exploratory_only": 1
+      },
+      "tier2_escalated": false,
+      "serialization": {
+        "status": "BASELINE_ONLY_NO_LEARNED_MODEL_SERIALIZED"
+      },
+      "target_shuffle_v1_status": "inconclusive_insufficient_participants_LOPO_n1",
+      "target_shuffle_v2_status": "passed"
+    }
+  ]
+}

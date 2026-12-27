@@ -1,0 +1,41 @@
+{
+  "schema_version": "skx_ml_parity_v1.0",
+  "model_id": "m4",
+  "generated_by": "python_reference",
+  "generated_at_utc": "2026-12-23T10:32:02.058673+00:00",
+  "source_scripts": {
+    "model4_common.py": "91c4b190a3a7b4c2deda83480a66f11ee7f191f2147fd95ae4cf34ea1dbe3f27",
+    "engineer_model4_app.py": "167923ab4932d4cba3688e66cb9758da31af010736216ff58015e25f6e25cfc8",
+    "rfm_recal_inference_params_v1.0.json": "f8520f924b88b6a39afd9b5124ac61de8ab9e8def4444b568d4425356ba0c9e3"
+  },
+  "files": {
+    "bmi_and_whtr.json": {
+      "sha256": "3bdabfea46f9326b7842d0897dcc92003bcc4b001ff1b1f9dd2d5bc435645fb8",
+      "function": "compute_bmi_and_whtr",
+      "case_count": 6,
+      "tolerance": {
+        "kind": "max_abs_rel",
+        "abs_tol": 1e-06,
+        "rel_tol": 1e-06
+      }
+    },
+    "m4_abstentions_and_contracts.json": {
+      "sha256": "6751672ce9280046932e76613488a6e66a027695c9bf9afbd981b97440dc6d74",
+      "function": "model4_eligibility_and_integrity",
+      "case_count": 9,
+      "tolerance": {
+        "kind": "exact"
+      }
+    },
+    "rfm_recal_and_fm_ffm.json": {
+      "sha256": "d511731b00a44b136e5c048d6dd1363689813c01bc16c2f62dbc698b93158142",
+      "function": "compute_rfm_recal_and_fm_ffm",
+      "case_count": 4,
+      "tolerance": {
+        "kind": "abs",
+        "abs_tol": 1e-09
+      }
+    }
+  },
+  "total_cases": 19
+}

@@ -1,0 +1,88 @@
+{
+  "schema_version": "model4_rfm_recal_inference_params_v1.0",
+  "model_family": "Model_4_Body_Composition",
+  "method": "RFM_recal",
+  "role": "external_research_estimator_us_adults_18_59_restricted_provisional_personal_use",
+  "source_release": "datasets/body_composition/features/NHANES/v1.0",
+  "source_summary": "artifacts/model4_phase_e/run_v1.0/model4_phase_e_summary.json",
+  "source_summary_sha256": "485e8619880e1ca81e98b0bf22aad7a9506b7a3e75931cc1492c509f0acfda49",
+  "raw_formula": "RFM_raw = 64.0 - 20.0 * (height_cm / waist_cm) + 12.0 * sex_binary  (sex_binary: 0=M, 1=F)",
+  "recalibration_equation": "BF_pct_hat = intercept + slope * RFM_raw",
+  "input_requirements": {
+    "sex_binary": "0=M, 1=F (mapped from sex_code M->0, F->1)",
+    "height_cm": "effective height in cm (mapped from height_effective_cm)",
+    "waist_cm": "waist circumference in cm (>0)",
+    "age_years": "eligibility check only: 18 <= age_years <= 59",
+    "weight_kg": "optional for BF%, required for FM/FFM derivation (FM = weight_kg * BF%/100, FFM = weight_kg - FM)"
+  },
+  "full_release_reference_params": {
+    "n_rows": 8717,
+    "intercept": 2.9251833063596955,
+    "slope": 0.8734811786805023,
+    "conformal_90_half_width_pp": 5.66511082102776,
+    "conformal_calibration_n": 1743,
+    "conformal_fit_n": 6974,
+    "conformal_split_seed": 20262221,
+    "interval_note": "Symmetric split-conformal half-width (90% nominal) under NHANES US-adult DXA; no formal guarantee under population shift or non-exchangeability.",
+    "oof_pooled_mae_pp": 2.7609647307118195,
+    "oof_pooled_rmse_pp": 3.507330499742409,
+    "oof_pooled_bias_pp": 0.0032391765958951916,
+    "oof_pooled_coverage_90": 0.9034071354823907,
+    "oof_pooled_winkler_is": 14.73430595791387
+  },
+  "loco_fold_params": {
+    "2011-2012": {
+      "train_cycles": [
+        "2013-2014",
+        "2017-2018"
+      ],
+      "n_train": 5781,
+      "n_cal": 1156,
+      "n_test": 2936,
+      "slope": 0.8648711273549862,
+      "intercept": 3.249033862942234,
+      "conformal_90_half_width_pp": 5.6769756371712425,
+      "test_mae_pp": 2.777949186150874,
+      "test_rmse_pp": 3.520077714020737,
+      "test_bias_pp": 0.09163915138120675
+    },
+    "2013-2014": {
+      "train_cycles": [
+        "2011-2012",
+        "2017-2018"
+      ],
+      "n_train": 5362,
+      "n_cal": 1072,
+      "n_test": 3355,
+      "slope": 0.8854352089915704,
+      "intercept": 2.503323666980979,
+      "conformal_90_half_width_pp": 5.8271172825332584,
+      "test_mae_pp": 2.7026567548763736,
+      "test_rmse_pp": 3.4361220067058498,
+      "test_bias_pp": -0.03919266820452461
+    },
+    "2017-2018": {
+      "train_cycles": [
+        "2011-2012",
+        "2013-2014"
+      ],
+      "n_train": 6291,
+      "n_cal": 1258,
+      "n_test": 2426,
+      "slope": 0.8709905907266161,
+      "intercept": 2.99739213177876,
+      "conformal_90_half_width_pp": 5.867780090016822,
+      "test_mae_pp": 2.821045892195273,
+      "test_rmse_pp": 3.5884152475287876,
+      "test_bias_pp": -0.04506399185598702
+    }
+  },
+  "restrictions": {
+    "no_south_asian_correction_factor": true,
+    "asian_subgroup_note": "NHANES RIDRETH3=6 (Non-Hispanic Asian, n=1,297) is a US subgroup limitation, not direct evidence of Indian population generalization.",
+    "deurenberg_status": "UNVERIFIED comparator only; NOT promoted to application estimator.",
+    "ffm_not_equal_skeletal_muscle": true,
+    "scale_weight_vs_dxa_total_mass_diff_preserved": true,
+    "no_longitudinal_forecasting": true
+  }
+}

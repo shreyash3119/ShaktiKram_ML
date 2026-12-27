@@ -1,0 +1,212 @@
+{
+  "function": "model3_exposure_and_rules_contracts",
+  "cases": [
+    {
+      "name": "m01_m02_separate_and_partial_mapping_retained",
+      "input": {
+        "catalogue_exercise_id": "0002",
+        "working_sets_mapped": 1,
+        "working_sets_unmapped": 1
+      },
+      "expect": {
+        "direct_regions": [
+          "obliques"
+        ],
+        "indirect_regions": [
+          "abs"
+        ],
+        "m01_m02_separate": true,
+        "groupSets_quarantined": true,
+        "partial_exposure_retained": true,
+        "global_mapping_coverage": 0.5,
+        "coverage_formula": "reg_mapped / (reg_mapped + glob_unmapped)"
+      }
+    },
+    {
+      "name": "r1_injury_beats_break_and_insufficiency",
+      "input": {
+        "region": "obliques",
+        "events": [
+          {
+            "event_id": "ev1",
+            "user_id": "u1",
+            "event_type": "break",
+            "affected_app_region_id": "",
+            "start_date": "2026-11-28",
+            "end_date": "2026-12-04"
+          },
+          {
+            "event_id": "ev2",
+            "user_id": "u1",
+            "event_type": "injury",
+            "affected_app_region_id": "obliques",
+            "start_date": "2026-12-01",
+            "end_date": "2026-12-09"
+          }
+        ]
+      },
+      "expect": {
+        "primary_rule_id": "R1_INJURY_GUARD",
+        "precedence_order": [
+          "R1_INJURY_GUARD",
+          "R2_DATA_SUFFICIENCY",
+          "R3_INTERRUPTION_CONTEXT",
+          "R4_CONFIG_PREREQUISITE",
+          "R5_WEAK_MUSCLE_PRIORITY",
+          "R6_CONSISTENCY_AND_DESCRIPTIVE_FALLBACK"
+        ]
+      }
+    },
+    {
+      "name": "r2_insufficient_history_2w_suppresses_recommendations",
+      "input": {
+        "weeks": 2,
+        "region": "obliques"
+      },
+      "expect": {
+        "primary_rule_id": "R2_DATA_SUFFICIENCY",
+        "recommendation_eligible": false,
+        "evidence_tier": "OBSERVED"
+      }
+    },
+    {
+      "name": "r3_break_context_annotates_reason_codes_in_reference_engine",
+      "input": {
+        "weeks": 4,
+        "break_event_global": true,
+        "target_sets_per_week": 6
+      },
+      "expect": {
+        "primary_rule_id": "R2_DATA_SUFFICIENCY",
+        "break_reason_present": true,
+        "note": "In engineer_model3_rules.py R3 emits BREAK_CONTEXT_ACTIVE/UNLOGGED_GAP_OBSERVED annotations while primary_rule_id selects R1->R2->R4->R5->R6."
+      }
+    },
+    {
+      "name": "r4_missing_target_descriptive_only",
+      "input": {
+        "weeks": 4,
+        "rating": "weak",
+        "target_sets_per_week": null
+      },
+      "expect": {
+        "primary_rule_id": "R4_CONFIG_PREREQUISITE",
+        "recommendation_eligible": false,
+        "overall_status": "DESCRIPTIVE_ONLY"
+      }
+    },
+    {
+      "name": "r5_weak_rating_below_target_triggers",
+      "input": {
+        "weeks": 4,
+        "rating": "weak",
+        "target_sets_per_week": 6
+      },
+      "expect": {
+        "primary_rule_id": "R5_WEAK_MUSCLE_PRIORITY",
+        "recommendation_eligible": true,
+        "overall_status": "TRIGGERED",
+        "evidence_tier": "SUBJECTIVE_RATING+USER_CONFIGURED+OBSERVED"
+      }
+    },
+    {
+      "name": "r6_average_rating_below_target_fallback",
+      "input": {
+        "weeks": 4,
+        "rating": "average",
+        "target_sets_per_week": 6
+      },
+      "expect": {
+        "primary_rule_id": "R6_CONSISTENCY_AND_DESCRIPTIVE_FALLBACK",
+        "recommendation_eligible": true,
+        "evidence_tier": "USER_CONFIGURED+OBSERVED"
+      }
+    },
+    {
+      "name": "precedence_conflict_r1_beats_r2_r3_r4",
+      "input": {
+        "weeks": 1,
+        "active_injury": true,
+        "global_break": true,
+        "target_sets_per_week": null
+      },
+      "expect": {
+        "primary_rule_id": "R1_INJURY_GUARD",
+        "recommendation_eligible": false,
+        "m10_m11_suppressed": true
+      }
+    },
+    {
+      "name": "global_break_empty_region_id_contract",
+      "input": {
+        "affected_app_region_id": ""
+      },
+      "expect": {
+        "treated_as_global": true,
+        "literal_all_accepted": false
+      }
+    },
+    {
+      "name": "rating_1_5_crosswalk",
+      "input": {
+        "levels": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "expect": {
+        "categories": [
+          "weak",
+          "weak",
+          "average",
+          "strong",
+          "strong"
+        ]
+      }
+    },
+    {
+      "name": "adductors_exposure_only_no_shape",
+      "input": {
+        "muscle_key": "adductors"
+      },
+      "expect": {
+        "included_in_m01_m02": true,
+        "included_in_coverage": true,
+        "draw_on_body_map": false,
+        "no_body_map_shape": true,
+        "disclosure_id": "DIS_M3_ADDUCTORS_NO_SHAPE"
+      }
+    },
+    {
+      "name": "disabled_deferred_blocked_outputs",
+      "input": {
+        "outputs": [
+          "M03",
+          "M04",
+          "M12",
+          "M16"
+        ]
+      },
+      "expect": {
+        "M03": "disabled",
+        "M04": "deferred",
+        "M12": "deferred",
+        "M16": "blocked"
+      }
+    },
+    {
+      "name": "unlogged_day_not_confirmed_rest",
+      "input": {
+        "schedule_entry_exists": false,
+        "is_rest_day": null
+      },
+      "expect": {
+        "classified_as_confirmed_rest": false,
+        "unknown_injury_stays_unknown": true
+      }
+    }
+  ]
+}

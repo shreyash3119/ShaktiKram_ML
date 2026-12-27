@@ -1,0 +1,4 @@
+# Preserve frozen artifact bytes so archived SHA-256 sidecars survive checkout.
+handoff/IT-02_v1.1/** -text
+datasets/*/features/*/v1.0/release_manifest.json -text
+artifacts/model2_phase_e/run_v1.0/e2/*/experiment_manifest.json -text

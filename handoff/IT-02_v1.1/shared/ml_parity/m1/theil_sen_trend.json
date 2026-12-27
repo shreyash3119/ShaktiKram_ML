@@ -1,0 +1,190 @@
+{
+  "function": "theil_sen_pct_per_month",
+  "cases": [
+    {
+      "name": "theil_sen_increasing_4sess_29d",
+      "input": {
+        "dates": [
+          "2026-10-01",
+          "2026-10-10",
+          "2026-10-20",
+          "2026-10-30"
+        ],
+        "values": [
+          100.0,
+          102.0,
+          105.0,
+          108.0
+        ],
+        "min_sessions": 4,
+        "min_span_days": 21,
+        "window_days": 90
+      },
+      "expect": {
+        "slope_pct_per_month": 8.467537064800933,
+        "trend_eligible": true,
+        "availability_status": "available"
+      }
+    },
+    {
+      "name": "theil_sen_negative_slope_4sess_29d",
+      "input": {
+        "dates": [
+          "2026-10-01",
+          "2026-10-10",
+          "2026-10-20",
+          "2026-10-30"
+        ],
+        "values": [
+          110.0,
+          107.0,
+          104.0,
+          100.0
+        ],
+        "min_sessions": 4,
+        "min_span_days": 21,
+        "window_days": 90
+      },
+      "expect": {
+        "slope_pct_per_month": -9.782712316827368,
+        "trend_eligible": true,
+        "availability_status": "available"
+      }
+    },
+    {
+      "name": "theil_sen_flat_4sess_21d",
+      "input": {
+        "dates": [
+          "2026-10-01",
+          "2026-10-08",
+          "2026-10-15",
+          "2026-10-22"
+        ],
+        "values": [
+          80.0,
+          80.0,
+          80.0,
+          80.0
+        ],
+        "min_sessions": 4,
+        "min_span_days": 21,
+        "window_days": 90
+      },
+      "expect": {
+        "slope_pct_per_month": 0.0,
+        "trend_eligible": true,
+        "availability_status": "available",
+        "no_plateau_label": true
+      }
+    },
+    {
+      "name": "theil_sen_excludes_obs_outside_90d_window",
+      "input": {
+        "as_of_date": "2026-12-09",
+        "dates": [
+          "2026-08-01",
+          "2026-09-15",
+          "2026-10-01",
+          "2026-10-15",
+          "2026-11-01"
+        ],
+        "values": [
+          80.0,
+          100.0,
+          102.0,
+          104.0,
+          106.0
+        ],
+        "min_sessions": 4,
+        "min_span_days": 21,
+        "window_days": 90
+      },
+      "expect": {
+        "kept_count": 4,
+        "excluded_dates": [
+          "2026-08-01"
+        ],
+        "slope_pct_per_month": 3.792746433354878,
+        "trend_eligible": true,
+        "availability_status": "available"
+      }
+    },
+    {
+      "name": "theil_sen_insufficient_after_90d_filter",
+      "input": {
+        "as_of_date": "2026-12-09",
+        "dates": [
+          "2026-08-01",
+          "2026-08-15",
+          "2026-10-01",
+          "2026-10-15",
+          "2026-11-01"
+        ],
+        "values": [
+          90.0,
+          92.0,
+          100.0,
+          102.0,
+          104.0
+        ],
+        "min_sessions": 4,
+        "min_span_days": 21,
+        "window_days": 90
+      },
+      "expect": {
+        "kept_count": 3,
+        "slope_pct_per_month": null,
+        "trend_eligible": false,
+        "availability_status": "insufficient"
+      }
+    },
+    {
+      "name": "theil_sen_insufficient_3sess",
+      "input": {
+        "dates": [
+          "2026-10-01",
+          "2026-10-15",
+          "2026-10-30"
+        ],
+        "values": [
+          100.0,
+          102.0,
+          104.0
+        ],
+        "min_sessions": 4,
+        "min_span_days": 21,
+        "window_days": 90
+      },
+      "expect": {
+        "slope_pct_per_month": null,
+        "trend_eligible": false,
+        "availability_status": "insufficient"
+      }
+    },
+    {
+      "name": "theil_sen_insufficient_span_15d",
+      "input": {
+        "dates": [
+          "2026-10-01",
+          "2026-10-05",
+          "2026-10-10",
+          "2026-10-16"
+        ],
+        "values": [
+          100.0,
+          101.0,
+          102.0,
+          103.0
+        ],
+        "min_sessions": 4,
+        "min_span_days": 21,
+        "window_days": 90
+      },
+      "expect": {
+        "slope_pct_per_month": null,
+        "trend_eligible": false,
+        "availability_status": "insufficient"
+      }
+    }
+  ]
+}

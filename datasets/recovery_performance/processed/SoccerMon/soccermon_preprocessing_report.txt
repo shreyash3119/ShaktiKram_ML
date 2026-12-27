@@ -1,0 +1,18 @@
+SoccerMon preprocessing 0.1.0 | SoccerMon v1.0 / Model 2 handoff v1.3
+2026-12-11T17:52:40.326623+00:00 | c652a23f-bc69-4bad-bc28-08742604e095 | WARN
+[PASS] Source inventory and schemas checked
+[PASS] Staged row counts reconciled per source
+[PASS] Raw SHA-256 unchanged
+[WARN] repeated_candidate_keys: 3
+[WARN] exact_duplicates: 3
+[WARN] M2-SOC-005: 1
+[WARN] M2-SOC-006: 1
+[WARN] M2-SOC-007: 1
+soccermon_daily_wellness.csv: 255850 rows
+soccermon_training_load.csv: 292400 rows
+soccermon_session_records.csv: 16265 rows
+soccermon_injury_events.csv: 162 rows
+soccermon_illness_events.csv: 15 rows
+soccermon_game_performance.csv: 248 rows
+Per-source profiles, duplicate counts, coverage and open issues: preprocessing_report.json
+Before/after SHA-256: input_inventory.csv

@@ -1,0 +1,171 @@
+{
+  "dataset": "Jukic_2023",
+  "run_id": "8d84bf06-0ac3-438a-9dd9-2d031840755a",
+  "source_run_id": "3a5c1ff8-b2d5-4add-a711-13e231f50afd",
+  "version": "0.1.0",
+  "specification": "Jukic_2023_Phase_D_v1.0.md",
+  "specification_version": "1.0",
+  "utc": "2026-12-15T14:01:32.155486+00:00",
+  "processed_dir": "F:\\Projects\\ShaktiKram_ML\\datasets\\progress_tracking\\processed\\Jukic_2023",
+  "inputs_sha256_before_and_after": {
+    "F:\\Projects\\ShaktiKram_ML\\datasets\\progress_tracking\\processed\\Jukic_2023\\jukic_repetition_data.csv": "8a81c88c4761ecb3eee5371223b3a87039b3b6e48a7cd43dae360d34158251b9",
+    "F:\\Projects\\ShaktiKram_ML\\datasets\\progress_tracking\\processed\\Jukic_2023\\jukic_velocity_loss_analysis.csv": "7feac4a4e2d65aabd27d901f09b1a62c5869a7d570a1b2ce06ff4b8defff219f",
+    "F:\\Projects\\ShaktiKram_ML\\docs\\feature_engineering_specifications\\Model_1_Progress_Tracking\\Jukic_2023_Phase_D_v1.0.md": "4824b5416dbc6a837015ae2d2b7f4b4249ce9e36a4aef7e15d44f65112f1bb45",
+    "F:\\Projects\\ShaktiKram_ML\\docs\\preprocessing_specifications\\Model_1_Progress_Tracking\\ShaktiKram_Model_1_Issue_Register_v1_2.csv": "bdba5aa59340fdddca8bbf7405e3d1ee1506182749d3c62a17fd6c8526ac45fc",
+    "F:\\Projects\\ShaktiKram_ML\\scripts\\feature_engineering\\model1_common.py": "6a348d5e4c2a9e9fd4be8f1318412be337dc7504bb90123cae1638346b38a305",
+    "F:\\Projects\\ShaktiKram_ML\\scripts\\feature_engineering\\engineer_jukic.py": "acfb5f45187eaee24e245217e7903641a378be35f8a7e9e5a37888d7f638c2f5"
+  },
+  "counts": {
+    "participants": 46,
+    "source_repetition_rows": 2601,
+    "candidate_sets": 276,
+    "day_1_sets": 138,
+    "day_2_sets": 138,
+    "formula_eval_eligible_sets": 0,
+    "formula_eval_blocked_sets": 276,
+    "day_load_summary_rows": 6
+  },
+  "outputs": {
+    "jukic_candidate_sets.csv": {
+      "columns": [
+        "ID",
+        "Day",
+        "Set.Type",
+        "Set",
+        "Trial",
+        "Sex",
+        "Protocol",
+        "Weight",
+        "Day.1RM",
+        "Day.Perc.1RM",
+        "max_rep",
+        "rep_cap_10_flag",
+        "cand_ratio_epley",
+        "cand_ratio_brzycki",
+        "cand_ratio_lombardi",
+        "cand_ratio_mayhew",
+        "cand_rel_err_epley",
+        "cand_rel_err_brzycki",
+        "cand_rel_err_lombardi",
+        "cand_rel_err_mayhew",
+        "set_structural_valid",
+        "reference_semantics_verified",
+        "rtf_failure_verified",
+        "formula_eval_eligible",
+        "exclusion_reason",
+        "participant_fold_group",
+        "exercise_scope",
+        "unit_status"
+      ],
+      "rows": 276,
+      "sha256": "257cfe3363db2b59dba2b7588b9da599c946a4273cbb1f72447ddcbd40b1d65c"
+    },
+    "jukic_rtf_summary_by_day_load.csv": {
+      "columns": [
+        "Set.Type",
+        "Day",
+        "n_sets",
+        "n_participants",
+        "median_max_rep",
+        "q25_max_rep",
+        "q75_max_rep",
+        "iqr_max_rep",
+        "min_max_rep",
+        "max_max_rep",
+        "n_gt_10_reps",
+        "eval_status",
+        "blocked_eval_notice"
+      ],
+      "rows": 6,
+      "sha256": "a2069c0c122a375aed6aadc45a30638c52c3bc0bcaf559158eb95c2921b86754"
+    },
+    "coverage_eligibility.csv": {
+      "columns": [
+        "ID",
+        "Day",
+        "Set.Type",
+        "Set",
+        "Trial",
+        "rep_rows_in_set",
+        "set_structural_valid",
+        "reference_semantics_verified",
+        "rtf_failure_verified",
+        "formula_eval_eligible",
+        "exclusion_reason"
+      ],
+      "rows": 276,
+      "sha256": "a1a2ef83eb06e34d8f1af9b2cda4fe5c7cf0d5f776e4940dacd43d6d17e9e7ee"
+    },
+    "lineage.csv": {
+      "columns": [
+        "ID",
+        "Day",
+        "Set.Type",
+        "Set",
+        "Trial",
+        "source_run_id",
+        "source_file",
+        "rep_csv_rows",
+        "source_excel_rows",
+        "rep_count",
+        "disposition"
+      ],
+      "rows": 276,
+      "sha256": "21cff9194cc8000cf7e721a4abe1e67e298c18ecd01e1490a982ad96ce7194d8"
+    },
+    "feature_definitions.csv": {
+      "columns": [
+        "feature_id",
+        "group",
+        "grain",
+        "unit",
+        "formula_or_rule",
+        "status",
+        "restriction_note"
+      ],
+      "rows": 4,
+      "sha256": "77a2cc4eb7707f4172dbef07ddf1c74e11331c52d5eb97ee001895364cb19b11"
+    },
+    "validation_results.csv": {
+      "columns": [
+        "run_id",
+        "check_id",
+        "description",
+        "expected",
+        "actual",
+        "status"
+      ],
+      "rows": 14,
+      "sha256": "708f9b8590d6bfac6814a3f5f5de00054997dedce2e752f81ca8696d24b60c5f"
+    },
+    "unresolved_issues.csv": {
+      "columns": [
+        "issue_id",
+        "status",
+        "disposition",
+        "evidence_reference"
+      ],
+      "rows": 7,
+      "sha256": "0cb79899ef51191f72876e7a03e893cbbbb7d48c81ead0c33289e92f98364e82"
+    },
+    "transformation_log.csv": {
+      "columns": [
+        "run_id",
+        "output_table",
+        "operation",
+        "rows_out"
+      ],
+      "rows": 7,
+      "sha256": "524af92622e756c835cfd0ce519458da749a04a02ab2eb3e1fdb29db46938710"
+    }
+  },
+  "validation_passed": 14,
+  "status": "PASS with documented restrictions (candidate sets only; formula evaluation blocked)",
+  "restrictions": [
+    "M1-014: Day.1RM reference semantics and RTF failure conditions unverified; formula_eval_eligible=false for all 276 sets.",
+    "M1-002: Weight/Day.1RM units undocumented; dimensionless candidate ratios/relative errors only.",
+    "No default e1RM formula selected in Phase D.",
+    "Back squat only (n=46); Day 1 and Day 2 preserved separately; use participant_fold_group=ID.",
+    "M1-003/013 questionnaires (F24) blocked; F19/F20 research-only excluded; M1-015 OSF licence unverified."
+  ]
+}
